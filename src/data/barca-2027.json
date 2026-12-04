@@ -1,0 +1,1077 @@
+{
+  "version": 1,
+  "slug": "barca-2027",
+  "texts": {
+    "title": "Monte a barca do seu time",
+    "subtitle": "Quem fica, quem é emprestado, quem é vendido e quem é dispensado? Reestruture o elenco do seu clube para 2027.",
+    "ctaButton": "COMEÇAR",
+    "chooseTeamTitle": "Escolha o seu time",
+    "chooseTeamSubtitle": "Os 20 clubes do Brasileirão 2026",
+    "squadSubtitle": "Decida o futuro de cada jogador para 2027",
+    "confirmButton": "CONFIRMAR MINHA BARCA",
+    "resultTitle": "A barca do {time} para 2027",
+    "imageTitle": "Minha barca para 2027",
+    "imageFooter": "Monte a barca do seu time no UOL",
+    "shareMessage": "MONTEI A BARCA DO {time}! Para 2027: {fica} ficam, {empresta} emprestados, {vende} vendidos e {dispensa} dispensados.\n\nMonte a do seu time 👉 [link]"
+  },
+  "assets": {
+    "coverImage": "",
+    "uolLogo": "https://imguol.com/c/publicidade/a5/2026/01/27/logo-uol-30-anos-1769558864130_v2_16x9.jpg"
+  },
+  "shareUrl": "",
+  "decisoes": [
+    {"id": "fica", "label": "Fica", "cor": "#1b7a43"},
+    {"id": "empresta", "label": "Empresta", "cor": "#9a5600"},
+    {"id": "vende", "label": "Vende", "cor": "#0b5bab"},
+    {"id": "dispensa", "label": "Dispensa", "cor": "#ac0f2b"}
+  ],
+  "posicoes": [
+    {"id": "goleiros", "label": "Goleiros", "sigla": "GOL"},
+    {"id": "laterais", "label": "Laterais", "sigla": "LAT"},
+    {"id": "zagueiros", "label": "Zagueiros", "sigla": "ZAG"},
+    {"id": "meio-campistas", "label": "Meio-campistas", "sigla": "MEI"},
+    {"id": "atacantes", "label": "Atacantes", "sigla": "ATA"}
+  ],
+  "times": [
+    {
+      "id": "athletico-pr",
+      "nome": "Athletico-PR",
+      "sigla": "CAP",
+      "url_escudo": "",
+      "cores": {"primaria": "#c8102e", "secundaria": "#000000"},
+      "fonte_elenco": "Wikipedia (en), atualizado em 22/09/2026",
+      "elenco": {
+        "goleiros": [
+          {"nome": "Mycael", "idade": 22, "url_imagem": ""},
+          {"nome": "Santos", "idade": 36, "url_imagem": "", "obs": "Emprestado pelo Fortaleza"},
+          {"nome": "Matheus Soares", "idade": null, "url_imagem": ""}
+        ],
+        "laterais": [
+          {"nome": "Gilberto dos Santos", "idade": 21, "url_imagem": "", "obs": "Emprestado pelo Palmeiras"},
+          {"nome": "Léo Derik", "idade": 21, "url_imagem": ""},
+          {"nome": "Gilberto Moraes", "idade": 33, "url_imagem": ""},
+          {"nome": "Claudinho", "idade": 21, "url_imagem": ""},
+          {"nome": "Benavídez", "idade": 31, "url_imagem": ""},
+          {"nome": "Esquivel", "idade": 25, "url_imagem": ""}
+        ],
+        "zagueiros": [
+          {"nome": "Léo Pelé", "idade": 30, "url_imagem": ""},
+          {"nome": "Arthur Dias", "idade": 19, "url_imagem": ""},
+          {"nome": "Terán", "idade": 26, "url_imagem": ""},
+          {"nome": "Dantas", "idade": 22, "url_imagem": "", "obs": "Emprestado pelo Novorizontino"},
+          {"nome": "Aguirre", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/36/2025/07/30/juan-felipe-aguirre-zagueiro-do-athletico-1753914885703_v2_80x80.jpg"}
+        ],
+        "meio-campistas": [
+          {"nome": "Felipinho", "idade": 25, "url_imagem": ""},
+          {"nome": "João Cruz", "idade": 20, "url_imagem": ""},
+          {"nome": "Zapelli", "idade": 24, "url_imagem": ""},
+          {"nome": "Luiz Gustavo", "idade": 39, "url_imagem": ""},
+          {"nome": "Jadson", "idade": 33, "url_imagem": ""},
+          {"nome": "García", "idade": 25, "url_imagem": ""},
+          {"nome": "Portilla", "idade": 28, "url_imagem": ""},
+          {"nome": "Dudu Kogitzki", "idade": 20, "url_imagem": ""},
+          {"nome": "Riquelme", "idade": 21, "url_imagem": ""}
+        ],
+        "atacantes": [
+          {"nome": "Mendoza", "idade": 34, "url_imagem": ""},
+          {"nome": "Viveros", "idade": 26, "url_imagem": ""},
+          {"nome": "Vargas", "idade": 24, "url_imagem": ""},
+          {"nome": "Rivaldo", "idade": 23, "url_imagem": ""},
+          {"nome": "Leozinho", "idade": 27, "url_imagem": ""},
+          {"nome": "Felipe Chiqueti", "idade": 21, "url_imagem": ""},
+          {"nome": "Renan Viana", "idade": null, "url_imagem": ""},
+          {"nome": "Renan Peixoto", "idade": 26, "url_imagem": ""}
+        ]
+      }
+    },
+    {
+      "id": "atletico-mg",
+      "nome": "Atlético-MG",
+      "sigla": "CAM",
+      "url_escudo": "",
+      "cores": {"primaria": "#000000", "secundaria": "#ffffff"},
+      "fonte_elenco": "Wikipedia (en), atualizado em 13/09/2026",
+      "elenco": {
+        "goleiros": [
+          {"nome": "Gabriel Delfim", "idade": 24, "url_imagem": ""},
+          {"nome": "Everson", "idade": 36, "url_imagem": ""},
+          {"nome": "Robert", "idade": null, "url_imagem": ""},
+          {"nome": "Pedro Cobra", "idade": null, "url_imagem": ""}
+        ],
+        "laterais": [
+          {"nome": "Natanael", "idade": 24, "url_imagem": ""},
+          {"nome": "Renan Lodi", "idade": 28, "url_imagem": ""},
+          {"nome": "Preciado", "idade": 28, "url_imagem": ""},
+          {"nome": "Kauã Pascini", "idade": 18, "url_imagem": ""}
+        ],
+        "zagueiros": [
+          {"nome": "Léo Duarte", "idade": 30, "url_imagem": ""},
+          {"nome": "Ruan Tressoldi", "idade": 27, "url_imagem": ""},
+          {"nome": "Lyanco", "idade": 29, "url_imagem": ""},
+          {"nome": "Vitor Hugo", "idade": 35, "url_imagem": ""},
+          {"nome": "Vitão", "idade": 18, "url_imagem": ""}
+        ],
+        "meio-campistas": [
+          {"nome": "Alexsander", "idade": 23, "url_imagem": ""},
+          {"nome": "Fred", "idade": 33, "url_imagem": ""},
+          {"nome": "Maycon", "idade": 29, "url_imagem": ""},
+          {"nome": "Gustavo Scarpa", "idade": 32, "url_imagem": ""},
+          {"nome": "Bernard", "idade": 34, "url_imagem": ""},
+          {"nome": "Castaño", "idade": 26, "url_imagem": "", "obs": "Emprestado pelo River Plate"},
+          {"nome": "Igor Gomes", "idade": 27, "url_imagem": ""},
+          {"nome": "Reinier", "idade": 24, "url_imagem": ""},
+          {"nome": "Alan Franco", "idade": 28, "url_imagem": ""},
+          {"nome": "Tomás Pérez", "idade": 21, "url_imagem": "", "obs": "Emprestado pelo Porto"},
+          {"nome": "Victor Hugo", "idade": 22, "url_imagem": ""},
+          {"nome": "Índio", "idade": null, "url_imagem": ""},
+          {"nome": "Cissé", "idade": 19, "url_imagem": ""}
+        ],
+        "atacantes": [
+          {"nome": "Cassierra", "idade": 29, "url_imagem": ""},
+          {"nome": "Borbas", "idade": 24, "url_imagem": "", "obs": "Emprestado pelo Red Bull Bragantino"},
+          {"nome": "Minda", "idade": 23, "url_imagem": ""},
+          {"nome": "Cuello", "idade": 26, "url_imagem": ""},
+          {"nome": "Cauã Soares", "idade": 18, "url_imagem": ""},
+          {"nome": "Dudu", "idade": 34, "url_imagem": ""}
+        ]
+      }
+    },
+    {
+      "id": "bahia",
+      "nome": "Bahia",
+      "sigla": "BAH",
+      "url_escudo": "",
+      "cores": {"primaria": "#005ca9", "secundaria": "#ed1c24"},
+      "fonte_elenco": "Wikipedia (en), atualizado em 22/09/2026",
+      "elenco": {
+        "goleiros": [
+          {"nome": "Ronaldo", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/8a/2025/05/14/ronaldo-goleiro-do-bahia-1747224105532_v2_80x80.png"},
+          {"nome": "Herrera", "idade": 34, "url_imagem": ""},
+          {"nome": "Léo Vieira", "idade": 36, "url_imagem": ""}
+        ],
+        "laterais": [
+          {"nome": "Román Gómez", "idade": 22, "url_imagem": ""},
+          {"nome": "Luciano Juba", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/62/2025/05/14/luciano-juba-lateral-do-bahia-1747224549073_v2_80x80.png"},
+          {"nome": "Zé Guilherme", "idade": 21, "url_imagem": ""}
+        ],
+        "zagueiros": [
+          {"nome": "Moreno", "idade": 25, "url_imagem": ""},
+          {"nome": "Kanu", "idade": 29, "url_imagem": ""},
+          {"nome": "David Duarte", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/fe/2025/05/14/david-duarte-zagueiro-do-bahia-1747224825340_v2_80x80.png"},
+          {"nome": "Luiz Gustavo", "idade": 20, "url_imagem": ""},
+          {"nome": "Marcos Victor", "idade": 24, "url_imagem": ""}
+        ],
+        "meio-campistas": [
+          {"nome": "Acevedo", "idade": 27, "url_imagem": ""},
+          {"nome": "Jean Lucas", "idade": 28, "url_imagem": ""},
+          {"nome": "Caio Alexandre", "idade": 27, "url_imagem": ""},
+          {"nome": "Éverton Ribeiro", "idade": 37, "url_imagem": ""},
+          {"nome": "Rodrigo Nestor", "idade": 26, "url_imagem": ""},
+          {"nome": "Erick", "idade": 29, "url_imagem": ""},
+          {"nome": "Michel Araújo", "idade": 30, "url_imagem": ""},
+          {"nome": "Lautaro López", "idade": 21, "url_imagem": "", "obs": "Emprestado pelo Montevideo City Torque"},
+          {"nome": "David Martins", "idade": 19, "url_imagem": ""}
+        ],
+        "atacantes": [
+          {"nome": "Ademir", "idade": 31, "url_imagem": ""},
+          {"nome": "Véliz", "idade": 23, "url_imagem": ""},
+          {"nome": "Willian José", "idade": 35, "url_imagem": ""},
+          {"nome": "Erick Pulga", "idade": 26, "url_imagem": ""},
+          {"nome": "Sanabria", "idade": 22, "url_imagem": ""},
+          {"nome": "Everaldo", "idade": 35, "url_imagem": "", "obs": "Emprestado pelo Fluminense"},
+          {"nome": "Kauê Furquim", "idade": 17, "url_imagem": ""},
+          {"nome": "Ruan Pablo", "idade": 18, "url_imagem": ""},
+          {"nome": "Kike Olivera", "idade": 24, "url_imagem": "", "obs": "Emprestado pelo Grêmio"}
+        ]
+      }
+    },
+    {
+      "id": "botafogo",
+      "nome": "Botafogo",
+      "sigla": "BOT",
+      "url_escudo": "",
+      "cores": {"primaria": "#000000", "secundaria": "#ffffff"},
+      "fonte_elenco": "Wikipedia (en), atualizado em 22/09/2026",
+      "elenco": {
+        "goleiros": [
+          {"nome": "Gabriel Batista", "idade": 28, "url_imagem": ""},
+          {"nome": "Warleson", "idade": 30, "url_imagem": ""}
+        ],
+        "laterais": [
+          {"nome": "Vitinho", "idade": 27, "url_imagem": ""},
+          {"nome": "Ponte", "idade": 23, "url_imagem": ""},
+          {"nome": "Alex Telles", "idade": 33, "url_imagem": ""},
+          {"nome": "Marçal", "idade": 37, "url_imagem": ""},
+          {"nome": "Paulinho", "idade": 31, "url_imagem": ""},
+          {"nome": "Kadu", "idade": 21, "url_imagem": "", "obs": "Emprestado pelo Remo</small>"}
+        ],
+        "zagueiros": [
+          {"nome": "Arthur Chaves", "idade": 25, "url_imagem": "", "obs": "Emprestado pelo Hoffenheim 1899</small>"},
+          {"nome": "Ferraresi", "idade": 28, "url_imagem": ""},
+          {"nome": "Anthony", "idade": 21, "url_imagem": ""},
+          {"nome": "Kaio Pantaleão", "idade": 31, "url_imagem": ""},
+          {"nome": "Monzón", "idade": 25, "url_imagem": ""},
+          {"nome": "Gabriel Justino", "idade": 20, "url_imagem": ""}
+        ],
+        "meio-campistas": [
+          {"nome": "Medina", "idade": 24, "url_imagem": ""},
+          {"nome": "Danilo", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/f1/2025/09/08/danilo-meio-campista-do-botafogo-1757335729417_v2_80x80.png"},
+          {"nome": "Montoro", "idade": 19, "url_imagem": ""},
+          {"nome": "Barrera", "idade": 20, "url_imagem": ""},
+          {"nome": "Allan", "idade": 35, "url_imagem": ""},
+          {"nome": "Huguinho", "idade": 19, "url_imagem": ""},
+          {"nome": "Edenilson", "idade": 36, "url_imagem": ""},
+          {"nome": "Andrade", "idade": 23, "url_imagem": ""}
+        ],
+        "atacantes": [
+          {"nome": "Júnior Santos", "idade": 32, "url_imagem": "", "obs": "Emprestado pelo Atlético Mineiro</small>"},
+          {"nome": "Tiquinho Soares", "idade": 35, "url_imagem": ""},
+          {"nome": "Matheus Martins", "idade": 23, "url_imagem": ""},
+          {"nome": "Arthur Cabral", "idade": 28, "url_imagem": ""},
+          {"nome": "Ziyech", "idade": 33, "url_imagem": ""},
+          {"nome": "Barría", "idade": 19, "url_imagem": ""},
+          {"nome": "Kauan Toledo", "idade": 20, "url_imagem": ""},
+          {"nome": "Villalba", "idade": 25, "url_imagem": ""},
+          {"nome": "Lucas Emanuel", "idade": 17, "url_imagem": ""},
+          {"nome": "Danilo Pereira", "idade": 27, "url_imagem": "", "obs": "Emprestado pelo Rangers</small>"}
+        ]
+      }
+    },
+    {
+      "id": "chapecoense",
+      "nome": "Chapecoense",
+      "sigla": "CHA",
+      "url_escudo": "",
+      "cores": {"primaria": "#00843d", "secundaria": "#ffffff"},
+      "fonte_elenco": "Wikipedia (en), atualizado em 01/12/2026",
+      "elenco": {
+        "goleiros": [
+          {"nome": "Gabriel Werner", "idade": 23, "url_imagem": ""},
+          {"nome": "Matheus Aurélio", "idade": 27, "url_imagem": "", "obs": "Emprestado pelo Tombense}}"},
+          {"nome": "Kainã", "idade": null, "url_imagem": ""},
+          {"nome": "Anderson", "idade": 28, "url_imagem": ""}
+        ],
+        "laterais": [
+          {"nome": "Heitor", "idade": 26, "url_imagem": ""},
+          {"nome": "Mancha", "idade": 25, "url_imagem": ""},
+          {"nome": "Fernando", "idade": 27, "url_imagem": ""},
+          {"nome": "Bruno Tubarão", "idade": 31, "url_imagem": ""},
+          {"nome": "Everton", "idade": 31, "url_imagem": ""},
+          {"nome": "Bruno Pacheco", "idade": 34, "url_imagem": ""}
+        ],
+        "zagueiros": [
+          {"nome": "Eduardo Doma", "idade": 28, "url_imagem": ""},
+          {"nome": "Rafael Thyere", "idade": 33, "url_imagem": ""},
+          {"nome": "Kauan Faria", "idade": 23, "url_imagem": ""},
+          {"nome": "Victor Caetano", "idade": 29, "url_imagem": ""},
+          {"nome": "Vinicius Eduardo", "idade": 21, "url_imagem": ""}
+        ],
+        "meio-campistas": [
+          {"nome": "Robert Santos", "idade": 23, "url_imagem": "", "obs": "Emprestado pelo Atlético Mineiro}}"},
+          {"nome": "Giovanni Augusto", "idade": 37, "url_imagem": ""},
+          {"nome": "Bruno Matias", "idade": 27, "url_imagem": ""},
+          {"nome": "Vinicius Balieiro", "idade": 27, "url_imagem": ""},
+          {"nome": "David Antunes", "idade": 21, "url_imagem": ""},
+          {"nome": "Max Alves", "idade": 25, "url_imagem": "", "obs": "Emprestado pelo Cuiabá}}"},
+          {"nome": "Camilo", "idade": 27, "url_imagem": "", "obs": "Emprestado pelo Grêmio}}"},
+          {"nome": "Rosivan", "idade": 26, "url_imagem": ""},
+          {"nome": "Carvalho", "idade": 21, "url_imagem": ""},
+          {"nome": "Yago Felipe", "idade": 31, "url_imagem": ""},
+          {"nome": "Rafael Carvalheira", "idade": 27, "url_imagem": ""}
+        ],
+        "atacantes": [
+          {"nome": "Marcinho", "idade": 31, "url_imagem": ""},
+          {"nome": "Túlio Eduardo", "idade": 22, "url_imagem": ""},
+          {"nome": "Rossi", "idade": 24, "url_imagem": "", "obs": "Emprestado pelo Toluca}}"},
+          {"nome": "Maurício Garcez", "idade": 29, "url_imagem": ""},
+          {"nome": "Rubens Ricoldi", "idade": 23, "url_imagem": ""},
+          {"nome": "Borrero", "idade": 24, "url_imagem": ""},
+          {"nome": "Ramírez", "idade": 32, "url_imagem": "", "obs": "Emprestado pelo Atlético Goianiense}}"}
+        ]
+      }
+    },
+    {
+      "id": "corinthians",
+      "nome": "Corinthians",
+      "sigla": "COR",
+      "url_escudo": "",
+      "cores": {"primaria": "#000000", "secundaria": "#ffffff"},
+      "fonte_elenco": "Wikipedia (en), atualizado em 13/09/2026",
+      "elenco": {
+        "goleiros": [
+          {"nome": "Hugo Souza", "idade": 27, "url_imagem": ""},
+          {"nome": "Felipe Longo", "idade": 21, "url_imagem": ""},
+          {"nome": "Kauê", "idade": 22, "url_imagem": ""}
+        ],
+        "laterais": [
+          {"nome": "Matheuzinho", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/79/2025/05/08/matheuzinho-lateral-do-corinthians-1746702865393_v2_80x80.png"},
+          {"nome": "Milans", "idade": 24, "url_imagem": ""},
+          {"nome": "Matheus Bidu", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/ed/2025/05/08/matheus-bidu-zagueiro-do-corinthians-1746702803016_v2_80x80.png"},
+          {"nome": "Angileri", "idade": 32, "url_imagem": ""},
+          {"nome": "Hugo Farias", "idade": 29, "url_imagem": ""}
+        ],
+        "zagueiros": [
+          {"nome": "Gabriel Paulista", "idade": 36, "url_imagem": ""},
+          {"nome": "João Pedro", "idade": 22, "url_imagem": ""},
+          {"nome": "André Ramalho", "idade": 34, "url_imagem": ""},
+          {"nome": "Gustavo Henrique", "idade": 33, "url_imagem": "https://imguol.com/c/esporte/88/2025/05/08/gustavo-henrique-zagueiro-do-corinthians-1746702535870_v2_80x80.png"},
+          {"nome": "Iago Machado", "idade": 17, "url_imagem": ""}
+        ],
+        "meio-campistas": [
+          {"nome": "Breno Bidon", "idade": 21, "url_imagem": "https://imguol.com/c/esporte/7f/2025/05/08/breno-bidon-meio-campista-do-corinthians-1746703548618_v2_80x80.png"},
+          {"nome": "Garro", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/09/2025/05/08/rodrigo-garro-meio-campista-do-corinthians-1746703160244_v2_80x80.png"},
+          {"nome": "Vitinho", "idade": 33, "url_imagem": ""},
+          {"nome": "Raniele", "idade": 29, "url_imagem": ""},
+          {"nome": "Carrillo", "idade": 35, "url_imagem": ""},
+          {"nome": "Matheus Pereira", "idade": 28, "url_imagem": "", "obs": "Emprestado pelo Fortaleza"},
+          {"nome": "Allan", "idade": 29, "url_imagem": "", "obs": "Emprestado pelo Flamengo"},
+          {"nome": "Charles", "idade": 30, "url_imagem": ""},
+          {"nome": "André", "idade": 20, "url_imagem": ""},
+          {"nome": "Labyad", "idade": 33, "url_imagem": ""},
+          {"nome": "Luiz Gustavo", "idade": 20, "url_imagem": ""},
+          {"nome": "Lingard", "idade": 33, "url_imagem": ""},
+          {"nome": "Alex Santana", "idade": 31, "url_imagem": ""}
+        ],
+        "atacantes": [
+          {"nome": "Yuri Alberto", "idade": 25, "url_imagem": ""},
+          {"nome": "Memphis", "idade": 32, "url_imagem": ""},
+          {"nome": "Pedro Raul", "idade": 30, "url_imagem": ""},
+          {"nome": "Kayke", "idade": 22, "url_imagem": ""},
+          {"nome": "Kaio César", "idade": 22, "url_imagem": "", "obs": "Emprestado pelo Al-Hilal"},
+          {"nome": "Gui Negão", "idade": 19, "url_imagem": ""},
+          {"nome": "Dieguinho", "idade": 19, "url_imagem": ""}
+        ]
+      }
+    },
+    {
+      "id": "coritiba",
+      "nome": "Coritiba",
+      "sigla": "CFC",
+      "url_escudo": "",
+      "cores": {"primaria": "#00693e", "secundaria": "#ffffff"},
+      "fonte_elenco": "Wikipedia (en), atualizado em 27/09/2026",
+      "elenco": {
+        "goleiros": [
+          {"nome": "Pedro Morisco", "idade": 22, "url_imagem": ""},
+          {"nome": "Keiller", "idade": 30, "url_imagem": "", "obs": "Emprestado pelo Internacional}}"},
+          {"nome": "Pedro Rangel", "idade": 26, "url_imagem": ""},
+          {"nome": "Benassi", "idade": null, "url_imagem": ""}
+        ],
+        "laterais": [
+          {"nome": "Tinga", "idade": 33, "url_imagem": ""},
+          {"nome": "Felipe Jonatan", "idade": 28, "url_imagem": ""},
+          {"nome": "Bustos", "idade": 30, "url_imagem": ""},
+          {"nome": "Bruno Melo", "idade": 34, "url_imagem": ""},
+          {"nome": "Rodrigo Gelado", "idade": 23, "url_imagem": ""},
+          {"nome": "Lucas Taverna", "idade": 19, "url_imagem": ""}
+        ],
+        "zagueiros": [
+          {"nome": "Maicon", "idade": 38, "url_imagem": ""},
+          {"nome": "Rodrigo Moledo", "idade": 39, "url_imagem": ""},
+          {"nome": "Thiago Santos", "idade": 37, "url_imagem": ""},
+          {"nome": "Tiago Cóser", "idade": 22, "url_imagem": ""},
+          {"nome": "Jacy Maranhão", "idade": 29, "url_imagem": ""}
+        ],
+        "meio-campistas": [
+          {"nome": "Fonseca", "idade": 28, "url_imagem": "", "obs": "Emprestado pelo León}}"},
+          {"nome": "Josué", "idade": 36, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/1b/2026/11/16/josue-jogador-do-coritiba-1794866047962_v2_80x80.png"},
+          {"nome": "Ararat", "idade": null, "url_imagem": "", "obs": "Emprestado pelo Independiente Yumbo}}"},
+          {"nome": "Sebastián Gómez", "idade": 30, "url_imagem": ""},
+          {"nome": "Richard", "idade": 32, "url_imagem": ""},
+          {"nome": "Vini Paulista", "idade": 25, "url_imagem": ""},
+          {"nome": "Gustavo Silva", "idade": 24, "url_imagem": ""},
+          {"nome": "Vitor Tissi", "idade": 19, "url_imagem": ""}
+        ],
+        "atacantes": [
+          {"nome": "Lavega", "idade": 21, "url_imagem": "", "obs": "Emprestado pelo Fluminense}}"},
+          {"nome": "Lucas Ronier", "idade": 22, "url_imagem": ""},
+          {"nome": "Ocampo", "idade": 27, "url_imagem": ""},
+          {"nome": "Paulo Roberto", "idade": 21, "url_imagem": ""},
+          {"nome": "Keno", "idade": 37, "url_imagem": "", "obs": "Emprestado pelo Fluminense}}"},
+          {"nome": "Fabinho", "idade": 27, "url_imagem": ""},
+          {"nome": "Pedro Rocha", "idade": 32, "url_imagem": ""},
+          {"nome": "Breno Lopes", "idade": 30, "url_imagem": ""},
+          {"nome": "Renato Marques", "idade": 22, "url_imagem": "", "obs": "Emprestado pelo Mirassol}}"},
+          {"nome": "Rodrigo Rodrigues", "idade": 30, "url_imagem": ""}
+        ]
+      }
+    },
+    {
+      "id": "cruzeiro",
+      "nome": "Cruzeiro",
+      "sigla": "CRU",
+      "url_escudo": "",
+      "cores": {"primaria": "#003da5", "secundaria": "#ffffff"},
+      "fonte_elenco": "Wikipedia (en), atualizado em 12/09/2026",
+      "elenco": {
+        "goleiros": [
+          {"nome": "Cássio", "idade": 39, "url_imagem": ""},
+          {"nome": "Marcelo Eráclito", "idade": null, "url_imagem": ""},
+          {"nome": "Léo Aragão", "idade": 24, "url_imagem": ""},
+          {"nome": "Vitor Lamounier", "idade": null, "url_imagem": ""},
+          {"nome": "Otávio", "idade": 20, "url_imagem": ""}
+        ],
+        "laterais": [
+          {"nome": "Kauã Moraes", "idade": 20, "url_imagem": ""},
+          {"nome": "Viña", "idade": 29, "url_imagem": "", "obs": "Emprestado pelo Flamengo"},
+          {"nome": "William", "idade": 31, "url_imagem": ""},
+          {"nome": "Fagner", "idade": 37, "url_imagem": ""},
+          {"nome": "Rojas", "idade": 29, "url_imagem": ""}
+        ],
+        "zagueiros": [
+          {"nome": "Fabrício Bruno", "idade": 30, "url_imagem": ""},
+          {"nome": "Villalba", "idade": 32, "url_imagem": ""},
+          {"nome": "Jonathan Jesus", "idade": 22, "url_imagem": ""},
+          {"nome": "João Marcelo", "idade": 26, "url_imagem": ""}
+        ],
+        "meio-campistas": [
+          {"nome": "Zé Lucas", "idade": 18, "url_imagem": ""},
+          {"nome": "Matheus Henrique", "idade": 28, "url_imagem": ""},
+          {"nome": "Gerson", "idade": 29, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/77/2026/03/24/gerson-jogador-do-cruzeiro-1774385637192_v2_80x80.png"},
+          {"nome": "Matheus Pereira", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/ca/2025/05/08/matheus-pereira-jogador-do-cruzeiro-1746718123800_v2_80x80.png"},
+          {"nome": "Lucas Silva", "idade": 33, "url_imagem": ""},
+          {"nome": "Romero", "idade": 32, "url_imagem": ""},
+          {"nome": "Rhuan Gabriel", "idade": 20, "url_imagem": ""}
+        ],
+        "atacantes": [
+          {"nome": "Bruno Rodrigues", "idade": 29, "url_imagem": "", "obs": "Emprestado pelo Palmeiras"},
+          {"nome": "Marquinhos", "idade": 23, "url_imagem": ""},
+          {"nome": "Sinisterra", "idade": 27, "url_imagem": ""},
+          {"nome": "Kaio Jorge", "idade": 24, "url_imagem": "https://imguol.com/c/esporte/44/2025/05/08/kaio-jorge-jogador-do-cruzeiro-1746721078620_v2_80x80.png"},
+          {"nome": "Wesley", "idade": 21, "url_imagem": "", "obs": "Emprestado pelo Al Nassr"},
+          {"nome": "Villarreal", "idade": 21, "url_imagem": ""},
+          {"nome": "Rayan Lelis", "idade": 19, "url_imagem": ""},
+          {"nome": "Costa", "idade": 21, "url_imagem": "", "obs": "Emprestado pelo Al-Ettifaq"},
+          {"nome": "Kaique Kenji", "idade": 20, "url_imagem": ""},
+          {"nome": "Gabriel Pec", "idade": 25, "url_imagem": ""},
+          {"nome": "Wanderson", "idade": 32, "url_imagem": ""},
+          {"nome": "Luciano Rodríguez", "idade": 23, "url_imagem": "", "obs": "Emprestado pelo Neom"},
+          {"nome": "Arroyo", "idade": 20, "url_imagem": ""},
+          {"nome": "Rodriguinho", "idade": 23, "url_imagem": ""},
+          {"nome": "Chico da Costa", "idade": 31, "url_imagem": ""}
+        ]
+      }
+    },
+    {
+      "id": "flamengo",
+      "nome": "Flamengo",
+      "sigla": "FLA",
+      "url_escudo": "",
+      "cores": {"primaria": "#c4161c", "secundaria": "#000000"},
+      "fonte_elenco": "Wikipedia (en), atualizado em 19/09/2026",
+      "elenco": {
+        "goleiros": [
+          {"nome": "Rossi", "idade": 31, "url_imagem": ""},
+          {"nome": "Andrew", "idade": 25, "url_imagem": ""},
+          {"nome": "Dyogo Alves", "idade": 22, "url_imagem": ""}
+        ],
+        "laterais": [
+          {"nome": "Varela", "idade": 33, "url_imagem": "https://imguol.com/c/esporte/90/2025/09/08/varela-lateral-do-flamengo-1757338511107_v2_80x80.jpg"},
+          {"nome": "Ayrton Lucas", "idade": 29, "url_imagem": ""},
+          {"nome": "Emerson Royal", "idade": 27, "url_imagem": ""},
+          {"nome": "Alex Sandro", "idade": 35, "url_imagem": ""}
+        ],
+        "zagueiros": [
+          {"nome": "Léo Ortiz", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/a3/2025/09/08/leo-ortiz-zagueiro-do-flamengo-1757338325160_v2_80x80.jpg"},
+          {"nome": "Léo Pereira", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/dc/2025/09/08/leo-pereira-zagueiro-do-flamengo-1757338267320_v2_80x80.jpg"},
+          {"nome": "Danilo", "idade": 35, "url_imagem": ""},
+          {"nome": "Vitão", "idade": 26, "url_imagem": ""},
+          {"nome": "João Victor", "idade": 19, "url_imagem": ""}
+        ],
+        "meio-campistas": [
+          {"nome": "Pulgar", "idade": 32, "url_imagem": ""},
+          {"nome": "Saúl", "idade": 32, "url_imagem": ""},
+          {"nome": "Arrascaeta", "idade": 32, "url_imagem": ""},
+          {"nome": "Paquetá", "idade": 29, "url_imagem": "https://imguol.com/c/entretenimento/flash/12/2026/03/04/lucas-paqueta-do-flamengo-1772669746475_v2_80x80.png"},
+          {"nome": "Carrascal", "idade": 28, "url_imagem": ""},
+          {"nome": "De la Cruz", "idade": 29, "url_imagem": ""},
+          {"nome": "Jorginho", "idade": 34, "url_imagem": "https://imguol.com/c/esporte/91/2025/09/08/jorginho-volante-do-flamengo-1757338796304_v2_80x80.jpg"},
+          {"nome": "Evertton Araújo", "idade": 23, "url_imagem": ""}
+        ],
+        "atacantes": [
+          {"nome": "Luiz Araújo", "idade": 30, "url_imagem": ""},
+          {"nome": "Pedro", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/91/2025/09/08/pedro-atacante-do-flamengo-1757339225295_v2_80x80.jpg"},
+          {"nome": "Valencia", "idade": 23, "url_imagem": ""},
+          {"nome": "Samuel Lino", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/53/2025/09/08/samuel-lino-atacante-do-flamengo-1757339387938_v2_80x80.jpg"},
+          {"nome": "Plata", "idade": 26, "url_imagem": ""},
+          {"nome": "Bruno Henrique", "idade": 35, "url_imagem": ""},
+          {"nome": "Freitas", "idade": 20, "url_imagem": ""}
+        ]
+      }
+    },
+    {
+      "id": "fluminense",
+      "nome": "Fluminense",
+      "sigla": "FLU",
+      "url_escudo": "",
+      "cores": {"primaria": "#7a1437", "secundaria": "#00613c"},
+      "fonte_elenco": "Wikipedia (en), atualizado em 22/09/2026",
+      "elenco": {
+        "goleiros": [
+          {"nome": "Fábio", "idade": 46, "url_imagem": "https://imguol.com/c/esporte/8a/2025/03/28/fabio-goleiro-do-fluminense-1743164819347_v2_80x80.png"},
+          {"nome": "Marcelo Pitaluga", "idade": 23, "url_imagem": ""},
+          {"nome": "Vitor Eudes", "idade": 28, "url_imagem": ""}
+        ],
+        "laterais": [
+          {"nome": "Samuel Xavier", "idade": 36, "url_imagem": ""},
+          {"nome": "Renê", "idade": 34, "url_imagem": ""},
+          {"nome": "Guilherme Arana", "idade": 29, "url_imagem": ""},
+          {"nome": "Guga", "idade": 28, "url_imagem": ""},
+          {"nome": "Júlio Fidelis", "idade": 20, "url_imagem": ""}
+        ],
+        "zagueiros": [
+          {"nome": "Thiago Silva", "idade": 42, "url_imagem": ""},
+          {"nome": "Ignácio", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/2e/2025/03/28/ignacio-jogador-do-fluminense-1743165125504_v2_80x80.png"},
+          {"nome": "Igor Rabello", "idade": 31, "url_imagem": ""},
+          {"nome": "Freytes", "idade": 26, "url_imagem": ""},
+          {"nome": "Millán", "idade": 28, "url_imagem": ""},
+          {"nome": "Jemmes", "idade": 26, "url_imagem": ""}
+        ],
+        "meio-campistas": [
+          {"nome": "Martinelli", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/63/2025/03/28/martinelli-jogador-do-fluminense-1743165565398_v2_80x80.png"},
+          {"nome": "Ganso", "idade": 37, "url_imagem": ""},
+          {"nome": "Savarino", "idade": 30, "url_imagem": ""},
+          {"nome": "Nonato", "idade": 28, "url_imagem": ""},
+          {"nome": "Alisson", "idade": 33, "url_imagem": "", "obs": "Emprestado pelo São Paulo</small>"},
+          {"nome": "Lucho Acosta", "idade": 32, "url_imagem": ""},
+          {"nome": "Hércules", "idade": 26, "url_imagem": ""},
+          {"nome": "Otávio", "idade": 32, "url_imagem": ""}
+        ],
+        "atacantes": [
+          {"nome": "Hulk", "idade": 40, "url_imagem": ""},
+          {"nome": "John Kennedy", "idade": 24, "url_imagem": ""},
+          {"nome": "Germán Cano", "idade": 38, "url_imagem": ""},
+          {"nome": "Canobbio", "idade": 28, "url_imagem": ""},
+          {"nome": "Castillo", "idade": 27, "url_imagem": ""},
+          {"nome": "Riquelme", "idade": 19, "url_imagem": ""},
+          {"nome": "Soteldo", "idade": 29, "url_imagem": ""},
+          {"nome": "Serna", "idade": 28, "url_imagem": ""}
+        ]
+      }
+    },
+    {
+      "id": "gremio",
+      "nome": "Grêmio",
+      "sigla": "GRE",
+      "url_escudo": "",
+      "cores": {"primaria": "#0d80bf", "secundaria": "#000000"},
+      "fonte_elenco": "Wikipedia (en), atualizado em 14/09/2026",
+      "elenco": {
+        "goleiros": [
+          {"nome": "Weverton", "idade": 38, "url_imagem": "https://imguol.com/c/esporte/a5/2025/03/29/weverton-goleiro-do-palmeiras-1743259602214_v2_80x80.png"},
+          {"nome": "Gabriel Grando", "idade": 26, "url_imagem": ""},
+          {"nome": "Thiago Beltrame", "idade": 23, "url_imagem": ""},
+          {"nome": "Gabriel Menegon", "idade": 18, "url_imagem": ""}
+        ],
+        "laterais": [
+          {"nome": "Marcos Rocha", "idade": 37, "url_imagem": ""},
+          {"nome": "João Pedro", "idade": 30, "url_imagem": ""},
+          {"nome": "Marlon", "idade": 29, "url_imagem": ""},
+          {"nome": "Diego Caito", "idade": 22, "url_imagem": "", "obs": "Emprestado pelo Goiás"},
+          {"nome": "Caio Paulista", "idade": 28, "url_imagem": "", "obs": "Emprestado pelo Palmeiras"},
+          {"nome": "Pedro Gabriel", "idade": 19, "url_imagem": ""}
+        ],
+        "zagueiros": [
+          {"nome": "Balbuena", "idade": 35, "url_imagem": ""},
+          {"nome": "Wagner Leonardo", "idade": 27, "url_imagem": ""},
+          {"nome": "Kannemann", "idade": 35, "url_imagem": ""},
+          {"nome": "Gustavo Martins", "idade": 24, "url_imagem": ""},
+          {"nome": "Athos", "idade": null, "url_imagem": ""},
+          {"nome": "Luis Eduardo", "idade": 18, "url_imagem": ""},
+          {"nome": "Wallace", "idade": 21, "url_imagem": ""}
+        ],
+        "meio-campistas": [
+          {"nome": "Nardoni", "idade": 24, "url_imagem": ""},
+          {"nome": "Noriega", "idade": 25, "url_imagem": ""},
+          {"nome": "Krovinović", "idade": 31, "url_imagem": ""},
+          {"nome": "Danilo Barbosa", "idade": 30, "url_imagem": ""},
+          {"nome": "Dodi", "idade": 30, "url_imagem": ""},
+          {"nome": "Villasanti", "idade": 29, "url_imagem": ""},
+          {"nome": "Tiago", "idade": 18, "url_imagem": ""},
+          {"nome": "Roger", "idade": 18, "url_imagem": ""},
+          {"nome": "Riquelme", "idade": 20, "url_imagem": ""}
+        ],
+        "atacantes": [
+          {"nome": "Pavón", "idade": 30, "url_imagem": ""},
+          {"nome": "Amuzu", "idade": 27, "url_imagem": ""},
+          {"nome": "Tetê", "idade": 26, "url_imagem": ""},
+          {"nome": "Braithwaite", "idade": 35, "url_imagem": ""},
+          {"nome": "Matheus Nascimento", "idade": 22, "url_imagem": ""},
+          {"nome": "Jovane Cabral", "idade": 28, "url_imagem": ""},
+          {"nome": "Carlos Vinícius", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/b0/2025/07/28/carlos-vinicius-atacante-do-gremio-1753729355630_v2_80x80.png"},
+          {"nome": "Enamorado", "idade": 27, "url_imagem": ""}
+        ]
+      }
+    },
+    {
+      "id": "internacional",
+      "nome": "Internacional",
+      "sigla": "INT",
+      "url_escudo": "",
+      "cores": {"primaria": "#e5050f", "secundaria": "#ffffff"},
+      "fonte_elenco": "Wikipedia (en), atualizado em 01/11/2026",
+      "elenco": {
+        "goleiros": [
+          {"nome": "Rochet", "idade": 33, "url_imagem": ""},
+          {"nome": "Anthoni", "idade": 24, "url_imagem": ""},
+          {"nome": "Kauan Jesus", "idade": 23, "url_imagem": ""},
+          {"nome": "Matheus Cunha", "idade": 25, "url_imagem": "", "obs": "Emprestado pelo Cruzeiro"},
+          {"nome": "Diego Esser", "idade": null, "url_imagem": ""}
+        ],
+        "laterais": [
+          {"nome": "Matheus Bahia", "idade": 27, "url_imagem": ""},
+          {"nome": "Bernabei", "idade": 26, "url_imagem": ""},
+          {"nome": "Braian Aguirre", "idade": 26, "url_imagem": ""}
+        ],
+        "zagueiros": [
+          {"nome": "Maripán", "idade": 32, "url_imagem": ""},
+          {"nome": "Félix Torres", "idade": 29, "url_imagem": "", "obs": "Emprestado pelo Corinthians"},
+          {"nome": "Bruno Gomes", "idade": 25, "url_imagem": ""},
+          {"nome": "Juninho", "idade": 31, "url_imagem": ""},
+          {"nome": "Mercado", "idade": 39, "url_imagem": ""},
+          {"nome": "Victor Gabriel", "idade": 22, "url_imagem": ""}
+        ],
+        "meio-campistas": [
+          {"nome": "Villagra", "idade": 25, "url_imagem": ""},
+          {"nome": "Bruno Henrique", "idade": 37, "url_imagem": ""},
+          {"nome": "Alan Patrick", "idade": 35, "url_imagem": ""},
+          {"nome": "Ronaldo", "idade": 30, "url_imagem": ""},
+          {"nome": "Paulinho", "idade": 29, "url_imagem": ""},
+          {"nome": "Thiago Maia", "idade": 29, "url_imagem": ""},
+          {"nome": "Calebe", "idade": 26, "url_imagem": "", "obs": "Emprestado pelo Fortaleza"}
+        ],
+        "atacantes": [
+          {"nome": "Carbonero", "idade": 27, "url_imagem": ""},
+          {"nome": "Alerrandro", "idade": 26, "url_imagem": "", "obs": "Emprestado pelo CSKA Moscow"},
+          {"nome": "Kayky", "idade": 23, "url_imagem": "", "obs": "Emprestado pelo Bahia"},
+          {"nome": "Eliasson", "idade": 30, "url_imagem": "", "obs": "Emprestado pelo AEK Athens"},
+          {"nome": "Sanabria", "idade": 30, "url_imagem": ""},
+          {"nome": "Vitinho", "idade": 27, "url_imagem": ""}
+        ]
+      }
+    },
+    {
+      "id": "mirassol",
+      "nome": "Mirassol",
+      "sigla": "MIR",
+      "url_escudo": "",
+      "cores": {"primaria": "#f5d10a", "secundaria": "#00824a"},
+      "fonte_elenco": "Wikipedia (en), atualizado em 22/09/2026",
+      "elenco": {
+        "goleiros": [
+          {"nome": "Georgemy", "idade": 31, "url_imagem": ""},
+          {"nome": "Walter", "idade": 39, "url_imagem": ""},
+          {"nome": "Alex Muralha", "idade": 37, "url_imagem": ""},
+          {"nome": "Thomazella", "idade": 36, "url_imagem": ""}
+        ],
+        "laterais": [
+          {"nome": "Reinaldo", "idade": 37, "url_imagem": ""},
+          {"nome": "Victor Luis", "idade": 33, "url_imagem": ""},
+          {"nome": "Elias", "idade": 27, "url_imagem": "", "obs": "Emprestado pelo Vila Nova"},
+          {"nome": "Daniel Borges", "idade": 33, "url_imagem": ""},
+          {"nome": "Igor Formiga", "idade": 27, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/58/2026/11/16/igor-formiga-lateral-do-mirassol-1794865560902_v2_80x80.png"}
+        ],
+        "zagueiros": [
+          {"nome": "Lucas Oliveira", "idade": 30, "url_imagem": ""},
+          {"nome": "Willian Machado", "idade": 30, "url_imagem": ""},
+          {"nome": "João Victor", "idade": 29, "url_imagem": ""},
+          {"nome": "Gabriel Knesowitsch", "idade": 23, "url_imagem": "", "obs": "Emprestado pelo Cuiabá"},
+          {"nome": "Marcelinho", "idade": null, "url_imagem": ""}
+        ],
+        "meio-campistas": [
+          {"nome": "Japa", "idade": 22, "url_imagem": "", "obs": "Emprestado pelo Cruzeiro"},
+          {"nome": "Shaylon", "idade": 29, "url_imagem": ""},
+          {"nome": "Denilson", "idade": 25, "url_imagem": ""},
+          {"nome": "Chico Kim", "idade": 33, "url_imagem": ""},
+          {"nome": "José Aldo", "idade": 28, "url_imagem": ""},
+          {"nome": "Neto Moura", "idade": 30, "url_imagem": ""},
+          {"nome": "Eduardo", "idade": 37, "url_imagem": ""},
+          {"nome": "Gustavo Cazonatti", "idade": 30, "url_imagem": ""},
+          {"nome": "Wallisson", "idade": 29, "url_imagem": ""}
+        ],
+        "atacantes": [
+          {"nome": "Zé Roberto", "idade": 33, "url_imagem": ""},
+          {"nome": "Negueba", "idade": 27, "url_imagem": ""},
+          {"nome": "Gustavo Silva", "idade": 29, "url_imagem": ""},
+          {"nome": "Fernandinho", "idade": 29, "url_imagem": ""},
+          {"nome": "Bruno Santos", "idade": 30, "url_imagem": ""},
+          {"nome": "Alesson", "idade": 27, "url_imagem": ""},
+          {"nome": "Edson Carioca", "idade": 29, "url_imagem": ""},
+          {"nome": "Carlos Eduardo", "idade": 30, "url_imagem": ""},
+          {"nome": "André Luis", "idade": 32, "url_imagem": ""}
+        ]
+      }
+    },
+    {
+      "id": "palmeiras",
+      "nome": "Palmeiras",
+      "sigla": "PAL",
+      "url_escudo": "",
+      "cores": {"primaria": "#006437", "secundaria": "#ffffff"},
+      "fonte_elenco": "Wikipedia (en), atualizado em 01/09/2026",
+      "elenco": {
+        "goleiros": [
+          {"nome": "Carlos Miguel", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/b9/2025/08/24/carlos-miguel-goleiro-do-palmeiras-1756077737391_v2_80x80.png"},
+          {"nome": "Marcelo Lomba", "idade": 39, "url_imagem": ""},
+          {"nome": "Bruno Bertinato", "idade": 28, "url_imagem": ""}
+        ],
+        "laterais": [
+          {"nome": "Giay", "idade": 22, "url_imagem": "https://imguol.com/c/esporte/2b/2025/03/29/agustin-giay-lateral-do-palmeiras-1743263468925_v2_80x80.png"},
+          {"nome": "Jefté", "idade": 22, "url_imagem": ""},
+          {"nome": "Khellven", "idade": 25, "url_imagem": ""},
+          {"nome": "Piquerez", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/ad/2025/03/29/piquerez-lateral-do-palmeiras-1743263286635_v2_80x80.png"},
+          {"nome": "Arthur Gabriel", "idade": 21, "url_imagem": ""}
+        ],
+        "zagueiros": [
+          {"nome": "Barboza", "idade": 31, "url_imagem": ""},
+          {"nome": "Bruno Fuchs", "idade": 27, "url_imagem": ""},
+          {"nome": "Gustavo Gómez", "idade": 33, "url_imagem": "https://imguol.com/c/esporte/93/2025/03/29/gustavo-gomez-zagueiro-do-palmeiras-1743260000903_v2_80x80.png"},
+          {"nome": "Murilo", "idade": 29, "url_imagem": ""},
+          {"nome": "Luiz Benedetti", "idade": 20, "url_imagem": ""}
+        ],
+        "meio-campistas": [
+          {"nome": "Felipe Anderson", "idade": 33, "url_imagem": ""},
+          {"nome": "Andreas Pereira", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/cd/2025/09/05/andreas-pereira-meio-campista-do-palmeiras-1757081416418_v2_80x80.png"},
+          {"nome": "Marlon Freitas", "idade": 31, "url_imagem": ""},
+          {"nome": "Maurício", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/91/2025/03/29/mauricio-meio-campista-do-palmeiras-1743263675718_v2_80x80.png"},
+          {"nome": "Lucas Evangelista", "idade": 31, "url_imagem": ""},
+          {"nome": "Emiliano Martínez", "idade": 27, "url_imagem": ""},
+          {"nome": "Larson", "idade": 21, "url_imagem": ""}
+        ],
+        "atacantes": [
+          {"nome": "Vitor Roque", "idade": 21, "url_imagem": ""},
+          {"nome": "Paulinho", "idade": 26, "url_imagem": ""},
+          {"nome": "Arias", "idade": 29, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/04/2026/11/16/arias-atacante-do-palmeiras-1794866395158_v2_80x80.png"},
+          {"nome": "Ramón Sosa", "idade": 27, "url_imagem": ""},
+          {"nome": "Flaco López", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/0d/2025/03/29/flaco-lopez-atacante-do-palmeiras-1743264367966_v2_80x80.png"}
+        ]
+      }
+    },
+    {
+      "id": "bragantino",
+      "nome": "Red Bull Bragantino",
+      "sigla": "RBB",
+      "url_escudo": "",
+      "cores": {"primaria": "#d6001c", "secundaria": "#ffffff"},
+      "fonte_elenco": "Wikipedia (en), atualizado em 04/12/2026",
+      "elenco": {
+        "goleiros": [
+          {"nome": "Cleiton", "idade": 29, "url_imagem": ""},
+          {"nome": "Tiago Volpi", "idade": 35, "url_imagem": "https://imguol.com/c/esporte/ae/2025/05/09/tiago-volpi-goleiro-do-gremio-1746787746730_v2_80x80.jpg"},
+          {"nome": "Fabrício", "idade": 26, "url_imagem": ""},
+          {"nome": "Gustavo Reis", "idade": null, "url_imagem": ""}
+        ],
+        "laterais": [
+          {"nome": "Vanderlan", "idade": 24, "url_imagem": ""},
+          {"nome": "Sant'Anna", "idade": 29, "url_imagem": ""},
+          {"nome": "Juninho Capixaba", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/c8/2023/08/03/juninho-capixaba-lateral-do-red-bull-bragantino-1691089025033_v2_80x80.png"},
+          {"nome": "Hurtado", "idade": 24, "url_imagem": ""},
+          {"nome": "Cauê Nascimento", "idade": 19, "url_imagem": ""}
+        ],
+        "zagueiros": [
+          {"nome": "Guzmán Rodríguez", "idade": 26, "url_imagem": ""},
+          {"nome": "Eduardo Santos", "idade": 29, "url_imagem": ""},
+          {"nome": "Alix Vinicius", "idade": 27, "url_imagem": ""},
+          {"nome": "Gustavo Marques", "idade": 25, "url_imagem": ""}
+        ],
+        "meio-campistas": [
+          {"nome": "Fabinho", "idade": 24, "url_imagem": ""},
+          {"nome": "Eric Ramires", "idade": 26, "url_imagem": ""},
+          {"nome": "Nacho Sosa", "idade": 23, "url_imagem": ""},
+          {"nome": "Rodriguinho", "idade": 22, "url_imagem": ""},
+          {"nome": "Gustavo Neves", "idade": 22, "url_imagem": ""},
+          {"nome": "Patrick", "idade": 22, "url_imagem": "", "obs": "Emprestado pelo Atlético Mineiro"},
+          {"nome": "Matheus Fernandes", "idade": 28, "url_imagem": ""}
+        ],
+        "atacantes": [
+          {"nome": "Eduardo Sasha", "idade": 34, "url_imagem": ""},
+          {"nome": "Pitta", "idade": 27, "url_imagem": ""},
+          {"nome": "Fernando", "idade": 27, "url_imagem": ""},
+          {"nome": "Vinicinho", "idade": 22, "url_imagem": ""},
+          {"nome": "Bruno Gonçalves", "idade": 23, "url_imagem": ""},
+          {"nome": "Lucas Barbosa", "idade": 25, "url_imagem": ""},
+          {"nome": "Davi Gomes", "idade": 21, "url_imagem": ""},
+          {"nome": "Mosquera", "idade": 25, "url_imagem": ""},
+          {"nome": "Herrera", "idade": 23, "url_imagem": ""},
+          {"nome": "Wallace Yan", "idade": 21, "url_imagem": ""},
+          {"nome": "Marcelinho Braz", "idade": 22, "url_imagem": ""}
+        ]
+      }
+    },
+    {
+      "id": "remo",
+      "nome": "Remo",
+      "sigla": "REM",
+      "url_escudo": "",
+      "cores": {"primaria": "#0b1f4b", "secundaria": "#ffffff"},
+      "fonte_elenco": "Wikipedia (en), atualizado em 01/12/2026",
+      "elenco": {
+        "goleiros": [
+          {"nome": "Alexandre", "idade": null, "url_imagem": ""},
+          {"nome": "João Victor", "idade": null, "url_imagem": ""},
+          {"nome": "Marcelo Rangel", "idade": 38, "url_imagem": ""},
+          {"nome": "Ygor Vinhas", "idade": 32, "url_imagem": ""},
+          {"nome": "Ivan", "idade": 29, "url_imagem": ""}
+        ],
+        "laterais": [
+          {"nome": "Matheus Alexandre", "idade": 27, "url_imagem": "", "obs": "Emprestado pelo Sport"},
+          {"nome": "Marlon", "idade": 32, "url_imagem": ""},
+          {"nome": "Mayk", "idade": 27, "url_imagem": ""},
+          {"nome": "Marcelinho", "idade": 28, "url_imagem": ""},
+          {"nome": "João Lucas", "idade": 28, "url_imagem": "", "obs": "Emprestado pelo Grêmio"}
+        ],
+        "zagueiros": [
+          {"nome": "Matheus Felipe", "idade": 28, "url_imagem": ""},
+          {"nome": "Léo Andrade", "idade": 28, "url_imagem": ""},
+          {"nome": "Marllon", "idade": 34, "url_imagem": ""},
+          {"nome": "Tchamba", "idade": 28, "url_imagem": ""},
+          {"nome": "Zé Ivaldo", "idade": 29, "url_imagem": "", "obs": "Emprestado pelo Santos"}
+        ],
+        "meio-campistas": [
+          {"nome": "Patrick", "idade": 34, "url_imagem": "", "obs": "Emprestado pelo Santos"},
+          {"nome": "Picco", "idade": 28, "url_imagem": ""},
+          {"nome": "Vitor Bueno", "idade": 32, "url_imagem": ""},
+          {"nome": "David Braga", "idade": 24, "url_imagem": ""},
+          {"nome": "Zé Welison", "idade": 31, "url_imagem": ""},
+          {"nome": "Edson Fernando", "idade": 28, "url_imagem": "", "obs": "Emprestado pelo Karpaty Lviv"},
+          {"nome": "Zé Ricardo", "idade": 27, "url_imagem": ""}
+        ],
+        "atacantes": [
+          {"nome": "Jajá", "idade": 28, "url_imagem": ""},
+          {"nome": "Gabriel Poveda", "idade": 28, "url_imagem": "", "obs": "Emprestado pelo Primavera"},
+          {"nome": "Gabriel Taliari", "idade": 29, "url_imagem": ""},
+          {"nome": "Galeano", "idade": 26, "url_imagem": ""},
+          {"nome": "Yago Pikachu", "idade": 34, "url_imagem": ""},
+          {"nome": "Eduardo Melo", "idade": 25, "url_imagem": ""},
+          {"nome": "Tico", "idade": 20, "url_imagem": ""}
+        ]
+      }
+    },
+    {
+      "id": "santos",
+      "nome": "Santos",
+      "sigla": "SAN",
+      "url_escudo": "",
+      "cores": {"primaria": "#000000", "secundaria": "#ffffff"},
+      "fonte_elenco": "Wikipedia (en), atualizado em 22/09/2026",
+      "elenco": {
+        "goleiros": [
+          {"nome": "Diógenes", "idade": 25, "url_imagem": ""},
+          {"nome": "João Paulo", "idade": 31, "url_imagem": ""},
+          {"nome": "Rodrigo Falcão", "idade": 21, "url_imagem": ""},
+          {"nome": "Gabriel Brazão", "idade": 26, "url_imagem": ""},
+          {"nome": "João Pedro", "idade": 18, "url_imagem": ""}
+        ],
+        "laterais": [
+          {"nome": "Vinicius Lira", "idade": 19, "url_imagem": ""},
+          {"nome": "Igor Vinícius", "idade": 29, "url_imagem": ""},
+          {"nome": "Rodinei", "idade": 34, "url_imagem": ""},
+          {"nome": "Gabriel Menino", "idade": 26, "url_imagem": "", "obs": "Emprestado pelo Atlético Mineiro"},
+          {"nome": "Davizinho", "idade": 18, "url_imagem": ""},
+          {"nome": "Escobar", "idade": 29, "url_imagem": ""},
+          {"nome": "Rafael Gonzaga", "idade": 18, "url_imagem": ""}
+        ],
+        "zagueiros": [
+          {"nome": "Lucas Veríssimo", "idade": 31, "url_imagem": ""},
+          {"nome": "Luan Peres", "idade": 32, "url_imagem": ""},
+          {"nome": "João Ananias", "idade": 19, "url_imagem": ""},
+          {"nome": "João Alencar", "idade": 19, "url_imagem": ""}
+        ],
+        "meio-campistas": [
+          {"nome": "João Schmidt", "idade": 33, "url_imagem": ""},
+          {"nome": "Arthur", "idade": 30, "url_imagem": ""},
+          {"nome": "Gabriel Bontempo", "idade": 21, "url_imagem": ""},
+          {"nome": "Neymar", "idade": 34, "url_imagem": ""},
+          {"nome": "Philippe Coutinho", "idade": 34, "url_imagem": ""},
+          {"nome": "Willian Arão", "idade": 34, "url_imagem": ""},
+          {"nome": "Pepê Fermino", "idade": 19, "url_imagem": ""},
+          {"nome": "Oliva", "idade": 30, "url_imagem": ""},
+          {"nome": "Terceros", "idade": 22, "url_imagem": ""},
+          {"nome": "Rollheiser", "idade": 26, "url_imagem": ""},
+          {"nome": "Lima", "idade": 30, "url_imagem": "", "obs": "Emprestado pelo Fluminense"},
+          {"nome": "Gustavo Henrique", "idade": 21, "url_imagem": ""},
+          {"nome": "Samuel Pierri", "idade": 18, "url_imagem": ""}
+        ],
+        "atacantes": [
+          {"nome": "Everton Cebolinha", "idade": 30, "url_imagem": ""},
+          {"nome": "Gabigol", "idade": 30, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/7d/2026/11/16/gabigol-atacante-do-santos-1794866655345_v2_80x80.png", "obs": "Emprestado pelo Cruzeiro"},
+          {"nome": "Thaciano", "idade": 31, "url_imagem": ""},
+          {"nome": "Caballero", "idade": 25, "url_imagem": ""},
+          {"nome": "Moisés", "idade": 30, "url_imagem": ""},
+          {"nome": "Barreal", "idade": 26, "url_imagem": ""},
+          {"nome": "Rony", "idade": 31, "url_imagem": ""},
+          {"nome": "Nadson", "idade": 17, "url_imagem": ""}
+        ]
+      }
+    },
+    {
+      "id": "sao-paulo",
+      "nome": "São Paulo",
+      "sigla": "SAO",
+      "url_escudo": "",
+      "cores": {"primaria": "#d90000", "secundaria": "#000000"},
+      "fonte_elenco": "Wikipedia (en), atualizado em 17/09/2026",
+      "elenco": {
+        "goleiros": [
+          {"nome": "Rafael", "idade": 37, "url_imagem": ""},
+          {"nome": "Coronel", "idade": 29, "url_imagem": ""},
+          {"nome": "João Pedro", "idade": null, "url_imagem": ""},
+          {"nome": "Young", "idade": 24, "url_imagem": ""},
+          {"nome": "Felipe Preis", "idade": null, "url_imagem": ""}
+        ],
+        "laterais": [
+          {"nome": "Iago Borduchi", "idade": 29, "url_imagem": "", "obs": "Emprestado pelo Bahia"},
+          {"nome": "Enzo Díaz", "idade": 30, "url_imagem": ""},
+          {"nome": "Wendell", "idade": 33, "url_imagem": ""},
+          {"nome": "Lucas Ramon", "idade": 32, "url_imagem": ""},
+          {"nome": "Buta", "idade": 29, "url_imagem": ""},
+          {"nome": "Cédric", "idade": 35, "url_imagem": ""},
+          {"nome": "Pedro Lima", "idade": 20, "url_imagem": "", "obs": "Emprestado pelo Wolverhampton Wanderers"},
+          {"nome": "Nicolas", "idade": 19, "url_imagem": ""}
+        ],
+        "zagueiros": [
+          {"nome": "Rafael Tolói", "idade": 36, "url_imagem": ""},
+          {"nome": "Arboleda", "idade": 35, "url_imagem": ""},
+          {"nome": "Duarte", "idade": 31, "url_imagem": ""},
+          {"nome": "Sabino", "idade": 30, "url_imagem": ""},
+          {"nome": "Isac", "idade": 20, "url_imagem": ""},
+          {"nome": "Luis Osorio", "idade": 20, "url_imagem": ""}
+        ],
+        "meio-campistas": [
+          {"nome": "Lucas Moura", "idade": 34, "url_imagem": ""},
+          {"nome": "Marcos Antônio", "idade": 26, "url_imagem": ""},
+          {"nome": "Bobadilla", "idade": 25, "url_imagem": ""},
+          {"nome": "Newton", "idade": 26, "url_imagem": ""},
+          {"nome": "Pablo Maia", "idade": 24, "url_imagem": ""},
+          {"nome": "Pedro Ferreira", "idade": 19, "url_imagem": ""},
+          {"nome": "Djhordney", "idade": 19, "url_imagem": ""},
+          {"nome": "Cauly", "idade": 31, "url_imagem": "", "obs": "Emprestado pelo Bahia"},
+          {"nome": "Danielzinho", "idade": 32, "url_imagem": ""}
+        ],
+        "atacantes": [
+          {"nome": "Calleri", "idade": 33, "url_imagem": ""},
+          {"nome": "Luciano", "idade": 33, "url_imagem": "https://imguol.com/c/esporte/8c/2025/06/24/luciano-atacante-do-sao-paulo-1750767446335_v2_80x80.png"},
+          {"nome": "Ferreira", "idade": 28, "url_imagem": ""},
+          {"nome": "André Silva", "idade": 29, "url_imagem": ""},
+          {"nome": "Victor Sá", "idade": 32, "url_imagem": ""},
+          {"nome": "Tetê", "idade": 19, "url_imagem": ""},
+          {"nome": "Artur", "idade": 28, "url_imagem": "", "obs": "Emprestado pelo Botafogo"},
+          {"nome": "Gustavo Santana", "idade": 21, "url_imagem": ""},
+          {"nome": "Lucca Marques", "idade": 19, "url_imagem": ""},
+          {"nome": "Ryan Francisco", "idade": 20, "url_imagem": ""}
+        ]
+      }
+    },
+    {
+      "id": "vasco",
+      "nome": "Vasco",
+      "sigla": "VAS",
+      "url_escudo": "",
+      "cores": {"primaria": "#000000", "secundaria": "#ffffff"},
+      "fonte_elenco": "Wikipedia (en), atualizado em 20/11/2026",
+      "elenco": {
+        "goleiros": [
+          {"nome": "Léo Jardim", "idade": 31, "url_imagem": ""},
+          {"nome": "Daniel Fuzato", "idade": 29, "url_imagem": ""},
+          {"nome": "Pablo", "idade": null, "url_imagem": ""}
+        ],
+        "laterais": [
+          {"nome": "Puma Rodríguez", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/3b/2025/08/18/pumita-lateral-do-vasco-1755559592778_v2_80x80.png"},
+          {"nome": "Lucas Piton", "idade": 26, "url_imagem": ""},
+          {"nome": "Paulinho", "idade": 22, "url_imagem": ""},
+          {"nome": "João Vitor", "idade": 21, "url_imagem": ""},
+          {"nome": "Cuiabano", "idade": 23, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/7f/2026/11/16/cuiabano-lateral-do-vasco-1794865479041_v2_80x80.png", "obs": "Emprestado pelo Nottingham Forest</small>"},
+          {"nome": "Paulo Henrique", "idade": 30, "url_imagem": ""}
+        ],
+        "zagueiros": [
+          {"nome": "Saldivia", "idade": 24, "url_imagem": ""},
+          {"nome": "Robert Renan", "idade": 23, "url_imagem": "https://imguol.com/c/esporte/15/2025/09/05/robert-renan-zagueiro-do-vasco-1757091139831_v2_80x80.png", "obs": "Emprestado pelo Zenit</small>"},
+          {"nome": "Lucas Freitas", "idade": 25, "url_imagem": ""},
+          {"nome": "Cuesta", "idade": 27, "url_imagem": "", "obs": "Emprestado pelo Galatasaray</small>"},
+          {"nome": "Gabriel Pereira", "idade": 26, "url_imagem": "", "obs": "Emprestado pelo Copenhagen</small>"}
+        ],
+        "meio-campistas": [
+          {"nome": "Tchê Tchê", "idade": 34, "url_imagem": ""},
+          {"nome": "Sosa", "idade": 27, "url_imagem": ""},
+          {"nome": "Jair", "idade": 32, "url_imagem": ""},
+          {"nome": "Rojas", "idade": 24, "url_imagem": "", "obs": "Emprestado pelo Monterrey</small>"},
+          {"nome": "Lescano", "idade": 25, "url_imagem": ""},
+          {"nome": "Thiago Mendes", "idade": 34, "url_imagem": "https://imguol.com/c/esporte/22/2025/08/18/thiago-mendes-volante-do-vasco-1755560224364_v2_80x80.png"},
+          {"nome": "Ramon Rique", "idade": 19, "url_imagem": ""},
+          {"nome": "Mateus Carvalho", "idade": 24, "url_imagem": ""},
+          {"nome": "Cauan Barros", "idade": 22, "url_imagem": ""}
+        ],
+        "atacantes": [
+          {"nome": "David", "idade": 31, "url_imagem": ""},
+          {"nome": "Colidio", "idade": 26, "url_imagem": ""},
+          {"nome": "Andrés Gómez", "idade": 24, "url_imagem": ""},
+          {"nome": "Nuno Moreira", "idade": 27, "url_imagem": ""},
+          {"nome": "Hinestroza", "idade": 24, "url_imagem": ""},
+          {"nome": "Bruno Duarte", "idade": 30, "url_imagem": ""},
+          {"nome": "Brenner", "idade": 26, "url_imagem": ""},
+          {"nome": "Adson", "idade": 26, "url_imagem": ""},
+          {"nome": "Loide Augusto", "idade": 26, "url_imagem": ""},
+          {"nome": "Spinelli", "idade": 29, "url_imagem": ""}
+        ]
+      }
+    },
+    {
+      "id": "vitoria",
+      "nome": "Vitória",
+      "sigla": "VIT",
+      "url_escudo": "",
+      "cores": {"primaria": "#e2001a", "secundaria": "#000000"},
+      "fonte_elenco": "Wikipedia (en), atualizado em 30/11/2026",
+      "elenco": {
+        "goleiros": [
+          {"nome": "Lucas Arcanjo", "idade": 28, "url_imagem": ""},
+          {"nome": "Fintelman", "idade": null, "url_imagem": ""},
+          {"nome": "Yuri Sena", "idade": 25, "url_imagem": ""}
+        ],
+        "laterais": [
+          {"nome": "Brítez", "idade": 34, "url_imagem": ""},
+          {"nome": "Ramon", "idade": 25, "url_imagem": "", "obs": "Emprestado pelo Internacional"},
+          {"nome": "Luan Cândido", "idade": 25, "url_imagem": "", "obs": "Emprestado pelo Red Bull Bragantino"},
+          {"nome": "Nathan Mendes", "idade": 24, "url_imagem": "", "obs": "Emprestado pelo Red Bull Bragantino"},
+          {"nome": "Fabiano", "idade": 26, "url_imagem": "", "obs": "Emprestado pelo Moreirense"},
+          {"nome": "Jamerson", "idade": 28, "url_imagem": "", "obs": "Emprestado pelo Coritiba"},
+          {"nome": "Mateus Silva", "idade": 28, "url_imagem": ""}
+        ],
+        "zagueiros": [
+          {"nome": "Darlan", "idade": 23, "url_imagem": "", "obs": "Emprestado pelo Grêmio Anápolis"},
+          {"nome": "Camutanga", "idade": 33, "url_imagem": ""},
+          {"nome": "Kauan Coutinho", "idade": null, "url_imagem": ""},
+          {"nome": "Cacá", "idade": 27, "url_imagem": "", "obs": "Emprestado pelo Corinthians"},
+          {"nome": "Edenilson", "idade": 21, "url_imagem": ""},
+          {"nome": "Edu Ribeiro", "idade": 26, "url_imagem": ""}
+        ],
+        "meio-campistas": [
+          {"nome": "Martínez", "idade": 32, "url_imagem": ""},
+          {"nome": "Pochettino", "idade": 30, "url_imagem": "", "obs": "Emprestado pelo Fortaleza"},
+          {"nome": "Matheuzinho", "idade": 29, "url_imagem": ""},
+          {"nome": "Walace", "idade": 31, "url_imagem": "", "obs": "Emprestado pelo Cruzeiro"},
+          {"nome": "Ismael", "idade": 27, "url_imagem": ""},
+          {"nome": "Dudu", "idade": 27, "url_imagem": ""},
+          {"nome": "Wendell Santos", "idade": 21, "url_imagem": ""},
+          {"nome": "Gabriel Baralhas", "idade": 28, "url_imagem": ""},
+          {"nome": "Zé Vitor", "idade": 26, "url_imagem": "", "obs": "Emprestado pelo Maringá"},
+          {"nome": "Caíque Gonçalves", "idade": 31, "url_imagem": ""},
+          {"nome": "Pablo Baianinho", "idade": 23, "url_imagem": ""}
+        ],
+        "atacantes": [
+          {"nome": "Marinho", "idade": 36, "url_imagem": ""},
+          {"nome": "Alex Bruno", "idade": 27, "url_imagem": "", "obs": "Emprestado pelo ASA"},
+          {"nome": "Osvaldo", "idade": 39, "url_imagem": ""},
+          {"nome": "Tarzia", "idade": 23, "url_imagem": ""},
+          {"nome": "Lucas Silva", "idade": 27, "url_imagem": "", "obs": "Emprestado pelo Seoul"},
+          {"nome": "Fabrí", "idade": 26, "url_imagem": ""},
+          {"nome": "Anderson Pato", "idade": 24, "url_imagem": ""},
+          {"nome": "Erick", "idade": 28, "url_imagem": ""},
+          {"nome": "Laquintana", "idade": 27, "url_imagem": "", "obs": "Emprestado pelo Red Bull Bragantino"},
+          {"nome": "Renato Kayzer", "idade": 30, "url_imagem": ""},
+          {"nome": "Renê", "idade": 23, "url_imagem": ""}
+        ]
+      }
+    }
+  ]
+}
