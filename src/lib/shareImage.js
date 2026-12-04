@@ -9,8 +9,10 @@ export const IMAGE_HEIGHT = 1350;
 
 const FONT = "UOLtext, Arial, sans-serif";
 const PAD = 60;
-const HEADER_H = 290;
+const STRIPE_H = 14;
+const HEADER_H = 300;
 const FOOTER_H = 110;
+const BAR_H = 18;
 
 function withTimeout(promise, ms) {
   return Promise.race([promise, new Promise((resolve) => setTimeout(() => resolve(null), ms))]);
@@ -174,11 +176,20 @@ function draw(ctx, { team, sections, texts, crestImg, logoImg }) {
   ctx.fillStyle = "#ffffff";
   ctx.fillRect(0, 0, W, H);
 
+  // Faixa das 4 decisões (assinatura do jogo)
+  const segW = W / sections.length;
+  sections.forEach((sec, i) => {
+    ctx.fillStyle = sec.cor;
+    ctx.fillRect(Math.round(i * segW), 0, Math.ceil(segW), STRIPE_H);
+  });
+
   // Cabeçalho
   ctx.fillStyle = band;
-  ctx.fillRect(0, 0, W, HEADER_H);
+  ctx.fillRect(0, STRIPE_H, W, HEADER_H - STRIPE_H);
+  ctx.fillStyle = team.cores.secundaria;
+  ctx.fillRect(0, HEADER_H - 6, W, 6);
   const crestSize = 170;
-  drawCrest(ctx, team, crestImg, PAD, (HEADER_H - crestSize) / 2, crestSize);
+  drawCrest(ctx, team, crestImg, PAD, STRIPE_H + (HEADER_H - STRIPE_H - crestSize) / 2, crestSize);
 
   const tx = PAD + crestSize + 40;
   const tw = W - tx - PAD;
@@ -186,7 +197,7 @@ function draw(ctx, { team, sections, texts, crestImg, logoImg }) {
   ctx.textBaseline = "alphabetic";
   ctx.font = `700 30px ${FONT}`;
   setSpacing(ctx, 3);
-  ctx.fillText(fitText(ctx, texts.imageTitle.toUpperCase(), tw), tx, 120);
+  ctx.fillText(fitText(ctx, texts.imageTitle.toUpperCase(), tw), tx, 128);
   setSpacing(ctx, 0);
   let nameSize = 84;
   ctx.font = `700 ${nameSize}px ${FONT}`;
@@ -194,10 +205,29 @@ function draw(ctx, { team, sections, texts, crestImg, logoImg }) {
     nameSize -= 2;
     ctx.font = `700 ${nameSize}px ${FONT}`;
   }
-  ctx.fillText(fitText(ctx, team.nome.toUpperCase(), tw), tx, 120 + 16 + nameSize);
+  ctx.fillText(fitText(ctx, team.nome.toUpperCase(), tw), tx, 128 + 16 + nameSize);
+
+  // Barra de distribuição das decisões
+  const total = sections.reduce((n, sec) => n + sec.count, 0);
+  const barY = HEADER_H + 44;
+  const barW = W - PAD * 2;
+  ctx.save();
+  roundRect(ctx, PAD, barY, barW, BAR_H, BAR_H / 2);
+  ctx.fillStyle = "#e8e8e8";
+  ctx.fill();
+  ctx.clip();
+  let bx = PAD;
+  for (const sec of sections) {
+    if (!total || !sec.count) continue;
+    const w = (sec.count / total) * barW;
+    ctx.fillStyle = sec.cor;
+    ctx.fillRect(bx, barY, w + 1, BAR_H);
+    bx += w;
+  }
+  ctx.restore();
 
   // Seções
-  const top = HEADER_H + 44;
+  const top = barY + BAR_H + 40;
   const maxH = H - FOOTER_H - top - 36;
   const maxW = W - PAD * 2;
   const { laid, m, f } = chooseLayout(ctx, sections, maxW, maxH);
@@ -244,18 +274,22 @@ function draw(ctx, { team, sections, texts, crestImg, logoImg }) {
   }
 
   // Rodapé
-  ctx.fillStyle = "#f2f2f2";
+  ctx.fillStyle = "#09121f";
   ctx.fillRect(0, H - FOOTER_H, W, FOOTER_H);
-  ctx.fillStyle = "#cccccc";
-  ctx.fillRect(0, H - FOOTER_H, W, 2);
   let logoW = 0;
   if (logoImg) {
     const lh = 56;
-    logoW = (logoImg.naturalWidth / logoImg.naturalHeight) * lh;
-    ctx.drawImage(logoImg, W - PAD - logoW, H - FOOTER_H / 2 - lh / 2, logoW, lh);
+    const pad = 10;
+    logoW = (logoImg.naturalWidth / logoImg.naturalHeight) * lh + pad * 2;
+    const lx = W - PAD - logoW;
+    const ly = H - FOOTER_H / 2 - lh / 2 - pad;
+    roundRect(ctx, lx, ly, logoW, lh + pad * 2, 8);
+    ctx.fillStyle = "#ffffff";
+    ctx.fill();
+    ctx.drawImage(logoImg, lx + pad, ly + pad, logoW - pad * 2, lh);
   }
   if (texts.imageFooter) {
-    ctx.fillStyle = "#202020";
+    ctx.fillStyle = "#ffffff";
     ctx.font = `700 30px ${FONT}`;
     ctx.textBaseline = "middle";
     ctx.fillText(fitText(ctx, texts.imageFooter, W - PAD * 2 - logoW - 24), PAD, H - FOOTER_H / 2 + 1);

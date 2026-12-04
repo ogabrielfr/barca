@@ -1,7 +1,7 @@
 // Confere o JSON editorial antes de publicar: node scripts/validate-data.mjs [arquivo]
 import { readFileSync } from "node:fs";
 
-const file = process.argv[2] || new URL("../src/data/barca-2027.json", import.meta.url);
+const file = process.argv[2] || new URL("../src/data/elenco-2027.json", import.meta.url);
 let data;
 try {
   data = JSON.parse(readFileSync(file, "utf8"));

@@ -1,4 +1,4 @@
-# Monte a barca do seu time — 2027
+# Quem fica para 2027?
 
 Jogo interativo em que o torcedor escolhe um dos 20 clubes do Brasileirão 2026 e decide o futuro de cada jogador para 2027: **Fica**, **Empresta**, **Vende** ou **Dispensa**. No fim, baixa uma imagem com o resumo para compartilhar.
 
@@ -6,12 +6,18 @@ O jogo segue a skill `uol-interactive-standard`, perfil **jogos editoriais**: qu
 
 ## Telas
 
-1. **Capa**: imagem, título, subtítulo e botão **Começar**.
+1. **Capa**: fundo escuro com a faixa das 4 cores, espaço da imagem, título, legenda das decisões e botão **Começar**.
 2. **Times**: grade com os 20 clubes; mostra o progresso salvo de cada um.
-3. **Elenco**: jogadores divididos por posição, com foto, idade e as quatro opções. Contadores no topo e no rodapé. Se faltarem jogadores na confirmação, o jogo oferece três saídas: ver os pendentes, marcar todos como "Fica" ou seguir assim.
-4. **Resultado**: prévia da imagem (1080×1350 px), **Baixar imagem**, compartilhamento (WhatsApp, Facebook e X) e lista em texto.
+3. **Elenco**: faixa nas cores do clube, resumo com barra de distribuição, atalhos por posição e um cartão por jogador (foto, idade e as quatro opções); o cartão ganha a cor da decisão. Se faltarem jogadores na confirmação, o jogo oferece três saídas: ver os pendentes, marcar todos como "Fica" ou seguir assim.
+4. **Resultado**: placar das quatro decisões, prévia da imagem (1080×1350 px), **Baixar imagem**, compartilhamento (WhatsApp, Facebook e X) e o elenco em detalhes.
 
-As escolhas ficam salvas no próprio aparelho (`localStorage`, chave `UOLGames-barca-2027`). Com `?reset` na URL, ou com `window.isReset`, o estado é apagado e nada é regravado.
+Nas telas internas, uma barra superior mostra o nome do jogo, o botão de voltar e a etapa (1 a 3).
+
+As escolhas ficam salvas no próprio aparelho (`localStorage`, chave `UOLGames-quem-fica-2027`). Com `?reset` na URL, ou com `window.isReset`, o estado é apagado e nada é regravado.
+
+## Ver online (GitHub Pages)
+
+O workflow `.github/workflows/pages.yml` publica o build de produção a cada push no branch padrão. Basta ativar uma vez em **Settings → Pages → Source: GitHub Actions**. Endereço: https://ogabrielfr.github.io/barca/
 
 ## Rodar e publicar
 
@@ -41,14 +47,14 @@ Essa versão sai em `dist-artifact/`. O quadro do artifact bloqueia fontes e ima
 
 O build de produção gera `dist/assets/index.js` e `dist/assets/index.css`, com os nomes fixos que o carregador UOL espera. O app monta em `#app`. No host, `window.GAME_DATA` substitui o JSON do pacote, se vier com times válidos.
 
-## Dados: `src/data/barca-2027.json`
+## Dados: `src/data/elenco-2027.json`
 
 Elencos levantados na Wikipedia em inglês (as páginas foram atualizadas entre setembro e dezembro de 2026). As idades foram calculadas pela data de nascimento em 04/12/2026. O campo `fonte_elenco` de cada time registra a data da fonte. **Revise os elencos antes de publicar**: pode haver saídas e chegadas recentes.
 
 | Campo | Para que serve |
 |---|---|
 | `texts.*` | Textos das telas. `{time}` vira o nome do clube; em `shareMessage`, `{fica}`, `{empresta}`, `{vende}`, `{dispensa}` viram as contagens e `[link]` vira a URL. |
-| `assets.coverImage` | Imagem de capa. Vazio mostra uma ilustração provisória. |
+| `assets.coverImage` | Imagem de capa, no espaço acima do título: **1200 × 750 px (16:10)**, PNG ou JPG, pensada para fundo escuro `#09121f`. Vazio mostra a ilustração provisória dos cartões. |
 | `assets.uolLogo` | Logo do rodapé da imagem exportada (veja CORS abaixo). |
 | `shareUrl` | URL pública da matéria/página do jogo. Sem ela, o botão do Facebook some e as mensagens vão sem link. |
 | `decisoes` | As 4 opções: `id`, `label` e `cor`. Mantenha o texto branco legível (contraste mínimo de 4.5:1). |

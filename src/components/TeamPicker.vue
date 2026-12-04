@@ -17,16 +17,28 @@ defineExpose({ focus: () => heading.value?.focus() });
   <section class="screen" aria-labelledby="teams-title">
     <div class="screen__head">
       <h1 id="teams-title" ref="heading" class="t-title" tabindex="-1">{{ texts.chooseTeamTitle }}</h1>
-      <p v-if="texts.chooseTeamSubtitle" class="t-body t-muted">{{ texts.chooseTeamSubtitle }}</p>
+      <p v-if="texts.chooseTeamSubtitle" class="t-small t-muted">{{ texts.chooseTeamSubtitle }}</p>
     </div>
     <ul class="team-grid">
       <li v-for="team in teams" :key="team.id">
-        <button type="button" class="team-card" @click="$emit('pick', team.id)">
+        <button
+          type="button"
+          class="team-card"
+          :class="{ 'is-started': progress[team.id] }"
+          :style="{ '--team': team.cores.primaria }"
+          @click="$emit('pick', team.id)"
+        >
           <TeamCrest :team="team" />
-          <span>{{ team.nome }}</span>
-          <span v-if="progress[team.id]" class="team-card__progress">
-            {{ progress[team.id] }}/{{ team.players.length }} decididos
-          </span>
+          <span class="team-card__name">{{ team.nome }}</span>
+          <template v-if="progress[team.id]">
+            <span class="team-card__meter" aria-hidden="true">
+              <span :style="{ width: `${(progress[team.id] / team.players.length) * 100}%` }"></span>
+            </span>
+            <span class="team-card__status">
+              {{ progress[team.id] === team.players.length ? "Completo" : `${progress[team.id]}/${team.players.length}` }}
+            </span>
+          </template>
+          <span v-else class="team-card__status">{{ team.players.length }} jogadores</span>
         </button>
       </li>
     </ul>

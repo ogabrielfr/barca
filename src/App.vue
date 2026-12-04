@@ -4,6 +4,7 @@ import CoverScreen from "./components/CoverScreen.vue";
 import TeamPicker from "./components/TeamPicker.vue";
 import SquadScreen from "./components/SquadScreen.vue";
 import ResultScreen from "./components/ResultScreen.vue";
+import TopBar from "./components/TopBar.vue";
 import { createStore } from "./lib/storage.js";
 import { watchHeight } from "./lib/host.js";
 import { trackStart } from "./lib/metrics.js";
@@ -27,6 +28,13 @@ const teamPicks = computed(() => (teamId.value ? picks[teamId.value] || {} : {})
 const progress = computed(() =>
   Object.fromEntries(Object.entries(picks).map(([id, p]) => [id, Object.keys(p).length]).filter(([, n]) => n))
 );
+
+const STEPS = { teams: 1, squad: 2, result: 3 };
+const back = computed(() => {
+  if (screen.value === "squad") return { label: "Times", to: "teams" };
+  if (screen.value === "result") return { label: "Editar", to: "squad" };
+  return null;
+});
 
 const root = ref(null);
 const current = ref(null);
@@ -76,7 +84,7 @@ onBeforeUnmount(() => stopWatch());
 </script>
 
 <template>
-  <div ref="root" class="barca">
+  <div ref="root" class="game">
     <p v-if="!data.teams.length" class="screen" role="alert">
       Não foi possível carregar os elencos. Recarregue a página para tentar de novo.
     </p>
@@ -85,44 +93,53 @@ onBeforeUnmount(() => stopWatch());
       ref="current"
       :texts="data.texts"
       :cover-image="data.assets.coverImage"
+      :decisions="data.decisions"
       @start="start"
     />
-    <TeamPicker
-      v-else-if="screen === 'teams'"
-      ref="current"
-      :texts="data.texts"
-      :teams="data.teams"
-      :progress="progress"
-      @pick="pickTeam"
-    />
-    <SquadScreen
-      v-else-if="screen === 'squad' && team"
-      ref="current"
-      :key="team.id"
-      :texts="data.texts"
-      :team="team"
-      :positions="data.positions"
-      :decisions="data.decisions"
-      :picks="teamPicks"
-      @decide="decide"
-      @fill-pending="fillPending"
-      @clear="clearTeam"
-      @confirm="go('result')"
-      @back="go('teams')"
-    />
-    <ResultScreen
-      v-else-if="screen === 'result' && team"
-      ref="current"
-      :key="`r-${team.id}`"
-      :texts="data.texts"
-      :team="team"
-      :decisions="data.decisions"
-      :picks="teamPicks"
-      :logo-url="data.assets.uolLogo"
-      :share-url="data.shareUrl"
-      :slug="data.slug"
-      @edit="go('squad')"
-      @other-team="go('teams')"
-    />
+    <template v-else>
+      <TopBar
+        :product="data.texts.title"
+        :step="STEPS[screen]"
+        :back-label="back ? back.label : ''"
+        :decisions="data.decisions"
+        @back="back && go(back.to)"
+      />
+      <TeamPicker
+        v-if="screen === 'teams'"
+        ref="current"
+        :texts="data.texts"
+        :teams="data.teams"
+        :progress="progress"
+        @pick="pickTeam"
+      />
+      <SquadScreen
+        v-else-if="screen === 'squad' && team"
+        ref="current"
+        :key="team.id"
+        :texts="data.texts"
+        :team="team"
+        :positions="data.positions"
+        :decisions="data.decisions"
+        :picks="teamPicks"
+        @decide="decide"
+        @fill-pending="fillPending"
+        @clear="clearTeam"
+        @confirm="go('result')"
+      />
+      <ResultScreen
+        v-else-if="screen === 'result' && team"
+        ref="current"
+        :key="`r-${team.id}`"
+        :texts="data.texts"
+        :team="team"
+        :decisions="data.decisions"
+        :picks="teamPicks"
+        :logo-url="data.assets.uolLogo"
+        :share-url="data.shareUrl"
+        :slug="data.slug"
+        @edit="go('squad')"
+        @other-team="go('teams')"
+      />
+    </template>
   </div>
 </template>

@@ -1,6 +1,6 @@
 <script setup>
-import { ref, watch } from "vue";
-import { initials, textOn } from "../lib/data.js";
+import { computed, ref, watch } from "vue";
+import { hexToRgba, initials, textOn } from "../lib/data.js";
 
 const props = defineProps({
   player: { type: Object, required: true },
@@ -16,16 +16,14 @@ watch(
   () => (photoFailed.value = false)
 );
 
-function meta(p) {
-  const parts = [];
-  if (p.idade) parts.push(`${p.idade} anos`);
-  if (p.obs) parts.push(p.obs);
-  return parts.join(" · ");
-}
+const chosen = computed(() => props.decisions.find((d) => d.id === props.value));
+const accent = computed(() =>
+  chosen.value ? { "--accent": chosen.value.cor, "--tint": hexToRgba(chosen.value.cor, 0.07) } : {}
+);
 </script>
 
 <template>
-  <li class="player" :id="`player-${team.id}-${player.id}`">
+  <li class="player" :class="{ 'is-decided': chosen }" :style="accent" :id="`player-${team.id}-${player.id}`">
     <div class="player__info">
       <img
         v-if="player.foto && !photoFailed"
@@ -45,13 +43,16 @@ function meta(p) {
         >{{ initials(player.nome) }}</span
       >
       <div class="player__text">
-        <p class="player__name" :id="`name-${team.id}-${player.id}`">{{ player.nome }}</p>
-        <p v-if="meta(player)" class="player__meta">{{ meta(player) }}</p>
+        <p class="player__name">{{ player.nome }}</p>
+        <p class="player__meta">
+          <span v-if="player.idade" class="player__age">{{ player.idade }} anos</span>
+          <span v-if="player.obs">{{ player.obs }}</span>
+        </p>
       </div>
     </div>
-    <fieldset class="choices">
+    <fieldset class="segmented">
       <legend class="sr-only">Futuro de {{ player.nome }} em 2027</legend>
-      <label v-for="d in decisions" :key="d.id" class="choice" :style="{ '--c': d.cor }">
+      <label v-for="d in decisions" :key="d.id" class="segmented__opt" :style="{ '--c': d.cor }">
         <input
           type="radio"
           :name="`${team.id}-${player.id}`"
@@ -59,12 +60,7 @@ function meta(p) {
           :checked="value === d.id"
           @change="emit('decide', player.id, d.id)"
         />
-        <span>
-          <svg class="choice__check" viewBox="0 0 12 12" aria-hidden="true">
-            <path d="M1.5 6.5 4.5 9.5 10.5 2.5" fill="none" stroke="currentColor" stroke-width="2" />
-          </svg>
-          {{ d.label }}
-        </span>
+        <span>{{ d.label }}</span>
       </label>
     </fieldset>
   </li>

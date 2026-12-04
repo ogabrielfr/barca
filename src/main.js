@@ -1,11 +1,11 @@
 import { createApp } from "vue";
 import App from "./App.vue";
-import bundledData from "./data/barca-2027.json";
+import bundledData from "./data/elenco-2027.json";
 import { normalizeData } from "./lib/data.js";
 import "./style.css";
 
 // Produção: o host pode injetar window.GAME_DATA; se faltar ou vier sem times válidos,
-// vale o JSON do próprio pacote (src/data/barca-2027.json).
+// vale o JSON do próprio pacote (sr./data/elenco-2027.json).
 let data = null;
 try {
   if (window.GAME_DATA) data = normalizeData(window.GAME_DATA);

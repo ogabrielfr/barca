@@ -1,4 +1,4 @@
-// Normaliza o JSON editorial (src/data/barca-2027.json ou window.GAME_DATA).
+// Normaliza o JSON editorial (src/data/elenco-2027.json ou window.GAME_DATA).
 // Campos ausentes recebem padrões; jogadores sem nome são ignorados.
 
 export const DEFAULT_DECISIONS = [
@@ -90,20 +90,22 @@ export function normalizeData(raw) {
 
   const texts = raw?.texts || {};
   return {
-    slug: raw?.slug || "barca-2027",
+    slug: raw?.slug || "quem-fica-2027",
     version: Number(raw?.version) || 1,
     texts: {
-      title: texts.title || "Monte a barca do seu time",
+      title: texts.title || "Quem fica para 2027?",
+      coverTag: texts.coverTag || "",
       subtitle: texts.subtitle || "",
       ctaButton: texts.ctaButton || "Começar",
       chooseTeamTitle: texts.chooseTeamTitle || "Escolha o seu time",
       chooseTeamSubtitle: texts.chooseTeamSubtitle || "",
       squadSubtitle: texts.squadSubtitle || "",
-      confirmButton: texts.confirmButton || "Confirmar minha barca",
-      resultTitle: texts.resultTitle || "A barca do {time} para 2027",
-      imageTitle: texts.imageTitle || "MINHA BARCA PARA 2027",
+      confirmButton: texts.confirmButton || "Ver meu elenco 2027",
+      resultTitle: texts.resultTitle || "O {time} de 2027",
+      resultSubtitle: texts.resultSubtitle || "",
+      imageTitle: texts.imageTitle || "Quem fica para 2027?",
       imageFooter: texts.imageFooter || "",
-      shareMessage: texts.shareMessage || "Montei a barca do {time} para 2027! [link]",
+      shareMessage: texts.shareMessage || "Reformulei o elenco do {time} para 2027! [link]",
     },
     assets: {
       coverImage: raw?.assets?.coverImage || "",
@@ -131,4 +133,9 @@ function luminance(hex) {
 export function textOn(bg) {
   const L = luminance(bg);
   return 1.05 / (L + 0.05) >= (L + 0.05) / (luminance("#202020") + 0.05) ? "#ffffff" : "#202020";
+}
+
+export function hexToRgba(hex, alpha) {
+  const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+  return `rgba(${r}, ${g}, ${b}, ${alpha})`;
 }

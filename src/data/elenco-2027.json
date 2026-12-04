@@ -1,18 +1,20 @@
 {
   "version": 1,
-  "slug": "barca-2027",
+  "slug": "quem-fica-2027",
   "texts": {
-    "title": "Monte a barca do seu time",
-    "subtitle": "Quem fica, quem é emprestado, quem é vendido e quem é dispensado? Reestruture o elenco do seu clube para 2027.",
+    "title": "Quem fica para 2027?",
+    "coverTag": "Brasileirão 2026 · 20 clubes",
+    "subtitle": "Assuma a diretoria do seu clube e decida o destino de cada jogador do elenco na próxima temporada.",
     "ctaButton": "COMEÇAR",
     "chooseTeamTitle": "Escolha o seu time",
-    "chooseTeamSubtitle": "Os 20 clubes do Brasileirão 2026",
+    "chooseTeamSubtitle": "Seu progresso fica salvo neste aparelho.",
     "squadSubtitle": "Decida o futuro de cada jogador para 2027",
-    "confirmButton": "CONFIRMAR MINHA BARCA",
-    "resultTitle": "A barca do {time} para 2027",
-    "imageTitle": "Minha barca para 2027",
-    "imageFooter": "Monte a barca do seu time no UOL",
-    "shareMessage": "MONTEI A BARCA DO {time}! Para 2027: {fica} ficam, {empresta} emprestados, {vende} vendidos e {dispensa} dispensados.\n\nMonte a do seu time 👉 [link]"
+    "confirmButton": "VER MEU ELENCO 2027",
+    "resultTitle": "O {time} de 2027",
+    "resultSubtitle": "Sua reformulação está pronta. Baixe a imagem e mostre para a torcida.",
+    "imageTitle": "Quem fica para 2027?",
+    "imageFooter": "Faça a reformulação do seu time no UOL",
+    "shareMessage": "QUEM FICA PARA 2027? Reformulei o elenco do {time}: {fica} ficam, {empresta} emprestados, {vende} vendidos e {dispensa} dispensados.\n\nFaça a do seu time 👉 [link]"
   },
   "assets": {
     "coverImage": "",
