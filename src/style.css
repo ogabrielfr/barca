@@ -448,6 +448,13 @@ ol {
   font-size: 18px;
 }
 
+/* Na faixa colorida do time, o escudo vai sobre um círculo branco para não sumir no fundo */
+.hero .crest--img {
+  border-radius: 50%;
+  background: #ffffff;
+  padding: 9px;
+}
+
 /* ---------- Escolha do time ---------- */
 
 .screen__head {

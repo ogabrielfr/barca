@@ -60,7 +60,7 @@ Elencos levantados na Wikipedia em inglês (as páginas foram atualizadas entre 
 | `decisoes` | As 4 opções: `id`, `label` e `cor`. Mantenha o texto branco legível (contraste mínimo de 4.5:1). |
 | `posicoes` | Ordem e nomes dos grupos de posição. |
 | `times[].id`, `nome`, `sigla` | Identificação. A `sigla` aparece quando não há escudo. |
-| `times[].url_escudo` | Escudo do clube. **Vazio em todos os times por enquanto.** |
+| `times[].url_escudo` | Escudo do clube. Preenchido com os escudos 100×100 do UOL (`e.imguol.com/futebol/brasoes/100x100/<time>.png`). |
 | `times[].cores` | `primaria` e `secundaria` em `#rrggbb`: cabeçalho da imagem e selo da sigla. |
 | `times[].elenco.<posicao>[]` | Um jogador por linha: `nome`, `idade` (número ou `null`), `url_imagem` e `obs` (opcional, ex.: "Emprestado pelo Palmeiras"). |
 
@@ -80,7 +80,7 @@ Essa parte ficou de fora, como combinado. Se o UOL tiver um serviço de enquetes
 
 ## Pendências
 
-- Imagem de capa, escudos, fotos e `shareUrl` de produção.
+- Imagem de capa, fotos e `shareUrl` de produção.
 - Confirmar a variante de logo aprovada para a data de publicação: o asset atual é comemorativo dos 30 anos.
 - Testar no host UOL real a liberação do iframe (`window.syncHeight(null, true)` no boot e a cada mudança de altura), o download dentro do iframe (exige `allow-downloads` se houver sandbox) e a métrica `onStart`.
 - Confirmar o `utm_source` do X (hoje `twitter-network`).

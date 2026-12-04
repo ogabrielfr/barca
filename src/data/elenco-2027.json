@@ -39,7 +39,7 @@
       "id": "athletico-pr",
       "nome": "Athletico-PR",
       "sigla": "CAP",
-      "url_escudo": "",
+      "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/athletico-pr.png",
       "cores": {"primaria": "#c8102e", "secundaria": "#000000"},
       "fonte_elenco": "Wikipedia (en), atualizado em 22/09/2026",
       "elenco": {
@@ -90,7 +90,7 @@
       "id": "atletico-mg",
       "nome": "Atlético-MG",
       "sigla": "CAM",
-      "url_escudo": "",
+      "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/atletico-mg.png",
       "cores": {"primaria": "#000000", "secundaria": "#ffffff"},
       "fonte_elenco": "Wikipedia (en), atualizado em 13/09/2026",
       "elenco": {
@@ -142,7 +142,7 @@
       "id": "bahia",
       "nome": "Bahia",
       "sigla": "BAH",
-      "url_escudo": "",
+      "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/bahia.png",
       "cores": {"primaria": "#005ca9", "secundaria": "#ed1c24"},
       "fonte_elenco": "Wikipedia (en), atualizado em 22/09/2026",
       "elenco": {
@@ -191,7 +191,7 @@
       "id": "botafogo",
       "nome": "Botafogo",
       "sigla": "BOT",
-      "url_escudo": "",
+      "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/botafogo.png",
       "cores": {"primaria": "#000000", "secundaria": "#ffffff"},
       "fonte_elenco": "Wikipedia (en), atualizado em 22/09/2026",
       "elenco": {
@@ -243,7 +243,7 @@
       "id": "chapecoense",
       "nome": "Chapecoense",
       "sigla": "CHA",
-      "url_escudo": "",
+      "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/chapecoense.png",
       "cores": {"primaria": "#00843d", "secundaria": "#ffffff"},
       "fonte_elenco": "Wikipedia (en), atualizado em 01/12/2026",
       "elenco": {
@@ -296,7 +296,7 @@
       "id": "corinthians",
       "nome": "Corinthians",
       "sigla": "COR",
-      "url_escudo": "",
+      "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/corinthians.png",
       "cores": {"primaria": "#000000", "secundaria": "#ffffff"},
       "fonte_elenco": "Wikipedia (en), atualizado em 13/09/2026",
       "elenco": {
@@ -349,7 +349,7 @@
       "id": "coritiba",
       "nome": "Coritiba",
       "sigla": "CFC",
-      "url_escudo": "",
+      "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/coritiba.png",
       "cores": {"primaria": "#00693e", "secundaria": "#ffffff"},
       "fonte_elenco": "Wikipedia (en), atualizado em 27/09/2026",
       "elenco": {
@@ -402,7 +402,7 @@
       "id": "cruzeiro",
       "nome": "Cruzeiro",
       "sigla": "CRU",
-      "url_escudo": "",
+      "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/cruzeiro.png",
       "cores": {"primaria": "#003da5", "secundaria": "#ffffff"},
       "fonte_elenco": "Wikipedia (en), atualizado em 12/09/2026",
       "elenco": {
@@ -458,7 +458,7 @@
       "id": "flamengo",
       "nome": "Flamengo",
       "sigla": "FLA",
-      "url_escudo": "",
+      "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/flamengo.png",
       "cores": {"primaria": "#c4161c", "secundaria": "#000000"},
       "fonte_elenco": "Wikipedia (en), atualizado em 19/09/2026",
       "elenco": {
@@ -505,7 +505,7 @@
       "id": "fluminense",
       "nome": "Fluminense",
       "sigla": "FLU",
-      "url_escudo": "",
+      "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/fluminense.png",
       "cores": {"primaria": "#7a1437", "secundaria": "#00613c"},
       "fonte_elenco": "Wikipedia (en), atualizado em 22/09/2026",
       "elenco": {
@@ -555,7 +555,7 @@
       "id": "gremio",
       "nome": "Grêmio",
       "sigla": "GRE",
-      "url_escudo": "",
+      "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/gremio.png",
       "cores": {"primaria": "#0d80bf", "secundaria": "#000000"},
       "fonte_elenco": "Wikipedia (en), atualizado em 14/09/2026",
       "elenco": {
@@ -609,7 +609,7 @@
       "id": "internacional",
       "nome": "Internacional",
       "sigla": "INT",
-      "url_escudo": "",
+      "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/internacional.png",
       "cores": {"primaria": "#e5050f", "secundaria": "#ffffff"},
       "fonte_elenco": "Wikipedia (en), atualizado em 01/11/2026",
       "elenco": {
@@ -656,7 +656,7 @@
       "id": "mirassol",
       "nome": "Mirassol",
       "sigla": "MIR",
-      "url_escudo": "",
+      "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/mirassol.png",
       "cores": {"primaria": "#f5d10a", "secundaria": "#00824a"},
       "fonte_elenco": "Wikipedia (en), atualizado em 22/09/2026",
       "elenco": {
@@ -708,7 +708,7 @@
       "id": "palmeiras",
       "nome": "Palmeiras",
       "sigla": "PAL",
-      "url_escudo": "",
+      "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/palmeiras.png",
       "cores": {"primaria": "#006437", "secundaria": "#ffffff"},
       "fonte_elenco": "Wikipedia (en), atualizado em 01/09/2026",
       "elenco": {
@@ -753,7 +753,7 @@
       "id": "bragantino",
       "nome": "Red Bull Bragantino",
       "sigla": "RBB",
-      "url_escudo": "",
+      "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/red-bull-bragantino.png",
       "cores": {"primaria": "#d6001c", "secundaria": "#ffffff"},
       "fonte_elenco": "Wikipedia (en), atualizado em 04/12/2026",
       "elenco": {
@@ -804,7 +804,7 @@
       "id": "remo",
       "nome": "Remo",
       "sigla": "REM",
-      "url_escudo": "",
+      "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/remo.png",
       "cores": {"primaria": "#0b1f4b", "secundaria": "#ffffff"},
       "fonte_elenco": "Wikipedia (en), atualizado em 01/12/2026",
       "elenco": {
@@ -853,7 +853,7 @@
       "id": "santos",
       "nome": "Santos",
       "sigla": "SAN",
-      "url_escudo": "",
+      "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/santos.png",
       "cores": {"primaria": "#000000", "secundaria": "#ffffff"},
       "fonte_elenco": "Wikipedia (en), atualizado em 22/09/2026",
       "elenco": {
@@ -910,7 +910,7 @@
       "id": "sao-paulo",
       "nome": "São Paulo",
       "sigla": "SAO",
-      "url_escudo": "",
+      "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/sao-paulo.png",
       "cores": {"primaria": "#d90000", "secundaria": "#000000"},
       "fonte_elenco": "Wikipedia (en), atualizado em 17/09/2026",
       "elenco": {
@@ -968,7 +968,7 @@
       "id": "vasco",
       "nome": "Vasco",
       "sigla": "VAS",
-      "url_escudo": "",
+      "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/vasco.png",
       "cores": {"primaria": "#000000", "secundaria": "#ffffff"},
       "fonte_elenco": "Wikipedia (en), atualizado em 20/11/2026",
       "elenco": {
@@ -1021,7 +1021,7 @@
       "id": "vitoria",
       "nome": "Vitória",
       "sigla": "VIT",
-      "url_escudo": "",
+      "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/vitoria.png",
       "cores": {"primaria": "#e2001a", "secundaria": "#000000"},
       "fonte_elenco": "Wikipedia (en), atualizado em 30/11/2026",
       "elenco": {
