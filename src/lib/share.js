@@ -52,24 +52,57 @@ export function withUtm(link, network) {
   }
 }
 
-/** Abre o popup a partir do clique. Retorna false se o navegador bloqueou. */
-export function openShare(network, text, baseLink) {
+/** URL final da rede, com UTM. Vazia se a rede exige link e não há URL pública. */
+export function shareHref(network, text, baseLink) {
   const n = NETWORKS[network];
-  if (!n) return false;
+  if (!n) return "";
   const link = withUtm(baseLink, network);
-  if (n.needsLink && !link) return false;
-  const win = window.open("", "_blank", "width=600,height=560");
+  if (n.needsLink && !link) return "";
+  return n.build(text, link);
+}
+
+/**
+ * Abre o popup a partir do clique. Retorna false se o navegador bloqueou;
+ * nesse caso o botão (um link com target _blank) segue o caminho normal.
+ */
+export function openSharePopup(href) {
+  if (!href) return false;
+  let win = null;
+  try {
+    win = window.open("", "_blank", "width=600,height=560");
+  } catch (e) {
+    win = null;
+  }
   if (!win) return false;
   try {
     win.opener = null;
+    win.location.href = href;
   } catch (e) {
-    /* ignore */
+    return false;
   }
-  win.location.href = n.build(text, link);
   return true;
 }
 
-export function downloadBlob(blob, filename) {
+// Prévia como artifact do Claude: o quadro bloqueia <a download>; usa o recurso "downloads".
+const artifactDownloads =
+  import.meta.env.MODE === "artifact" && typeof window.claude?.use === "function"
+    ? window.claude.use("downloads").catch(() => null)
+    : null;
+
+/**
+ * Salva a imagem. Resolve "saved", "declined" ou "unavailable".
+ */
+export async function saveBlob(blob, filename) {
+  if (import.meta.env.MODE === "artifact") {
+    const ns = artifactDownloads ? await artifactDownloads : null;
+    if (!ns) return "unavailable";
+    try {
+      await ns.save({ filename, data: blob });
+      return "saved";
+    } catch (e) {
+      return e && e.code === "declined" ? "declined" : "unavailable";
+    }
+  }
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
@@ -79,4 +112,5 @@ export function downloadBlob(blob, filename) {
   a.click();
   a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 4000);
+  return "saved";
 }

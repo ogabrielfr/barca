@@ -31,7 +31,15 @@ npm run validate:data
 npm run build
 ```
 
-O build gera `dist/assets/index.js` e `dist/assets/index.css`, com os nomes fixos que o carregador UOL espera. O app monta em `#app`. No host, `window.GAME_DATA` substitui o JSON do pacote, se vier com times válidos.
+Para gerar a prévia publicada como artifact do Claude:
+
+```bash
+npm run build:artifact
+```
+
+Essa versão sai em `dist-artifact/`. O quadro do artifact bloqueia fontes e imagens externas, então a prévia usa Arial e mostra as iniciais no lugar das fotos. O download passa pelo recurso de downloads do Claude, e os botões de compartilhar abrem como links. O build de produção não leva nada disso.
+
+O build de produção gera `dist/assets/index.js` e `dist/assets/index.css`, com os nomes fixos que o carregador UOL espera. O app monta em `#app`. No host, `window.GAME_DATA` substitui o JSON do pacote, se vier com times válidos.
 
 ## Dados: `src/data/barca-2027.json`
 

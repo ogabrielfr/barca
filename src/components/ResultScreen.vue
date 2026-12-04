@@ -1,7 +1,7 @@
 <script setup>
 import { computed, onBeforeUnmount, onMounted, ref } from "vue";
 import { describeImage, renderShareImage } from "../lib/shareImage.js";
-import { SHARE_NETWORKS, downloadBlob, openShare, publicUrl } from "../lib/share.js";
+import { SHARE_NETWORKS, openSharePopup, publicUrl, saveBlob, shareHref } from "../lib/share.js";
 import { fillTemplate, slugify } from "../lib/data.js";
 import { syncHeight } from "../lib/host.js";
 
@@ -65,24 +65,36 @@ async function generate() {
   syncHeight();
 }
 
-function download() {
+const MESSAGES = {
+  saved: { text: "Imagem baixada. Agora é só postar!", error: false },
+  declined: { text: "Download cancelado.", error: false },
+  unavailable: {
+    text: "Não foi possível baixar aqui. Toque e segure a imagem (ou clique com o botão direito) para salvar.",
+    error: true,
+  },
+};
+
+async function download() {
   if (!blob.value || busy.value) return;
   busy.value = true;
   try {
-    downloadBlob(blob.value, filename.value);
-    status.value = { text: "Imagem baixada. Agora é só postar!", error: false };
+    status.value = MESSAGES[await saveBlob(blob.value, filename.value)];
   } catch (e) {
-    status.value = { text: "Não foi possível baixar a imagem. Tente novamente.", error: true };
+    status.value = MESSAGES.unavailable;
   } finally {
     setTimeout(() => (busy.value = false), 800);
   }
 }
 
-function share(network) {
-  const ok = openShare(network, shareText.value, link.value);
-  status.value = ok
-    ? { text: "", error: false }
-    : { text: "O navegador bloqueou a janela de compartilhamento. Libere pop-ups e tente de novo.", error: true };
+const hrefs = computed(() =>
+  Object.fromEntries(networks.value.map((n) => [n.id, shareHref(n.id, shareText.value, link.value)]))
+);
+
+function share(event, network) {
+  if (openSharePopup(hrefs.value[network])) {
+    event.preventDefault();
+    status.value = { text: "", error: false };
+  }
 }
 
 onMounted(generate);
@@ -121,7 +133,16 @@ onBeforeUnmount(() => {
 
     <p class="share-label t-small"><strong>Compartilhe nas redes</strong></p>
     <div class="share-row" :style="{ gridTemplateColumns: `repeat(${networks.length}, minmax(0, 1fr))` }">
-      <button v-for="n in networks" :key="n.id" type="button" class="btn" @click="share(n.id)">{{ n.label }}</button>
+      <a
+        v-for="n in networks"
+        :key="n.id"
+        class="btn"
+        :href="hrefs[n.id]"
+        target="_blank"
+        rel="noopener noreferrer"
+        @click="share($event, n.id)"
+        >{{ n.label }}</a
+      >
     </div>
     <p class="status" :class="{ 'status--error': status.error }" role="status">{{ status.text }}</p>
 
