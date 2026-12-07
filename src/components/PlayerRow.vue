@@ -1,6 +1,6 @@
 <script setup>
 import { computed, ref, watch } from "vue";
-import { hexToRgba, initials, textOn } from "../lib/data.js";
+import { canDecide, hexToRgba, initials, textOn } from "../lib/data.js";
 
 const props = defineProps({
   player: { type: Object, required: true },
@@ -53,13 +53,24 @@ const accent = computed(() =>
       </div>
     </div>
     <fieldset class="segmented">
-      <legend class="sr-only">Futuro de {{ player.nome }} em 2027</legend>
-      <label v-for="d in decisions" :key="d.id" class="segmented__opt" :style="{ '--c': d.cor }">
+      <legend class="sr-only">
+        Futuro de {{ player.nome }} em 2027<template v-if="player.emprestado"
+          >. Jogador emprestado: só pode ficar ou ser dispensado, o que o devolve ao clube dono</template
+        >
+      </legend>
+      <label
+        v-for="d in decisions"
+        :key="d.id"
+        class="segmented__opt"
+        :class="{ 'is-blocked': !canDecide(player, d.id) }"
+        :style="{ '--c': d.cor }"
+      >
         <input
           type="radio"
           :name="`${team.id}-${player.id}`"
           :value="d.id"
           :checked="value === d.id"
+          :disabled="!canDecide(player, d.id)"
           @change="emit('decide', player.id, d.id)"
         />
         <span>{{ d.label }}</span>

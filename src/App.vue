@@ -8,6 +8,7 @@ import TopBar from "./components/TopBar.vue";
 import { createStore } from "./lib/storage.js";
 import { watchHeight } from "./lib/host.js";
 import { trackStart } from "./lib/metrics.js";
+import { canDecide } from "./lib/data.js";
 
 const props = defineProps({ data: { type: Object, required: true } });
 const data = props.data;
@@ -15,9 +16,10 @@ const data = props.data;
 const teamById = Object.fromEntries(data.teams.map((t) => [t.id, t]));
 const decisionIds = new Set(data.decisions.map((d) => d.id));
 
+// Descarta escolhas salvas que não valem mais (ex.: "Vende" para quem está emprestado ao time).
 const store = createStore(data.slug, data.version, (teamId, playerId, decision) => {
-  const team = teamById[teamId];
-  return !!team && decisionIds.has(decision) && team.players.some((p) => p.id === playerId);
+  const player = teamById[teamId]?.players.find((p) => p.id === playerId);
+  return !!player && decisionIds.has(decision) && canDecide(player, decision);
 });
 const picks = reactive(store.load());
 
@@ -61,6 +63,8 @@ function pickTeam(id) {
 }
 
 function decide(playerId, decisionId) {
+  const player = team.value?.players.find((p) => p.id === playerId);
+  if (!player || !canDecide(player, decisionId)) return;
   (picks[teamId.value] ||= {})[playerId] = decisionId;
   persist();
 }

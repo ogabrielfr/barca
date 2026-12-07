@@ -26,6 +26,24 @@ const SINGULAR = {
   atacantes: "Atacante",
 };
 
+/**
+ * Jogador emprestado ao time (o clube não é dono dele): só pode ficar ou ser dispensado,
+ * que vale como devolução. O elenco marca esses jogadores com obs "Emprestado pelo …"
+ * ou, se preferir, com "emprestado": true.
+ */
+const LOANED_IN = /^emprestad[oa]\b/i;
+const LOAN_BLOCKED = new Set(["empresta", "vende"]);
+
+/** O time pode tomar essa decisão sobre esse jogador? */
+export function canDecide(player, decisionId) {
+  return !(player?.emprestado && LOAN_BLOCKED.has(decisionId));
+}
+
+/** Tira restos de marcação vindos da fonte ("</small>", "}}"). */
+function cleanText(value) {
+  return typeof value === "string" ? value.replace(/<[^>]*>/g, "").replace(/[{}]/g, "").trim() : "";
+}
+
 /** Seção extra do elenco, depois das posições. */
 export const LOAN_GROUP = { id: "voltam-de-emprestimo", label: "Voltam de empréstimo", sigla: "EMP" };
 
@@ -88,6 +106,7 @@ function normalizeTeam(raw, positions, loans) {
     for (const p of list) {
       const pname = String(p?.nome || "").trim();
       if (!pname) continue;
+      const obs = cleanText(p.obs);
       players.push({
         id: uniqueId(p, pname),
         nome: pname,
@@ -95,7 +114,8 @@ function normalizeTeam(raw, positions, loans) {
         grupo: pos.id,
         posicao: pos.id,
         foto: photoOf(p),
-        obs: typeof p.obs === "string" ? p.obs.trim() : "",
+        obs,
+        emprestado: typeof p.emprestado === "boolean" ? p.emprestado : LOANED_IN.test(obs),
       });
     }
   }
@@ -120,6 +140,7 @@ function normalizeTeam(raw, positions, loans) {
       emprestadoA: typeof p.emprestado_a === "string" ? p.emprestado_a.trim() : "",
       foto: photoOf(p),
       obs: "",
+      emprestado: false,
     });
   }
 

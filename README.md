@@ -63,6 +63,7 @@ Elencos levantados na Wikipedia em inglês (as páginas foram atualizadas entre 
 | `times[].url_escudo` | Escudo do clube. Preenchido com os escudos 100×100 do UOL (`e.imguol.com/futebol/brasoes/100x100/<time>.png`). |
 | `times[].cores` | `primaria` e `secundaria` em `#rrggbb`: cabeçalho da imagem e selo da sigla. |
 | `times[].elenco.<posicao>[]` | Um jogador por linha: `nome`, `idade` (número ou `null`), `url_imagem` e `obs` (opcional, ex.: "Emprestado pelo Palmeiras"). |
+| `obs` "Emprestado pelo …" | Marca quem está emprestado ao time. O time não é dono desses jogadores, então "Empresta" e "Vende" aparecem riscados e só valem "Fica" e "Dispensa" (que devolve o jogador). Também dá para marcar com `"emprestado": true` (ou `false`, para liberar as 4 opções). |
 
 Os 43 jogadores que já tinham foto UOL no JSON da "Seleção do Brasileirão 2026" estão preenchidos. Os outros têm `url_imagem` vazio e aparecem com as iniciais em um círculo nas cores do clube. Ainda faltam 21 idades (`null`), quase todas de goleiros jovens sem página na Wikipedia.
 

@@ -847,9 +847,20 @@ ol {
 }
 
 @media (hover: hover) {
-  .segmented__opt input:hover:not(:checked) + span {
+  .segmented__opt input:hover:not(:checked):not(:disabled) + span {
     background: #ffffff;
   }
+}
+
+/* Emprestado ao time: "Empresta" e "Vende" ficam riscados e sem ação. */
+.segmented__opt input:disabled {
+  cursor: not-allowed;
+}
+
+.segmented__opt input:disabled + span {
+  color: #8c8c8c;
+  font-weight: 400;
+  text-decoration: line-through;
 }
 
 .segmented__opt input:focus-visible + span {
