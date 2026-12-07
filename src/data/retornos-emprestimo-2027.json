@@ -1,0 +1,557 @@
+{
+  "version": 2,
+  "descricao": "Jogadores emprestados que voltam aos clubes de origem no início de 2027. Lista editorial; quem volta só no meio de 2027 ficou de fora.",
+  "atualizado_em": "07/12/2026",
+  "posicoes_validas": [
+    "Goleiro",
+    "Lateral",
+    "Zagueiro",
+    "Meio-campista",
+    "Atacante"
+  ],
+  "times": [
+    {
+      "id": "athletico-pr",
+      "nome": "Athletico-PR",
+      "sigla": "CAP",
+      "voltam-de-emprestimo": [
+        {
+          "nome": "Habraão",
+          "posicao": "Zagueiro",
+          "idade": 25,
+          "url_imagem": "https://imguol.com/c/esporte/5c/2025/05/31/habraao-zagueiro-do-athletico-1748717434410_v2_80x80.jpg",
+          "emprestado_a": "Sport"
+        }
+      ]
+    },
+    {
+      "id": "atletico-mg",
+      "nome": "Atlético-MG",
+      "sigla": "CAM",
+      "voltam-de-emprestimo": [
+        {
+          "nome": "Gabriel Menino",
+          "posicao": "Lateral",
+          "idade": 26,
+          "url_imagem": "https://imguol.com/c/esporte/b0/2025/05/14/gabriel-menino-jogador-do-atletico-mg-1747245844410_v2_80x80.jpg",
+          "emprestado_a": "Santos"
+        },
+        {
+          "nome": "Maykon Jesus",
+          "posicao": "Lateral",
+          "idade": 21,
+          "url_imagem": "https://imguol.com/c/esporte/e6/2025/07/12/maykon-jesus-jogador-do-vitoria-1752349321914_v2_80x80.jpg",
+          "emprestado_a": "Novorizontino"
+        },
+        {
+          "nome": "Robert Santos",
+          "posicao": "Meio-campista",
+          "idade": 23,
+          "url_imagem": "https://imguol.com/c/esporte/19/2024/06/11/robert-meio-campista-do-atletico-mg-1718128422925_v2_80x80.jpg",
+          "emprestado_a": "Chapecoense"
+        },
+        {
+          "nome": "Fausto Vera",
+          "posicao": "Meio-campista",
+          "idade": 26,
+          "url_imagem": "https://imguol.com/c/esporte/64/2025/05/14/fausto-vera-jogador-do-atletico-mg-1747245905600_v2_80x80.jpg",
+          "emprestado_a": "River Plate (ARG)"
+        },
+        {
+          "nome": "Júnior Santos",
+          "posicao": "Atacante",
+          "idade": 32,
+          "url_imagem": "https://imguol.com/c/esporte/83/2025/05/14/junior-santos-jogador-do-atletico-mg-1747250723551_v2_80x80.jpg",
+          "emprestado_a": "Botafogo"
+        },
+        {
+          "nome": "Cadu",
+          "posicao": "Atacante",
+          "idade": 22,
+          "url_imagem": "https://imguol.com/c/esporte/b9/2025/05/14/cadu-jogador-do-atletico-mg-1747249882836_v2_80x80.jpg",
+          "emprestado_a": "Goiás"
+        },
+        {
+          "nome": "João Marcelo",
+          "posicao": "Atacante",
+          "idade": 21,
+          "url_imagem": "https://imguol.com/c/esporte/08/2025/05/14/joao-marcelo-jogador-do-atletico-mg-1747250914397_v2_80x80.jpg",
+          "emprestado_a": "Shabab Al Ahli (EAU)"
+        }
+      ]
+    },
+    {
+      "id": "bahia",
+      "nome": "Bahia",
+      "sigla": "BAH",
+      "voltam-de-emprestimo": [
+        {
+          "nome": "Iago Borduchi",
+          "posicao": "Lateral",
+          "idade": 29,
+          "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/20/2026/12/04/iago-borduchi-jogador-do-sao-paulo-1796436523514_v2_80x80.png",
+          "emprestado_a": "São Paulo"
+        },
+        {
+          "nome": "Gabriel Xavier",
+          "posicao": "Zagueiro",
+          "idade": 25,
+          "url_imagem": "https://imguol.com/c/esporte/55/2025/05/14/gabriel-xavier-zagueiro-do-bahia-1747224772739_v2_80x80.png",
+          "emprestado_a": "Shenzhen Peng City (CHN)"
+        },
+        {
+          "nome": "Cauly",
+          "posicao": "Meio-campista",
+          "idade": 31,
+          "url_imagem": "https://imguol.com/c/esporte/0b/2025/05/14/cauly-meio-campista-do-bahia-1747225179624_v2_80x80.png",
+          "emprestado_a": "São Paulo"
+        },
+        {
+          "nome": "Kayky",
+          "posicao": "Atacante",
+          "idade": 23,
+          "url_imagem": "https://imguol.com/c/esporte/90/2025/05/14/kayky-atacante-do-bahia-1747225821322_v2_80x80.png",
+          "emprestado_a": "Internacional"
+        }
+      ]
+    },
+    {
+      "id": "botafogo",
+      "nome": "Botafogo",
+      "sigla": "BOT",
+      "voltam-de-emprestimo": [
+        {
+          "nome": "Artur",
+          "posicao": "Atacante",
+          "idade": 28,
+          "url_imagem": "https://imguol.com/c/esporte/46/2025/09/08/artur-atacante-do-botafogo-1757336300279_v2_80x80.png",
+          "emprestado_a": "São Paulo"
+        },
+        {
+          "nome": "Jeffinho",
+          "posicao": "Atacante",
+          "idade": 26,
+          "url_imagem": "https://imguol.com/c/esporte/59/2025/09/08/jeffinho-atacante-do-botafogo-1757335977545_v2_80x80.png",
+          "emprestado_a": "Liaoning Tieren (CHN)"
+        }
+      ]
+    },
+    {
+      "id": "chapecoense",
+      "nome": "Chapecoense",
+      "sigla": "CHA",
+      "voltam-de-emprestimo": []
+    },
+    {
+      "id": "corinthians",
+      "nome": "Corinthians",
+      "sigla": "COR",
+      "voltam-de-emprestimo": [
+        {
+          "nome": "Diego Palacios",
+          "posicao": "Lateral",
+          "idade": 27,
+          "url_imagem": "https://imguol.com/c/esporte/13/2025/05/08/diego-palacios-lateral-do-corinthians-1746703068894_v2_80x80.png",
+          "emprestado_a": "Universidad Católica (EQU)"
+        },
+        {
+          "nome": "Félix Torres",
+          "posicao": "Zagueiro",
+          "idade": 29,
+          "url_imagem": "https://imguol.com/c/esporte/1e/2025/05/08/felix-torres-zagueiro-do-corinthians-1746702580981_v2_80x80.png",
+          "emprestado_a": "Internacional"
+        },
+        {
+          "nome": "Ryan",
+          "posicao": "Meio-campista",
+          "idade": 23,
+          "url_imagem": "https://imguol.com/c/esporte/e6/2025/05/08/ryan-meio-campista-do-corinthians-1746703372552_v2_80x80.png",
+          "emprestado_a": "Fortaleza"
+        }
+      ]
+    },
+    {
+      "id": "coritiba",
+      "nome": "Coritiba",
+      "sigla": "CFC",
+      "voltam-de-emprestimo": [
+        {
+          "nome": "Felipe Guimarães",
+          "posicao": "Lateral",
+          "idade": 21,
+          "url_imagem": "https://imguol.com/c/esporte/b3/2024/07/03/felipe-guimaraes-lateral-do-coritiba-1720033929190_v2_80x80.png",
+          "emprestado_a": "Atlético-GO"
+        }
+      ]
+    },
+    {
+      "id": "cruzeiro",
+      "nome": "Cruzeiro",
+      "sigla": "CRU",
+      "voltam-de-emprestimo": [
+        {
+          "nome": "Walace",
+          "posicao": "Meio-campista",
+          "idade": 31,
+          "url_imagem": "https://imguol.com/c/esporte/7e/2025/05/08/walace-jogador-do-cruzeiro-1746717922763_v2_80x80.png",
+          "emprestado_a": "Vitória"
+        },
+        {
+          "nome": "Japa",
+          "posicao": "Meio-campista",
+          "idade": 22,
+          "url_imagem": "https://imguol.com/c/esporte/6e/2025/05/08/japa-jogador-do-cruzeiro-1746717832398_v2_80x80.png",
+          "emprestado_a": "Mirassol"
+        },
+        {
+          "nome": "Gabigol",
+          "posicao": "Atacante",
+          "idade": 30,
+          "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/7d/2026/11/16/gabigol-atacante-do-santos-1794866655345_v2_80x80.png",
+          "emprestado_a": "Santos"
+        }
+      ]
+    },
+    {
+      "id": "flamengo",
+      "nome": "Flamengo",
+      "sigla": "FLA",
+      "voltam-de-emprestimo": [
+        {
+          "nome": "Viña",
+          "posicao": "Lateral",
+          "idade": 29,
+          "url_imagem": "https://imguol.com/c/esporte/e1/2025/09/08/matias-vina-lateral-do-flamengo-1757338572839_v2_80x80.jpg",
+          "emprestado_a": "Cruzeiro"
+        },
+        {
+          "nome": "Allan",
+          "posicao": "Meio-campista",
+          "idade": 29,
+          "url_imagem": "https://imguol.com/c/esporte/f9/2025/09/08/allan-volante-do-flamengo-1757338769283_v2_80x80.jpg",
+          "emprestado_a": "Corinthians"
+        }
+      ]
+    },
+    {
+      "id": "fluminense",
+      "nome": "Fluminense",
+      "sigla": "FLU",
+      "voltam-de-emprestimo": [
+        {
+          "nome": "Lima",
+          "posicao": "Meio-campista",
+          "idade": 30,
+          "url_imagem": "https://imguol.com/c/esporte/00/2025/03/28/lima-jogador-do-fluminense-1743166062630_v2_80x80.png",
+          "emprestado_a": "Santos"
+        },
+        {
+          "nome": "Freitas",
+          "posicao": "Meio-campista",
+          "idade": 23,
+          "url_imagem": "https://imguol.com/c/esporte/25/2023/04/04/freitas-jogador-do-fluminense-1680638882282_v2_80x80.jpg",
+          "emprestado_a": "Juventus-SP"
+        },
+        {
+          "nome": "Santi Moreno",
+          "posicao": "Atacante",
+          "idade": 26,
+          "url_imagem": "https://imguol.com/c/esporte/02/2025/08/15/santi-moreno-atacante-do-fluminense-1755302545690_v2_80x80.png",
+          "emprestado_a": "FC Dallas (EUA)"
+        }
+      ]
+    },
+    {
+      "id": "gremio",
+      "nome": "Grêmio",
+      "sigla": "GRE",
+      "voltam-de-emprestimo": [
+        {
+          "nome": "João Lucas",
+          "posicao": "Lateral",
+          "idade": 28,
+          "url_imagem": "https://imguol.com/c/esporte/56/2025/05/09/joao-lucas-lateral-do-gremio-1746792834477_v2_80x80.jpg",
+          "emprestado_a": "Remo"
+        },
+        {
+          "nome": "Camilo",
+          "posicao": "Meio-campista",
+          "idade": 27,
+          "url_imagem": "https://imguol.com/c/esporte/eb/2025/05/09/camilo-meio-campista-do-gremio-1746794440487_v2_80x80.jpg",
+          "emprestado_a": "Chapecoense"
+        },
+        {
+          "nome": "Ronald",
+          "posicao": "Meio-campista",
+          "idade": 23,
+          "url_imagem": "https://imguol.com/c/esporte/a4/2025/05/09/ronald-meio-campista-do-gremio-1746793970755_v2_80x80.jpg",
+          "emprestado_a": "Fortaleza"
+        },
+        {
+          "nome": "Kike Olivera",
+          "posicao": "Atacante",
+          "idade": 24,
+          "url_imagem": "https://imguol.com/c/esporte/b3/2025/05/09/cristian-olivera-atacante-do-gremio-1746794617858_v2_80x80.jpg",
+          "emprestado_a": "Bahia"
+        },
+        {
+          "nome": "Aravena",
+          "posicao": "Atacante",
+          "idade": 24,
+          "url_imagem": "https://imguol.com/c/esporte/6c/2025/05/09/aravena-atacante-do-gremio-1746794795374_v2_80x80.jpg",
+          "emprestado_a": "Portland Timbers (EUA)"
+        }
+      ]
+    },
+    {
+      "id": "internacional",
+      "nome": "Internacional",
+      "sigla": "INT",
+      "voltam-de-emprestimo": []
+    },
+    {
+      "id": "mirassol",
+      "nome": "Mirassol",
+      "sigla": "MIR",
+      "voltam-de-emprestimo": [
+        {
+          "nome": "Renato Marques",
+          "posicao": "Atacante",
+          "idade": 22,
+          "url_imagem": "https://imguol.com/c/esporte/19/2025/08/30/renato-marques-atacante-do-mirassol-1756591420159_v2_80x80.jpg",
+          "emprestado_a": "Coritiba"
+        }
+      ]
+    },
+    {
+      "id": "palmeiras",
+      "nome": "Palmeiras",
+      "sigla": "PAL",
+      "voltam-de-emprestimo": [
+        {
+          "nome": "Caio Paulista",
+          "posicao": "Lateral",
+          "idade": 28,
+          "url_imagem": "https://imguol.com/c/esporte/2d/2024/02/02/caio-paulista-lateral-do-palmeiras-1706873448773_v2_80x80.png",
+          "emprestado_a": "Grêmio"
+        },
+        {
+          "nome": "Gilberto dos Santos",
+          "posicao": "Lateral",
+          "idade": 21,
+          "url_imagem": "https://imguol.com/c/esporte/41/2025/01/02/gilberto-lateral-do-palmeiras-1735865382291_v2_80x80.png",
+          "emprestado_a": "Athletico-PR"
+        },
+        {
+          "nome": "Raphael Veiga",
+          "posicao": "Meio-campista",
+          "idade": 31,
+          "url_imagem": "https://imguol.com/c/esporte/24/2023/02/09/raphael-veiga-meio-campista-do-palmeiras-1675979309169_v2_80x80.png",
+          "emprestado_a": "América (MEX)"
+        },
+        {
+          "nome": "Rômulo",
+          "posicao": "Meio-campista",
+          "idade": 25,
+          "url_imagem": "https://imguol.com/c/esporte/a4/2024/04/10/romulo-meio-campista-do-palmeiras-1712798250837_v2_80x80.png",
+          "emprestado_a": "Novorizontino"
+        },
+        {
+          "nome": "Bruno Rodrigues",
+          "posicao": "Atacante",
+          "idade": 29,
+          "url_imagem": "https://imguol.com/c/esporte/14/2025/03/29/bruno-rodrigues-atacante-do-palmeiras-1743264596908_v2_80x80.png",
+          "emprestado_a": "Cruzeiro"
+        },
+        {
+          "nome": "Luighi",
+          "posicao": "Atacante",
+          "idade": 20,
+          "url_imagem": "https://imguol.com/c/esporte/cc/2025/03/29/luighi-atacante-do-palmeiras-1743264315455_v2_80x80.png",
+          "emprestado_a": "New York City FC (EUA)"
+        }
+      ]
+    },
+    {
+      "id": "bragantino",
+      "nome": "Red Bull Bragantino",
+      "sigla": "RBB",
+      "voltam-de-emprestimo": [
+        {
+          "nome": "Nathan Mendes",
+          "posicao": "Lateral",
+          "idade": 24,
+          "url_imagem": "https://imguol.com/c/esporte/06/2025/03/30/nathan-mendes-lateral-do-red-bull-bragantino-1743376226098_v2_80x80.png",
+          "emprestado_a": "Vitória"
+        },
+        {
+          "nome": "Guilherme Lopes",
+          "posicao": "Lateral",
+          "idade": 24,
+          "url_imagem": "https://imguol.com/c/esporte/c6/2025/03/30/guilherme-lopes-lateral-do-red-bull-bragantino-1743375657242_v2_80x80.png",
+          "emprestado_a": "Atlético-GO"
+        },
+        {
+          "nome": "Nathan Camargo",
+          "posicao": "Meio-campista",
+          "idade": 21,
+          "url_imagem": "https://imguol.com/c/esporte/c4/2023/08/03/nathan-camargo-meio-campista-do-red-bull-bragantino-1691090770607_v2_80x80.png",
+          "emprestado_a": "Vila Nova"
+        },
+        {
+          "nome": "Laquintana",
+          "posicao": "Atacante",
+          "idade": 27,
+          "url_imagem": "https://imguol.com/c/esporte/20/2025/03/30/nacho-laquintana-atacante-do-red-bull-bragantino-1743375507375_v2_80x80.png",
+          "emprestado_a": "Vitória"
+        },
+        {
+          "nome": "Borbas",
+          "posicao": "Atacante",
+          "idade": 24,
+          "url_imagem": "https://imguol.com/c/esporte/8e/2025/03/30/thiago-borbas-atacante-do-bragantino-1743375094085_v2_80x80.png",
+          "emprestado_a": "Atlético-MG"
+        },
+        {
+          "nome": "Arthur Sousa",
+          "posicao": "Atacante",
+          "idade": 23,
+          "url_imagem": "https://imguol.com/c/esporte/85/2024/09/14/arthur-sousa-atacante-do-red-bull-bragantino-1726361192601_v2_80x80.png",
+          "emprestado_a": "Houston Dynamo 2 (EUA)"
+        }
+      ]
+    },
+    {
+      "id": "remo",
+      "nome": "Remo",
+      "sigla": "REM",
+      "voltam-de-emprestimo": []
+    },
+    {
+      "id": "santos",
+      "nome": "Santos",
+      "sigla": "SAN",
+      "voltam-de-emprestimo": [
+        {
+          "nome": "Zé Ivaldo",
+          "posicao": "Zagueiro",
+          "idade": 29,
+          "url_imagem": "https://imguol.com/c/esporte/cf/2025/05/10/ze-ivaldo-zagueiro-do-santos-1746899617891_v2_80x80.png",
+          "emprestado_a": "Remo"
+        },
+        {
+          "nome": "Luisão",
+          "posicao": "Zagueiro",
+          "idade": 23,
+          "url_imagem": "https://imguol.com/c/esporte/1e/2025/05/10/luisao-zagueiro-do-santos-1746899672128_v2_80x80.png",
+          "emprestado_a": "Goiás"
+        }
+      ]
+    },
+    {
+      "id": "sao-paulo",
+      "nome": "São Paulo",
+      "sigla": "SAO",
+      "voltam-de-emprestimo": [
+        {
+          "nome": "Maílton",
+          "posicao": "Lateral",
+          "idade": 28,
+          "url_imagem": "https://imguol.com/c/esporte/7f/2025/09/05/mailton-lateral-do-sao-paulo-1757081607439_v2_80x80.jpg",
+          "emprestado_a": "Fortaleza"
+        },
+        {
+          "nome": "Patryck Lanza",
+          "posicao": "Lateral",
+          "idade": 23,
+          "url_imagem": "https://imguol.com/c/esporte/35/2025/03/23/patryck-lanza-lateral-do-sao-paulo-1742755591745_v2_80x80.png",
+          "emprestado_a": "Juventude"
+        },
+        {
+          "nome": "Alisson",
+          "posicao": "Meio-campista",
+          "idade": 33,
+          "url_imagem": "https://imguol.com/c/esporte/ec/2025/06/24/alisson-meio-campista-do-sao-paulo-1750767858757_v2_80x80.png",
+          "emprestado_a": "Fluminense"
+        },
+        {
+          "nome": "Iba Ly",
+          "posicao": "Meio-campista",
+          "idade": 23,
+          "url_imagem": "https://imguol.com/c/esporte/ea/2024/07/23/iba-ly-jogador-do-sao-paulo-1721778294214_v2_80x80.png",
+          "emprestado_a": "Juventude"
+        },
+        {
+          "nome": "Felipe Negrucci",
+          "posicao": "Meio-campista",
+          "idade": 22,
+          "url_imagem": "https://imguol.com/c/esporte/c5/2025/06/24/negrucci-meio-campista-do-sao-paulo-1750768225618_v2_80x80.png",
+          "emprestado_a": "Athletic-MG"
+        }
+      ]
+    },
+    {
+      "id": "vasco",
+      "nome": "Vasco",
+      "sigla": "VAS",
+      "voltam-de-emprestimo": [
+        {
+          "nome": "Lyncon",
+          "posicao": "Zagueiro",
+          "idade": 21,
+          "url_imagem": "https://imguol.com/c/esporte/07/2024/08/03/lynocon-zagueiro-do-vasco-1722685628929_v2_80x80.png",
+          "emprestado_a": "CRB"
+        },
+        {
+          "nome": "Sforza",
+          "posicao": "Meio-campista",
+          "idade": 24,
+          "url_imagem": "https://imguol.com/c/esporte/0f/2025/08/18/juan-sforza-volante-do-vasco-1755560099213_v2_80x80.png",
+          "emprestado_a": "Talleres (ARG)"
+        },
+        {
+          "nome": "Ray Breno",
+          "posicao": "Meio-campista",
+          "idade": 22,
+          "url_imagem": "https://imguol.com/c/esporte/e1/2025/01/25/ray-breno-meia-do-pouso-alegre-1737845665417_v2_80x80.jpg",
+          "emprestado_a": "Juventude"
+        },
+        {
+          "nome": "Garré",
+          "posicao": "Atacante",
+          "idade": 26,
+          "url_imagem": "https://imguol.com/c/esporte/29/2025/08/18/garre-atacante-do-vasco-1755560565309_v2_80x80.png",
+          "emprestado_a": "Aris (GRE)"
+        }
+      ]
+    },
+    {
+      "id": "vitoria",
+      "nome": "Vitória",
+      "sigla": "VIT",
+      "voltam-de-emprestimo": [
+        {
+          "nome": "Willean Lepo",
+          "posicao": "Lateral",
+          "idade": 29,
+          "url_imagem": "https://imguol.com/c/esporte/43/2024/09/14/willean-lepo-defensor-do-vitoria-1726362710495_v2_80x80.png",
+          "emprestado_a": "Criciúma"
+        },
+        {
+          "nome": "Pepê",
+          "posicao": "Meio-campista",
+          "idade": 28,
+          "url_imagem": "https://imguol.com/c/esporte/1b/2025/03/27/pepe-meio-campista-do-vitoria-1743078062484_v2_80x80.jpg",
+          "emprestado_a": "Cuiabá"
+        },
+        {
+          "nome": "Wellington Rato",
+          "posicao": "Atacante",
+          "idade": 34,
+          "url_imagem": "https://imguol.com/c/esporte/5b/2025/03/27/wellington-rato-atacante-do-vitoria-1743078612887_v2_80x80.jpg",
+          "emprestado_a": "Goiás"
+        }
+      ]
+    }
+  ]
+}

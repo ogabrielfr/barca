@@ -797,6 +797,11 @@ ol {
   font-weight: 700;
 }
 
+.player__pos {
+  color: #202020;
+  font-weight: 700;
+}
+
 .segmented {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -874,6 +879,14 @@ ol {
   }
   .segmented {
     flex: 0 0 316px;
+  }
+  /* Quem volta de empréstimo tem posição e clube: o cartão fica empilhado para o texto caber. */
+  .player--stacked {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .player--stacked .segmented {
+    flex: none;
   }
 }
 

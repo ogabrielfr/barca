@@ -23,7 +23,7 @@ const accent = computed(() =>
 </script>
 
 <template>
-  <li class="player" :class="{ 'is-decided': chosen }" :style="accent" :id="`player-${team.id}-${player.id}`">
+  <li class="player" :class="{ 'is-decided': chosen, 'player--stacked': player.emprestadoA || player.posicaoLabel }" :style="accent" :id="`player-${team.id}-${player.id}`">
     <div class="player__info">
       <img
         v-if="player.foto && !photoFailed"
@@ -46,6 +46,8 @@ const accent = computed(() =>
         <p class="player__name">{{ player.nome }}</p>
         <p class="player__meta">
           <span v-if="player.idade" class="player__age">{{ player.idade }} anos</span>
+          <span v-if="player.posicaoLabel" class="player__pos">{{ player.posicaoLabel }}</span>
+          <span v-if="player.emprestadoA">Em 2026: {{ player.emprestadoA }}</span>
           <span v-if="player.obs">{{ player.obs }}</span>
         </p>
       </div>

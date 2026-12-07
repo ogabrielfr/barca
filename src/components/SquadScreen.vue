@@ -8,7 +8,7 @@ import { fillTemplate } from "../lib/data.js";
 const props = defineProps({
   texts: { type: Object, required: true },
   team: { type: Object, required: true },
-  positions: { type: Array, required: true },
+  groups: { type: Array, required: true },
   decisions: { type: Array, required: true },
   picks: { type: Object, required: true },
 });
@@ -20,11 +20,12 @@ const showPendingNotice = ref(false);
 const status = ref("");
 defineExpose({ focus: () => hero.value?.focus() });
 
-const groups = computed(() =>
-  props.positions
-    .map((pos) => {
-      const players = props.team.players.filter((p) => p.posicao === pos.id);
-      return { ...pos, players, decided: players.filter((p) => props.picks[p.id]).length };
+// Uma seção por posição e, no fim, "Voltam de empréstimo". Seções vazias não aparecem.
+const sections = computed(() =>
+  props.groups
+    .map((group) => {
+      const players = props.team.players.filter((p) => p.grupo === group.id);
+      return { ...group, players, decided: players.filter((p) => props.picks[p.id]).length };
     })
     .filter((g) => g.players.length)
 );
@@ -98,14 +99,14 @@ function clearAll() {
     <div class="screen">
       <PlanSummary :decisions="decisions" :counts="counts" :total="total" />
 
-      <nav class="pos-nav" aria-label="Ir para a posição">
-        <button v-for="g in groups" :key="g.id" type="button" class="pos-nav__chip" @click="goToGroup(g.id)">
+      <nav class="pos-nav" aria-label="Ir para a seção do elenco">
+        <button v-for="g in sections" :key="g.id" type="button" class="pos-nav__chip" @click="goToGroup(g.id)">
           {{ g.label }}
           <span :class="{ 'is-done': g.decided === g.players.length }">{{ g.decided }}/{{ g.players.length }}</span>
         </button>
       </nav>
 
-      <section v-for="g in groups" :key="g.id" class="pos-group" :aria-labelledby="`pos-${g.id}`">
+      <section v-for="g in sections" :key="g.id" class="pos-group" :aria-labelledby="`pos-${g.id}`">
         <h2 :id="`pos-${g.id}`" class="pos-group__title" tabindex="-1">
           {{ g.label }}
           <span>{{ g.decided }} de {{ g.players.length }}</span>

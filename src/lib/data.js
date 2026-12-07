@@ -1,4 +1,5 @@
-// Normaliza o JSON editorial (src/data/elenco-2027.json ou window.GAME_DATA).
+// Normaliza o JSON editorial (src/data/elenco-2027.json ou window.GAME_DATA) e junta a
+// lista de quem volta de empréstimo (src/data/retornos-emprestimo-2027.json).
 // Campos ausentes recebem padrões; jogadores sem nome são ignorados.
 
 export const DEFAULT_DECISIONS = [
@@ -15,6 +16,18 @@ export const DEFAULT_POSITIONS = [
   { id: "meio-campistas", label: "Meio-campistas", sigla: "MEI" },
   { id: "atacantes", label: "Atacantes", sigla: "ATA" },
 ];
+
+/** Nome de cada posição no singular, para o cartão de quem volta de empréstimo. */
+const SINGULAR = {
+  goleiros: "Goleiro",
+  laterais: "Lateral",
+  zagueiros: "Zagueiro",
+  "meio-campistas": "Meio-campista",
+  atacantes: "Atacante",
+};
+
+/** Seção extra do elenco, depois das posições. */
+export const LOAN_GROUP = { id: "voltam-de-emprestimo", label: "Voltam de empréstimo", sigla: "EMP" };
 
 export function slugify(text) {
   return String(text)
@@ -34,7 +47,26 @@ export function initials(name) {
 
 const HEX = /^#[0-9a-f]{6}$/i;
 
-function normalizeTeam(raw, positions) {
+function normalizeAge(value) {
+  return Number.isFinite(Number(value)) && Number(value) > 0 ? Math.round(Number(value)) : null;
+}
+
+function photoOf(p) {
+  return typeof p?.url_imagem === "string" ? p.url_imagem.trim() : "";
+}
+
+/** Acha a posição por id, sigla, rótulo ou singular ("Lateral", "laterais", "LAT"). */
+function findPosition(value, positions) {
+  const key = slugify(value || "");
+  if (!key) return null;
+  return (
+    positions.find((pos) =>
+      [pos.id, pos.label, pos.sigla, pos.singular].some((v) => v && slugify(v) === key)
+    ) || null
+  );
+}
+
+function normalizeTeam(raw, positions, loans) {
   const nome = String(raw?.nome || "").trim();
   if (!nome) return null;
   const id = raw.id ? slugify(raw.id) : slugify(nome);
@@ -43,27 +75,54 @@ function normalizeTeam(raw, positions) {
     secundaria: HEX.test(raw?.cores?.secundaria) ? raw.cores.secundaria : "#ffffff",
   };
   const usedIds = new Set();
+  const uniqueId = (p, pname) => {
+    let pid = p.id ? slugify(p.id) : slugify(pname);
+    let n = 2;
+    while (usedIds.has(pid)) pid = `${slugify(pname)}-${n++}`;
+    usedIds.add(pid);
+    return pid;
+  };
   const players = [];
   for (const pos of positions) {
     const list = Array.isArray(raw?.elenco?.[pos.id]) ? raw.elenco[pos.id] : [];
     for (const p of list) {
       const pname = String(p?.nome || "").trim();
       if (!pname) continue;
-      let pid = p.id ? slugify(p.id) : slugify(pname);
-      let n = 2;
-      while (usedIds.has(pid)) pid = `${slugify(pname)}-${n++}`;
-      usedIds.add(pid);
-      const idade = Number.isFinite(Number(p.idade)) && Number(p.idade) > 0 ? Math.round(Number(p.idade)) : null;
       players.push({
-        id: pid,
+        id: uniqueId(p, pname),
         nome: pname,
-        idade,
+        idade: normalizeAge(p.idade),
+        grupo: pos.id,
         posicao: pos.id,
-        foto: typeof p.url_imagem === "string" ? p.url_imagem.trim() : "",
+        foto: photoOf(p),
         obs: typeof p.obs === "string" ? p.obs.trim() : "",
       });
     }
   }
+
+  // Voltam de empréstimo: ordenados pela ordem das posições (sem posição, no fim).
+  const returning = (Array.isArray(loans) ? loans : [])
+    .map((p, i) => {
+      const pos = findPosition(p?.posicao, positions);
+      return { p, i, rank: pos ? positions.indexOf(pos) : positions.length, pos };
+    })
+    .sort((a, b) => a.rank - b.rank || a.i - b.i);
+  for (const { p, pos } of returning) {
+    const pname = String(p?.nome || "").trim();
+    if (!pname) continue;
+    players.push({
+      id: uniqueId(p, pname),
+      nome: pname,
+      idade: normalizeAge(p.idade),
+      grupo: LOAN_GROUP.id,
+      posicao: pos ? pos.id : "",
+      posicaoLabel: pos ? pos.singular : String(p?.posicao || "").trim(),
+      emprestadoA: typeof p.emprestado_a === "string" ? p.emprestado_a.trim() : "",
+      foto: photoOf(p),
+      obs: "",
+    });
+  }
+
   return {
     id,
     nome,
@@ -74,8 +133,24 @@ function normalizeTeam(raw, positions) {
   };
 }
 
-export function normalizeData(raw) {
-  const positions = Array.isArray(raw?.posicoes) && raw.posicoes.length ? raw.posicoes : DEFAULT_POSITIONS;
+/** Lista de empréstimos por time: aceita o arquivo separado ou a chave dentro do próprio time. */
+function loansFor(team, loansById) {
+  if (Array.isArray(team?.["voltam-de-emprestimo"])) return team["voltam-de-emprestimo"];
+  return loansById.get(slugify(team?.id || "")) || loansById.get(slugify(team?.nome || "")) || [];
+}
+
+export function normalizeData(raw, loansRaw = null) {
+  const positions = (Array.isArray(raw?.posicoes) && raw.posicoes.length ? raw.posicoes : DEFAULT_POSITIONS).map((p) => ({
+    id: p.id,
+    label: p.label || p.id,
+    sigla: p.sigla || "",
+    singular: p.singular || SINGULAR[p.id] || p.label || p.id,
+  }));
+  const loansById = new Map();
+  for (const t of Array.isArray(loansRaw?.times) ? loansRaw.times : []) {
+    const list = Array.isArray(t?.["voltam-de-emprestimo"]) ? t["voltam-de-emprestimo"] : [];
+    for (const key of [t?.id, t?.nome].filter(Boolean).map(slugify)) if (!loansById.has(key)) loansById.set(key, list);
+  }
   const decisions = (Array.isArray(raw?.decisoes) && raw.decisoes.length === 4 ? raw.decisoes : DEFAULT_DECISIONS).map(
     (d, i) => ({
       id: d.id || DEFAULT_DECISIONS[i].id,
@@ -84,7 +159,7 @@ export function normalizeData(raw) {
     })
   );
   const teams = (Array.isArray(raw?.times) ? raw.times : [])
-    .map((t) => normalizeTeam(t, positions))
+    .map((t) => normalizeTeam(t, positions, loansFor(t, loansById)))
     .filter((t) => t && t.players.length)
     .sort((a, b) => a.nome.localeCompare(b.nome, "pt-BR"));
 
@@ -112,7 +187,9 @@ export function normalizeData(raw) {
       uolLogo: raw?.assets?.uolLogo || "",
     },
     shareUrl: raw?.shareUrl || "",
-    positions: positions.map((p) => ({ id: p.id, label: p.label || p.id, sigla: p.sigla || "" })),
+    positions: positions.map(({ id, label, sigla }) => ({ id, label, sigla })),
+    // Seções da tela do elenco: as posições e, por último, quem volta de empréstimo.
+    groups: [...positions.map(({ id, label, sigla }) => ({ id, label, sigla })), { ...LOAN_GROUP }],
     decisions,
     teams,
   };

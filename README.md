@@ -68,6 +68,20 @@ Os 43 jogadores que já tinham foto UOL no JSON da "Seleção do Brasileirão 20
 
 A escolha salva de cada jogador fica ligada ao nome dele. Se você corrigir um nome depois da publicação, só a escolha daquele jogador se perde.
 
+## Dados: `src/data/retornos-emprestimo-2027.json`
+
+Lista editorial dos emprestados que voltam aos clubes de origem no início de 2027. Quem volta só no meio de 2027 ficou de fora. No jogo, esses jogadores aparecem numa seção própria, **Voltam de empréstimo**, depois dos atacantes, com as mesmas 4 decisões. Eles entram no placar, no resumo e na imagem de compartilhamento como os demais. Times sem ninguém na lista (hoje Chapecoense, Internacional e Remo) não mostram a seção.
+
+| Campo | Para que serve |
+|---|---|
+| `times[].id` | Precisa ser igual ao `id` do time em `elenco-2027.json`. `nome` e `sigla` servem só para leitura. |
+| `times[]["voltam-de-emprestimo"][]` | Um jogador por linha. Deixe a lista vazia (`[]`) se ninguém volta. |
+| `nome`, `idade`, `url_imagem` | Como no elenco. O nome não pode repetir um jogador do elenco do mesmo time. |
+| `posicao` | `Goleiro`, `Lateral`, `Zagueiro`, `Meio-campista` ou `Atacante`. Aparece no cartão e ordena a seção. |
+| `emprestado_a` | Clube onde o jogador passou 2026. Aparece no cartão como "Em 2026: Santos". |
+
+Um jogador emprestado a outro clube da Série A aparece duas vezes no jogo, uma em cada time. `npm run validate:data` confere os dois arquivos.
+
 ### Imagens e CORS na imagem exportada
 
 A imagem de compartilhamento é desenhada em `<canvas>`, sem bibliotecas. Hoje o `imguol.com` não envia `Access-Control-Allow-Origin`, e o navegador não deixa exportar um canvas com imagens de outro domínio sem essa permissão. Por isso, escudos e logo só entram na imagem exportada se forem servidos com CORS liberado, ou se estiverem no mesmo domínio do jogo. Sem isso, a imagem sai com a sigla do clube e sem o logo, e o download funciona normalmente. Na tela do jogo, as fotos e os escudos aparecem de qualquer forma.
