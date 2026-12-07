@@ -209,6 +209,20 @@
           "idade": 30,
           "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/7d/2026/11/16/gabigol-atacante-do-santos-1794866655345_v2_80x80.png",
           "emprestado_a": "Santos"
+        },
+        {
+          "nome": "Rodriguinho",
+          "posicao": "Atacante",
+          "idade": 23,
+          "url_imagem": "https://imguol.com/c/esporte/08/2025/05/08/rodriguinho-jogador-do-cruzeiro-1746718032851_v2_80x80.png",
+          "emprestado_a": "Fortaleza"
+        },
+        {
+          "nome": "Chico da Costa",
+          "posicao": "Atacante",
+          "idade": 31,
+          "url_imagem": "https://imguol.com/c/esporte/21/2025/07/15/chico-da-costa-atacante-do-mirassol-1752611985315_v2_80x80.jpg",
+          "emprestado_a": "Fortaleza"
         }
       ]
     },

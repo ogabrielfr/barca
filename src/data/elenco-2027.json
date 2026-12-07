@@ -448,9 +448,7 @@
           {"nome": "Gabriel Pec", "idade": 25, "url_imagem": ""},
           {"nome": "Wanderson", "idade": 32, "url_imagem": ""},
           {"nome": "Luciano Rodríguez", "idade": 23, "url_imagem": "", "obs": "Emprestado pelo Neom"},
-          {"nome": "Arroyo", "idade": 20, "url_imagem": ""},
-          {"nome": "Rodriguinho", "idade": 23, "url_imagem": ""},
-          {"nome": "Chico da Costa", "idade": 31, "url_imagem": ""}
+          {"nome": "Arroyo", "idade": 20, "url_imagem": ""}
         ]
       }
     },
@@ -1057,8 +1055,7 @@
           {"nome": "Wendell Santos", "idade": 21, "url_imagem": ""},
           {"nome": "Gabriel Baralhas", "idade": 28, "url_imagem": ""},
           {"nome": "Zé Vitor", "idade": 26, "url_imagem": "", "obs": "Emprestado pelo Maringá"},
-          {"nome": "Caíque Gonçalves", "idade": 31, "url_imagem": ""},
-          {"nome": "Pablo Baianinho", "idade": 23, "url_imagem": ""}
+          {"nome": "Caíque Gonçalves", "idade": 31, "url_imagem": ""}
         ],
         "atacantes": [
           {"nome": "Marinho", "idade": 36, "url_imagem": ""},
