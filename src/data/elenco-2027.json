@@ -100,7 +100,7 @@
         ],
         "laterais": [
           {"nome": "Natanael", "idade": 24, "url_imagem": "https://imguol.com/c/esporte/6a/2025/05/14/natanael-jogador-do-atletico-mg-1747244698666_v2_80x80.jpg"},
-          {"nome": "Renan Lodi", "idade": 28, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/e2/2026/03/24/renan-lodi-jogador-do-atletico-mg-1774385630080_v2_80x80.png"},
+          {"nome": "Renan Lodi", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/9f/2024/05/29/renan-lodi-lateral-esquerdo-do-al-hilal-1717005654345_v2_80x80.jpg"},
           {"nome": "Preciado", "idade": 28, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/ec/2026/12/07/preciado-jogador-do-atletico-mg-1796678447742_v2_80x80.png"},
           {"nome": "Kauã Pascini", "idade": 18, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/a2/2026/12/07/kaua-pascini-jogador-do-atletico-mg-1796678450109_v2_80x80.png"}
         ],
@@ -267,11 +267,9 @@
         "meio-campistas": [
           {"nome": "Robert Santos", "idade": 23, "url_imagem": "https://imguol.com/c/esporte/19/2024/06/11/robert-meio-campista-do-atletico-mg-1718128422925_v2_80x80.jpg", "obs": "Emprestado pelo Atlético Mineiro"},
           {"nome": "Giovanni Augusto", "idade": 37, "url_imagem": "https://imguol.com/c/esporte/be/2024/06/25/giovanni-augusto-meia-da-chapecoense-1719317029631_v2_80x80.jpg"},
-          {"nome": "Bruno Matias", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/2d/2024/07/02/bruno-matias-volante-do-vila-nova-1719946177989_v2_80x80.jpg"},
           {"nome": "Vinicius Balieiro", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/62/2023/04/20/vinicius-balieiro-volante-do-santos-1682017062403_v2_80x80.png"},
           {"nome": "David Antunes", "idade": 21, "url_imagem": ""},
           {"nome": "Max Alves", "idade": 25, "url_imagem": "", "obs": "Emprestado pelo Cuiabá"},
-          {"nome": "Camilo", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/eb/2025/05/09/camilo-meio-campista-do-gremio-1746794440487_v2_80x80.jpg", "obs": "Emprestado pelo Grêmio"},
           {"nome": "Rosivan", "idade": 26, "url_imagem": ""},
           {"nome": "Carvalho", "idade": 21, "url_imagem": ""},
           {"nome": "Yago Felipe", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/d9/2024/04/27/yago-felipe-meio-campista-do-bahia-1714219529873_v2_80x80.png"},
@@ -890,7 +888,7 @@
           {"nome": "Caballero", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/5b/2025/08/17/gustavo-caballero-atacante-do-santos-1755467291223_v2_80x80.png"},
           {"nome": "Moisés", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/19/2026/02/11/moises-atacante-do-santos-1770841720608_v2_80x80.jpg"},
           {"nome": "Barreal", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/d2/2025/05/10/alvaro-barreal-atacante-do-santos-1746905101519_v2_80x80.png"},
-          {"nome": "Rony", "idade": 31, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/d4/2026/03/24/rony-jogador-do-santos-1774385628439_v2_80x80.png"},
+          {"nome": "Rony", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/6d/2026/01/26/rony-atacante-do-atletico-mg-1769464266792_v2_80x80.jpg"},
           {"nome": "Nadson", "idade": 17, "url_imagem": "https://imguol.com/c/esporte/68/2025/01/19/nadson-jogador-do-santos-1737290307740_v2_80x80.png"}
         ]
       }
@@ -920,7 +918,7 @@
           {"nome": "Nicolas", "idade": 19, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/99/2026/12/04/nicolas-jogador-do-sao-paulo-1796436521089_v2_80x80.png"}
         ],
         "zagueiros": [
-          {"nome": "Rafael Tolói", "idade": 36, "url_imagem": ""},
+          {"nome": "Rafael Tolói", "idade": 36, "url_imagem": "https://imguol.com/c/esporte/c5/2026/02/26/rafael-toloi-zagueiro-do-sao-paulo-1772121694179_v2_80x80.jpg"},
           {"nome": "Arboleda", "idade": 35, "url_imagem": "https://imguol.com/c/esporte/a9/2025/06/24/arboleda-zagueiro-do-sao-paulo-1750767335825_v2_80x80.png"},
           {"nome": "Domingos Duarte", "idade": 31, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/d4/2026/12/04/domingos-duarte-jogador-do-sao-paulo-1796436524660_v2_80x80.png"},
           {"nome": "Sabino", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/71/2026/02/28/sabino-zagueiro-do-sao-paulo-1772324132706_v2_80x80.jpg"},
@@ -1014,7 +1012,7 @@
       "elenco": {
         "goleiros": [
           {"nome": "Lucas Arcanjo", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/78/2024/07/02/lucas-arcanjo-goleiro-do-vitoria-1719956045520_v2_80x80.png"},
-          {"nome": "Fintelman", "idade": 25, "url_imagem": ""},
+          {"nome": "Fintelman", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/27/2024/07/02/fintelman-goleiro-do-vitoria-1719956244373_v2_80x80.png"},
           {"nome": "Yuri Sena", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/82/2020/12/09/yuri-goleiro-do-vitoria-1607519375759_v2_80x80.jpg"}
         ],
         "laterais": [
