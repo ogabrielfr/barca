@@ -20,6 +20,8 @@ const loans = readJson(loansFile, "retornos de empréstimo");
 const errors = [];
 const warnings = [];
 const HEX = /^#[0-9a-f]{6}$/i;
+// Endereço que só abre dentro da rede da empresa (ex.: https://publicador.intranet/...).
+const INTERNAL = /^https:\/\/[^/.]+(\.intranet|\.local)?(\/|$)|\.intranet(\/|$)/i;
 const posIds = new Set((data.posicoes || []).map((p) => p.id));
 
 if ((data.decisoes || []).length !== 4) errors.push("'decisoes' precisa ter exatamente 4 opções.");
@@ -53,6 +55,7 @@ for (const t of data.times || []) {
       else if (!Number.isInteger(p.idade) || p.idade < 14 || p.idade > 50) errors.push(`${tag}: idade estranha para ${p.nome}: ${p.idade}`);
       if (!p.url_imagem) noPhoto++;
       else if (!/^https:\/\//.test(p.url_imagem)) errors.push(`${tag}: url_imagem de ${p.nome} deve começar com https://`);
+      else if (INTERNAL.test(p.url_imagem)) errors.push(`${tag}: url_imagem de ${p.nome} aponta para endereço interno; use o link público da foto.`);
     }
   }
 }
@@ -99,6 +102,7 @@ for (const t of loans.times || []) {
     else if (!Number.isInteger(p.idade) || p.idade < 14 || p.idade > 50) errors.push(`${tag}: idade estranha para ${p.nome}: ${p.idade}`);
     if (!p.url_imagem) noPhoto++;
     else if (!/^https:\/\//.test(p.url_imagem)) errors.push(`${tag}: url_imagem de ${p.nome} deve começar com https://`);
+    else if (INTERNAL.test(p.url_imagem)) errors.push(`${tag}: url_imagem de ${p.nome} aponta para endereço interno; use o link público da foto.`);
     if (!p.emprestado_a) warnings.push(`${tag}: ${p.nome} sem 'emprestado_a'.`);
   }
 }

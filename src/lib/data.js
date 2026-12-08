@@ -39,7 +39,7 @@ export function canDecide(player, decisionId) {
   return !(player?.emprestado && LOAN_BLOCKED.has(decisionId));
 }
 
-/** Tira restos de marcação vindos da fonte ("</small>", "}}"). */
+/** Tira restos de marcação do texto ("</small>", "}}"). */
 function cleanText(value) {
   return typeof value === "string" ? value.replace(/<[^>]*>/g, "").replace(/[{}]/g, "").trim() : "";
 }

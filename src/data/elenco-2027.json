@@ -41,48 +41,47 @@
       "sigla": "CAP",
       "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/athletico-pr.png",
       "cores": {"primaria": "#c8102e", "secundaria": "#000000"},
-      "fonte_elenco": "Wikipedia (en), atualizado em 22/09/2026",
       "elenco": {
         "goleiros": [
-          {"nome": "Mycael", "idade": 22, "url_imagem": ""},
-          {"nome": "Santos", "idade": 36, "url_imagem": "", "obs": "Emprestado pelo Fortaleza"},
-          {"nome": "Matheus Soares", "idade": null, "url_imagem": ""}
+          {"nome": "Mycael", "idade": 22, "url_imagem": "https://imguol.com/c/esporte/c4/2025/05/31/mycael-goleiro-do-athletico-1748716719346_v2_80x80.jpg"},
+          {"nome": "Santos", "idade": 36, "url_imagem": "https://imguol.com/c/esporte/92/2025/05/31/santos-goleiro-do-athletico-1748716670582_v2_80x80.jpg", "obs": "Emprestado pelo Fortaleza"},
+          {"nome": "Matheus Soares", "idade": 21, "url_imagem": "https://imguol.com/c/esporte/22/2025/05/31/matheus-soares-goleiro-do-athletico-1748716768674_v2_80x80.jpg"}
         ],
         "laterais": [
-          {"nome": "Gilberto dos Santos", "idade": 21, "url_imagem": "", "obs": "Emprestado pelo Palmeiras"},
-          {"nome": "Léo Derik", "idade": 21, "url_imagem": ""},
-          {"nome": "Gilberto Moraes", "idade": 33, "url_imagem": ""},
-          {"nome": "Claudinho", "idade": 21, "url_imagem": ""},
-          {"nome": "Benavídez", "idade": 31, "url_imagem": ""},
-          {"nome": "Esquivel", "idade": 25, "url_imagem": ""}
+          {"nome": "Gilberto dos Santos", "idade": 21, "url_imagem": "https://imguol.com/c/esporte/de/2025/12/28/lateral-direito-gilberto-e-anunciado-como-reforco-do-athletico-para-2026-1766949885182_v2_80x80.jpg", "obs": "Emprestado pelo Palmeiras"},
+          {"nome": "Léo Derik", "idade": 21, "url_imagem": "https://imguol.com/c/esporte/b9/2025/05/31/leo-derik-lateral-do-athletico-1748717693456_v2_80x80.jpg"},
+          {"nome": "Gilberto Moraes", "idade": 33, "url_imagem": "https://imguol.com/c/esporte/37/2024/04/27/gilberto-lateral-do-bahia-1714218524181_v2_80x80.png"},
+          {"nome": "Claudinho", "idade": 21, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/57/2026/12/07/claudinho-jogador-do-athletico-pr-1796668925572_v2_80x80.png"},
+          {"nome": "Benavídez", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/cc/2025/07/30/gaston-benavidez-lateral-do-athletico-1753914258912_v2_80x80.jpg"},
+          {"nome": "Esquivel", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/5a/2025/05/31/lucas-esquivel-lateral-do-athletico-1748717804225_v2_80x80.jpg"}
         ],
         "zagueiros": [
-          {"nome": "Léo Pelé", "idade": 30, "url_imagem": ""},
-          {"nome": "Arthur Dias", "idade": 19, "url_imagem": ""},
-          {"nome": "Terán", "idade": 26, "url_imagem": ""},
-          {"nome": "Dantas", "idade": 22, "url_imagem": "", "obs": "Emprestado pelo Novorizontino"},
+          {"nome": "Léo Pelé", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/3a/2025/05/31/leo-zagueiro-do-athletico-1748717320872_v2_80x80.jpg"},
+          {"nome": "Arthur Dias", "idade": 19, "url_imagem": "https://imguol.com/c/esporte/fd/2025/05/31/arthur-dias-zagueiro-do-athletico-1748717173627_v2_80x80.jpg"},
+          {"nome": "Terán", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/1b/2025/08/26/carlos-teran-zagueiro-do-athletico-1756254642903_v2_80x80.jpg"},
+          {"nome": "Dantas", "idade": 22, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/71/2026/12/07/dantas-jogador-do-athletico-pr-1796668925222_v2_80x80.png", "obs": "Emprestado pelo Novorizontino"},
           {"nome": "Aguirre", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/36/2025/07/30/juan-felipe-aguirre-zagueiro-do-athletico-1753914885703_v2_80x80.jpg"}
         ],
         "meio-campistas": [
-          {"nome": "Felipinho", "idade": 25, "url_imagem": ""},
-          {"nome": "João Cruz", "idade": 20, "url_imagem": ""},
-          {"nome": "Zapelli", "idade": 24, "url_imagem": ""},
-          {"nome": "Luiz Gustavo", "idade": 39, "url_imagem": ""},
-          {"nome": "Jadson", "idade": 33, "url_imagem": ""},
-          {"nome": "García", "idade": 25, "url_imagem": ""},
-          {"nome": "Portilla", "idade": 28, "url_imagem": ""},
-          {"nome": "Dudu Kogitzki", "idade": 20, "url_imagem": ""},
-          {"nome": "Riquelme", "idade": 21, "url_imagem": ""}
+          {"nome": "Felipinho", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/17/2025/05/31/felipinho-meio-campista-do-athletico-1748718480575_v2_80x80.jpg"},
+          {"nome": "João Cruz", "idade": 20, "url_imagem": "https://imguol.com/c/esporte/f1/2025/05/31/joao-cruz-meio-campista-do-athletico-1748718381569_v2_80x80.jpg"},
+          {"nome": "Zapelli", "idade": 24, "url_imagem": "https://imguol.com/c/esporte/ec/2025/05/31/bruno-zapelli-meio-campista-do-athletico-1748718429454_v2_80x80.jpg"},
+          {"nome": "Luiz Gustavo", "idade": 39, "url_imagem": "https://imguol.com/c/esporte/d9/2026/01/23/luiz-gustavo-volante-do-athletico-paranaense-1769183750119_v2_80x80.jpg"},
+          {"nome": "Jadson", "idade": 33, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/1b/2026/12/07/jadson-jogador-do-athletico-pr-1796668924353_v2_80x80.png"},
+          {"nome": "García", "idade": 25, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/c6/2026/12/07/garcia-jogador-do-athletico-pr-1796668924859_v2_80x80.png"},
+          {"nome": "Portilla", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/a9/2026/01/03/volante-colombiano-juan-portilla-ex-talleres-arg-foi-anunciado-pelo-athletico-pr-1767476784435_v2_80x80.jpg"},
+          {"nome": "Dudu Kogitzki", "idade": 20, "url_imagem": "https://imguol.com/c/esporte/13/2025/05/31/dudu-kogitzki-meio-campista-do-athletico-1748718332198_v2_80x80.jpg"},
+          {"nome": "Riquelme", "idade": 21, "url_imagem": "https://imguol.com/c/esporte/47/2025/05/31/riquelme-atacante-do-athletico-1748720837244_v2_80x80.jpg"}
         ],
         "atacantes": [
-          {"nome": "Mendoza", "idade": 34, "url_imagem": ""},
-          {"nome": "Viveros", "idade": 26, "url_imagem": ""},
-          {"nome": "Vargas", "idade": 24, "url_imagem": ""},
-          {"nome": "Rivaldo", "idade": 23, "url_imagem": ""},
-          {"nome": "Leozinho", "idade": 27, "url_imagem": ""},
-          {"nome": "Felipe Chiqueti", "idade": 21, "url_imagem": ""},
-          {"nome": "Renan Viana", "idade": null, "url_imagem": ""},
-          {"nome": "Renan Peixoto", "idade": 26, "url_imagem": ""}
+          {"nome": "Mendoza", "idade": 34, "url_imagem": "https://imguol.com/c/esporte/b7/2025/07/30/steven-mendoza-atacante-do-athletico-1753914607812_v2_80x80.jpg"},
+          {"nome": "Viveros", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/ff/2025/07/30/kevin-viveros-atacante-do-athletico-1753914472649_v2_80x80.jpg"},
+          {"nome": "Vargas", "idade": 24, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/52/2026/12/07/kerwin-vargas-jogador-do-athletico-pr-1796668923435_v2_80x80.png"},
+          {"nome": "Rivaldo", "idade": 23, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/7d/2026/12/07/rivaldo-jogador-do-athletico-pr-1796668924003_v2_80x80.png"},
+          {"nome": "Leozinho", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/c7/2025/05/31/leozinho-atacante-do-athletico-1748719282436_v2_80x80.jpg"},
+          {"nome": "Felipe Chiqueti", "idade": 21, "url_imagem": "https://imguol.com/c/esporte/f0/2025/05/31/felipe-chiqueti-atacante-do-athletico-1748721001068_v2_80x80.jpg"},
+          {"nome": "Renan Viana", "idade": 23, "url_imagem": "https://imguol.com/c/esporte/15/2025/07/30/renan-viana-atacante-do-athletico-1753914761881_v2_80x80.jpg"},
+          {"nome": "Renan Peixoto", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/68/2025/05/31/renan-peixoto-atacante-do-athletico-1748719545573_v2_80x80.jpg"}
         ]
       }
     },
@@ -92,49 +91,48 @@
       "sigla": "CAM",
       "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/atletico-mg.png",
       "cores": {"primaria": "#000000", "secundaria": "#ffffff"},
-      "fonte_elenco": "Wikipedia (en), atualizado em 13/09/2026",
       "elenco": {
         "goleiros": [
-          {"nome": "Gabriel Delfim", "idade": 24, "url_imagem": ""},
-          {"nome": "Everson", "idade": 36, "url_imagem": ""},
-          {"nome": "Robert", "idade": null, "url_imagem": ""},
-          {"nome": "Pedro Cobra", "idade": null, "url_imagem": ""}
+          {"nome": "Gabriel Delfim", "idade": 24, "url_imagem": "https://imguol.com/c/esporte/22/2025/05/14/gabriel-delfim-goleiro-do-atletico-mg-1747244562945_v2_80x80.jpg"},
+          {"nome": "Everson", "idade": 36, "url_imagem": "https://imguol.com/c/esporte/02/2024/06/11/everson-goleiro-do-atletico-mg-1718127134809_v2_80x80.jpg"},
+          {"nome": "Robert", "idade": 21, "url_imagem": "https://imguol.com/c/esporte/7f/2025/05/14/robert-goleiro-do-atletico-mg-1747244439562_v2_80x80.jpg"},
+          {"nome": "Pedro Cobra", "idade": 20, "url_imagem": "https://imguol.com/c/esporte/f6/2024/12/27/pedro-cobra-goleiro-do-atletico-mg-1735329311041_v2_80x80.png"}
         ],
         "laterais": [
-          {"nome": "Natanael", "idade": 24, "url_imagem": ""},
-          {"nome": "Renan Lodi", "idade": 28, "url_imagem": ""},
-          {"nome": "Preciado", "idade": 28, "url_imagem": ""},
-          {"nome": "Kauã Pascini", "idade": 18, "url_imagem": ""}
+          {"nome": "Natanael", "idade": 24, "url_imagem": "https://imguol.com/c/esporte/6a/2025/05/14/natanael-jogador-do-atletico-mg-1747244698666_v2_80x80.jpg"},
+          {"nome": "Renan Lodi", "idade": 28, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/e2/2026/03/24/renan-lodi-jogador-do-atletico-mg-1774385630080_v2_80x80.png"},
+          {"nome": "Preciado", "idade": 28, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/ec/2026/12/07/preciado-jogador-do-atletico-mg-1796678447742_v2_80x80.png"},
+          {"nome": "Kauã Pascini", "idade": 18, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/a2/2026/12/07/kaua-pascini-jogador-do-atletico-mg-1796678450109_v2_80x80.png"}
         ],
         "zagueiros": [
-          {"nome": "Léo Duarte", "idade": 30, "url_imagem": ""},
-          {"nome": "Ruan Tressoldi", "idade": 27, "url_imagem": ""},
-          {"nome": "Lyanco", "idade": 29, "url_imagem": ""},
-          {"nome": "Vitor Hugo", "idade": 35, "url_imagem": ""},
-          {"nome": "Vitão", "idade": 18, "url_imagem": ""}
+          {"nome": "Léo Duarte", "idade": 30, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/80/2026/12/07/leo-duarte-jogador-do-atletico-mg-1796678449486_v2_80x80.png"},
+          {"nome": "Ruan Tressoldi", "idade": 27, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/1e/2026/11/30/ruan-zagueiro-do-atletico-mg-1796073432961_v2_80x80.png"},
+          {"nome": "Lyanco", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/aa/2025/05/14/lyanco-jogador-do-atletico-mg-1747245202393_v2_80x80.jpg"},
+          {"nome": "Vitor Hugo", "idade": 35, "url_imagem": "https://imguol.com/c/esporte/a2/2025/05/14/vitor-hugo-jogador-do-atletico-mg-1747245477125_v2_80x80.jpg"},
+          {"nome": "Vitão", "idade": 18, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/d1/2026/12/07/vitao-jogador-do-atletico-mg-1796678444702_v2_80x80.png"}
         ],
         "meio-campistas": [
-          {"nome": "Alexsander", "idade": 23, "url_imagem": ""},
-          {"nome": "Fred", "idade": 33, "url_imagem": ""},
-          {"nome": "Maycon", "idade": 29, "url_imagem": ""},
-          {"nome": "Gustavo Scarpa", "idade": 32, "url_imagem": ""},
-          {"nome": "Bernard", "idade": 34, "url_imagem": ""},
-          {"nome": "Castaño", "idade": 26, "url_imagem": "", "obs": "Emprestado pelo River Plate"},
-          {"nome": "Igor Gomes", "idade": 27, "url_imagem": ""},
-          {"nome": "Reinier", "idade": 24, "url_imagem": ""},
-          {"nome": "Alan Franco", "idade": 28, "url_imagem": ""},
-          {"nome": "Tomás Pérez", "idade": 21, "url_imagem": "", "obs": "Emprestado pelo Porto"},
-          {"nome": "Victor Hugo", "idade": 22, "url_imagem": ""},
-          {"nome": "Índio", "idade": null, "url_imagem": ""},
-          {"nome": "Cissé", "idade": 19, "url_imagem": ""}
+          {"nome": "Alexsander", "idade": 23, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/d3/2026/12/07/alexsander-jogador-do-atletico-mg-1796678455205_v2_80x80.png"},
+          {"nome": "Fred", "idade": 33, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/6f/2026/12/07/fred-jogador-do-atletico-mg-1796678451777_v2_80x80.png"},
+          {"nome": "Maycon", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/62/2026/01/13/maycon-posa-com-a-camisa-do-atletico-mg-1768331911607_v2_80x80.jpg"},
+          {"nome": "Gustavo Scarpa", "idade": 32, "url_imagem": "https://imguol.com/c/esporte/1f/2025/05/14/gustavo-scarpa-jogador-do-atletico-mg-1747249577355_v2_80x80.jpg"},
+          {"nome": "Bernard", "idade": 34, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/8b/2026/12/07/bernard-jogador-do-atletico-mg-1796678453982_v2_80x80.png"},
+          {"nome": "Castaño", "idade": 26, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/c7/2026/12/07/castano-jogador-do-atletico-mg-1796678453082_v2_80x80.png", "obs": "Emprestado pelo River Plate"},
+          {"nome": "Igor Gomes", "idade": 27, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/c1/2026/12/07/igor-gomes-jogador-do-atletico-mg-1796678450713_v2_80x80.png"},
+          {"nome": "Reinier", "idade": 24, "url_imagem": "https://imguol.com/c/esporte/e9/2025/08/09/reinier-meio-campista-do-atletico-mg-1754758066240_v2_80x80.jpg"},
+          {"nome": "Alan Franco", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/8e/2025/05/14/alan-franco-jogador-do-atletico-mg-1747245541868_v2_80x80.jpg"},
+          {"nome": "Tomás Pérez", "idade": 21, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/ed/2026/12/07/tomas-perez-jogador-do-atletico-mg-1796678446448_v2_80x80.png", "obs": "Emprestado pelo Porto"},
+          {"nome": "Victor Hugo", "idade": 22, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/03/2026/12/07/victor-hugo-jogador-do-atletico-mg-1796678445152_v2_80x80.png"},
+          {"nome": "Índio", "idade": 18, "url_imagem": "https://imguol.com/c/esporte/14/2024/12/27/indio-meio-campista-do-atletico-mg-1735327898448_v2_80x80.png"},
+          {"nome": "Cissé", "idade": 19, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/83/2026/12/07/cisse-jogador-do-atletico-mg-1796678452190_v2_80x80.png"}
         ],
         "atacantes": [
-          {"nome": "Cassierra", "idade": 29, "url_imagem": ""},
-          {"nome": "Borbas", "idade": 24, "url_imagem": "", "obs": "Emprestado pelo Red Bull Bragantino"},
-          {"nome": "Minda", "idade": 23, "url_imagem": ""},
-          {"nome": "Cuello", "idade": 26, "url_imagem": ""},
-          {"nome": "Cauã Soares", "idade": 18, "url_imagem": ""},
-          {"nome": "Dudu", "idade": 34, "url_imagem": ""}
+          {"nome": "Cassierra", "idade": 29, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/8a/2026/12/07/cassierra-jogador-do-atletico-mg-1796678453404_v2_80x80.png"},
+          {"nome": "Thiago Borbas", "idade": 24, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/47/2026/12/07/thiago-borbas-jogador-do-atletico-mg-1796678446826_v2_80x80.png", "obs": "Emprestado pelo Red Bull Bragantino"},
+          {"nome": "Minda", "idade": 23, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/62/2026/12/07/minda-jogador-do-atletico-mg-1796678448372_v2_80x80.png"},
+          {"nome": "Cuello", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/66/2025/05/14/tomas-cuello-jogador-do-atletico-mg-1747250661720_v2_80x80.jpg"},
+          {"nome": "Cauã Soares", "idade": 18, "url_imagem": "https://imguol.com/c/esporte/de/2024/12/27/caua-soares-jogador-do-atletico-mg-1735328591306_v2_80x80.png"},
+          {"nome": "Dudu", "idade": 34, "url_imagem": "https://imguol.com/c/esporte/3b/2025/05/14/dudu-jogador-do-atletico-mg-1747251008129_v2_80x80.jpg"}
         ]
       }
     },
@@ -144,46 +142,46 @@
       "sigla": "BAH",
       "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/bahia.png",
       "cores": {"primaria": "#005ca9", "secundaria": "#ed1c24"},
-      "fonte_elenco": "Wikipedia (en), atualizado em 22/09/2026",
       "elenco": {
         "goleiros": [
           {"nome": "Ronaldo", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/8a/2025/05/14/ronaldo-goleiro-do-bahia-1747224105532_v2_80x80.png"},
-          {"nome": "Herrera", "idade": 34, "url_imagem": ""},
-          {"nome": "Léo Vieira", "idade": 36, "url_imagem": ""}
+          {"nome": "Herrera", "idade": 34, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/67/2026/12/07/herrera-jogador-do-bahia-1796679623604_v2_80x80.png"},
+          {"nome": "Léo Vieira", "idade": 36, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/76/2026/12/07/leo-vieira-jogador-do-bahia-1796679621444_v2_80x80.png"}
         ],
         "laterais": [
-          {"nome": "Román Gómez", "idade": 22, "url_imagem": ""},
+          {"nome": "Román Gómez", "idade": 22, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/5c/2026/12/07/roman-gomez-jogador-do-bahia-1796679620811_v2_80x80.png"},
           {"nome": "Luciano Juba", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/62/2025/05/14/luciano-juba-lateral-do-bahia-1747224549073_v2_80x80.png"},
-          {"nome": "Zé Guilherme", "idade": 21, "url_imagem": ""}
+          {"nome": "Zé Guilherme", "idade": 21, "url_imagem": "https://imguol.com/c/esporte/d0/2025/05/14/ze-guilherme-lateral-do-bahia-1747224698200_v2_80x80.png"}
         ],
         "zagueiros": [
-          {"nome": "Moreno", "idade": 25, "url_imagem": ""},
-          {"nome": "Kanu", "idade": 29, "url_imagem": ""},
+          {"nome": "Moreno", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/43/2021/09/22/marco-moreno-defensor-do-atletico-de-madri-1632341095768_v2_80x80.jpg"},
+          {"nome": "Kanu", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/1d/2025/05/14/kanu-zagueiro-do-bahia-1747224869654_v2_80x80.png"},
           {"nome": "David Duarte", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/fe/2025/05/14/david-duarte-zagueiro-do-bahia-1747224825340_v2_80x80.png"},
-          {"nome": "Luiz Gustavo", "idade": 20, "url_imagem": ""},
-          {"nome": "Marcos Victor", "idade": 24, "url_imagem": ""}
+          {"nome": "Luiz Gustavo", "idade": 20, "url_imagem": "https://imguol.com/c/esporte/ba/2025/08/27/luiz-gustavo-zagueiro-do-bahia-1756334438848_v2_80x80.png"},
+          {"nome": "Marcos Victor", "idade": 24, "url_imagem": "https://imguol.com/c/esporte/16/2024/04/27/marcos-victor-zagueiro-do-bahia-1714219045463_v2_80x80.png"}
         ],
         "meio-campistas": [
-          {"nome": "Acevedo", "idade": 27, "url_imagem": ""},
-          {"nome": "Jean Lucas", "idade": 28, "url_imagem": ""},
-          {"nome": "Caio Alexandre", "idade": 27, "url_imagem": ""},
-          {"nome": "Éverton Ribeiro", "idade": 37, "url_imagem": ""},
-          {"nome": "Rodrigo Nestor", "idade": 26, "url_imagem": ""},
-          {"nome": "Erick", "idade": 29, "url_imagem": ""},
-          {"nome": "Michel Araújo", "idade": 30, "url_imagem": ""},
-          {"nome": "Lautaro López", "idade": 21, "url_imagem": "", "obs": "Emprestado pelo Montevideo City Torque"},
-          {"nome": "David Martins", "idade": 19, "url_imagem": ""}
+          {"nome": "Acevedo", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/c1/2025/05/14/nicolas-acevedo-meio-campista-do-bahia-1747225069813_v2_80x80.png"},
+          {"nome": "Jean Lucas", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/2c/2025/05/14/jean-lucas-meio-campista-do-bahia-1747225218075_v2_80x80.png"},
+          {"nome": "Caio Alexandre", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/fe/2025/05/14/caio-alexandre-meio-campista-do-bahia-1747225140932_v2_80x80.png"},
+          {"nome": "Éverton Ribeiro", "idade": 37, "url_imagem": "https://imguol.com/c/esporte/f7/2025/05/14/everton-ribeiro-meio-campista-do-bahia-1747225026292_v2_80x80.png"},
+          {"nome": "Rodrigo Nestor", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/ce/2025/05/14/rodrigo-nestor-meio-campista-do-bahia-1747225478473_v2_80x80.png"},
+          {"nome": "Erick", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/96/2025/05/14/erick-meio-campista-do-bahia-1747225423212_v2_80x80.png"},
+          {"nome": "Michel Araújo", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/d5/2025/05/14/michel-araujo-meio-campista-do-bahia-1747225515664_v2_80x80.png"},
+          {"nome": "Lautaro López", "idade": 21, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/5c/2026/12/07/lautaro-lopez-jogador-do-bahia-1796679621823_v2_80x80.png", "obs": "Emprestado pelo Montevideo City Torque"},
+          {"nome": "David Martins", "idade": 19, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/ff/2026/12/07/david-martins-jogador-do-bahia-1796679624092_v2_80x80.png"}
         ],
         "atacantes": [
-          {"nome": "Ademir", "idade": 31, "url_imagem": ""},
-          {"nome": "Véliz", "idade": 23, "url_imagem": ""},
-          {"nome": "Willian José", "idade": 35, "url_imagem": ""},
-          {"nome": "Erick Pulga", "idade": 26, "url_imagem": ""},
-          {"nome": "Sanabria", "idade": 22, "url_imagem": ""},
-          {"nome": "Everaldo", "idade": 35, "url_imagem": "", "obs": "Emprestado pelo Fluminense"},
-          {"nome": "Kauê Furquim", "idade": 17, "url_imagem": ""},
-          {"nome": "Ruan Pablo", "idade": 18, "url_imagem": ""},
-          {"nome": "Kike Olivera", "idade": 24, "url_imagem": "", "obs": "Emprestado pelo Grêmio"}
+          {"nome": "Ademir", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/ca/2025/05/14/ademir-atacante-do-bahia-1747225576133_v2_80x80.png"},
+          {"nome": "Alejo Veliz", "idade": 23, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/a4/2026/12/07/alejo-veliz-jogador-do-bahia-1796679624646_v2_80x80.png"},
+          {"nome": "Willian José", "idade": 35, "url_imagem": "https://imguol.com/c/esporte/fb/2025/05/14/willian-jose-atacante-do-bahia-1747225772158_v2_80x80.png"},
+          {"nome": "Erick Pulga", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/08/2025/05/14/erick-pulga-atacante-do-bahia-1747225728130_v2_80x80.png"},
+          {"nome": "Sanabria", "idade": 22, "url_imagem": "https://imguol.com/c/esporte/c4/2025/08/27/mateo-sanabria-atacante-do-bahia-1756334497935_v2_80x80.png"},
+          {"nome": "Everaldo", "idade": 35, "url_imagem": "https://imguol.com/c/esporte/b2/2024/04/27/everaldo-atacante-do-bahia-1714220149515_v2_80x80.png", "obs": "Emprestado pelo Fluminense"},
+          {"nome": "Kauê Furquim", "idade": 17, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/dd/2026/12/07/kaue-furquim-jogador-do-bahia-1796679622710_v2_80x80.png"},
+          {"nome": "Ruan Pablo", "idade": 18, "url_imagem": "https://imguol.com/c/esporte/c7/2025/05/15/ruan-pablo-atacante-do-bahia-1747308979397_v2_80x80.jpg"},
+          {"nome": "Kike Olivera", "idade": 24, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/d1/2026/12/07/kike-olivera-jogador-do-bahia-1796679622290_v2_80x80.png", "obs": "Emprestado pelo Grêmio"},
+          {"nome": "Dell", "idade": 18, "url_imagem": "https://imguol.com/c/esporte/e9/2025/05/15/dell-atacante-do-bahia-1747308947024_v2_80x80.jpg"}
         ]
       }
     },
@@ -193,49 +191,49 @@
       "sigla": "BOT",
       "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/botafogo.png",
       "cores": {"primaria": "#000000", "secundaria": "#ffffff"},
-      "fonte_elenco": "Wikipedia (en), atualizado em 22/09/2026",
       "elenco": {
         "goleiros": [
-          {"nome": "Gabriel Batista", "idade": 28, "url_imagem": ""},
-          {"nome": "Warleson", "idade": 30, "url_imagem": ""}
+          {"nome": "Gabriel Batista", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/83/2026/07/20/botafogo-anuncia-a-contratacao-do-goleiro-gabriel-batista-1784563461007_v2_80x80.jpg"},
+          {"nome": "Warleson", "idade": 30, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/d6/2026/12/07/warleson-jogador-do-botafogo-1796690838971_v2_80x80.png"},
+          {"nome": "Loor", "idade": 20, "url_imagem": "https://imguol.com/c/esporte/ce/2025/09/08/christian-loor-goleiro-do-botafogo-1757334555304_v2_80x80.png"}
         ],
         "laterais": [
-          {"nome": "Vitinho", "idade": 27, "url_imagem": ""},
-          {"nome": "Ponte", "idade": 23, "url_imagem": ""},
-          {"nome": "Alex Telles", "idade": 33, "url_imagem": ""},
-          {"nome": "Marçal", "idade": 37, "url_imagem": ""},
-          {"nome": "Paulinho", "idade": 31, "url_imagem": ""},
-          {"nome": "Kadu", "idade": 21, "url_imagem": "", "obs": "Emprestado pelo Remo</small>"}
+          {"nome": "Vitinho", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/ba/2025/09/08/vitinho-lateral-do-botafogo-1757335093652_v2_80x80.png"},
+          {"nome": "Ponte", "idade": 23, "url_imagem": "https://imguol.com/c/esporte/96/2025/09/08/mateo-ponte-lateral-do-botafogo-1757335013014_v2_80x80.png"},
+          {"nome": "Alex Telles", "idade": 33, "url_imagem": "https://imguol.com/c/esporte/77/2025/09/08/alex-telles-lateral-do-botafogo-1757335412293_v2_80x80.png"},
+          {"nome": "Marçal", "idade": 37, "url_imagem": "https://imguol.com/c/esporte/81/2025/09/08/marcal-lateral-do-botafogo-1757335454589_v2_80x80.png"},
+          {"nome": "Paulinho", "idade": 31, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/ee/2026/12/07/paulinho-jogador-do-botafogo-1796690839348_v2_80x80.png"},
+          {"nome": "Kadu", "idade": 21, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/bf/2026/12/07/kadu-jogador-do-botafogo-1796690841725_v2_80x80.png", "obs": "Emprestado pelo Remo"}
         ],
         "zagueiros": [
-          {"nome": "Arthur Chaves", "idade": 25, "url_imagem": "", "obs": "Emprestado pelo Hoffenheim 1899</small>"},
-          {"nome": "Ferraresi", "idade": 28, "url_imagem": ""},
-          {"nome": "Anthony", "idade": 21, "url_imagem": ""},
-          {"nome": "Kaio Pantaleão", "idade": 31, "url_imagem": ""},
-          {"nome": "Monzón", "idade": 25, "url_imagem": ""},
-          {"nome": "Gabriel Justino", "idade": 20, "url_imagem": ""}
+          {"nome": "Arthur Chaves", "idade": 25, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/8d/2026/12/07/arthur-chaves-jogador-do-botafogo-1796690843418_v2_80x80.png", "obs": "Emprestado pelo Hoffenheim 1899"},
+          {"nome": "Ferraresi", "idade": 28, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/e8/2026/11/30/ferraresi-zagueiro-do-botafogo-1796072423951_v2_80x80.png"},
+          {"nome": "Anthony", "idade": 21, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/e3/2026/12/07/anthony-jogador-do-botafogo-1796691054939_v2_80x80.png"},
+          {"nome": "Kaio Pantaleão", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/9f/2025/09/08/kaio-pantaleao-zagueiro-do-botafogo-1757335268927_v2_80x80.png"},
+          {"nome": "Monzón", "idade": 25, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/c4/2026/12/07/monzon-jogador-do-botafogo-1796690839772_v2_80x80.png"},
+          {"nome": "Justino", "idade": 20, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/1a/2026/12/07/justino-jogador-do-botafogo-1796690842604_v2_80x80.png"}
         ],
         "meio-campistas": [
-          {"nome": "Medina", "idade": 24, "url_imagem": ""},
+          {"nome": "Medina", "idade": 24, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/53/2026/12/07/medina-jogador-do-botafogo-1796690840195_v2_80x80.png"},
           {"nome": "Danilo", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/f1/2025/09/08/danilo-meio-campista-do-botafogo-1757335729417_v2_80x80.png"},
-          {"nome": "Montoro", "idade": 19, "url_imagem": ""},
-          {"nome": "Barrera", "idade": 20, "url_imagem": ""},
-          {"nome": "Allan", "idade": 35, "url_imagem": ""},
-          {"nome": "Huguinho", "idade": 19, "url_imagem": ""},
-          {"nome": "Edenilson", "idade": 36, "url_imagem": ""},
-          {"nome": "Andrade", "idade": 23, "url_imagem": ""}
+          {"nome": "Montoro", "idade": 19, "url_imagem": "https://imguol.com/c/esporte/42/2025/09/08/alvaro-montoro-meio-campista-do-botafogo-1757335595191_v2_80x80.png"},
+          {"nome": "Barrera", "idade": 20, "url_imagem": "https://imguol.com/c/esporte/7e/2025/09/08/jordan-barrera-meio-campista-do-botafogo-1757335774906_v2_80x80.png"},
+          {"nome": "Allan", "idade": 35, "url_imagem": "https://imguol.com/c/esporte/55/2025/09/08/allan-meio-campista-do-botafogo-1757335551296_v2_80x80.png"},
+          {"nome": "Huguinho", "idade": 19, "url_imagem": "https://imguol.com/c/esporte/e8/2025/09/08/huguinho-meio-campista-do-botafogo-1757335683953_v2_80x80.png"},
+          {"nome": "Edenilson", "idade": 36, "url_imagem": "https://imguol.com/c/esporte/be/2025/05/09/edenilson-meio-campista-do-gremio-1746794259043_v2_80x80.jpg"},
+          {"nome": "Domingos", "idade": 23, "url_imagem": "https://imguol.com/c/esporte/e8/2025/06/14/domingos-andrade-meio-campista-do-porto-1749948775200_v2_80x80.png"}
         ],
         "atacantes": [
-          {"nome": "Júnior Santos", "idade": 32, "url_imagem": "", "obs": "Emprestado pelo Atlético Mineiro</small>"},
-          {"nome": "Tiquinho Soares", "idade": 35, "url_imagem": ""},
-          {"nome": "Matheus Martins", "idade": 23, "url_imagem": ""},
-          {"nome": "Arthur Cabral", "idade": 28, "url_imagem": ""},
-          {"nome": "Ziyech", "idade": 33, "url_imagem": ""},
-          {"nome": "Barría", "idade": 19, "url_imagem": ""},
-          {"nome": "Kauan Toledo", "idade": 20, "url_imagem": ""},
-          {"nome": "Villalba", "idade": 25, "url_imagem": ""},
-          {"nome": "Lucas Emanuel", "idade": 17, "url_imagem": ""},
-          {"nome": "Danilo Pereira", "idade": 27, "url_imagem": "", "obs": "Emprestado pelo Rangers</small>"}
+          {"nome": "Júnior Santos", "idade": 32, "url_imagem": "https://imguol.com/c/esporte/c4/2024/05/06/junior-santos-atacante-do-botafogo-1715018828924_v2_80x80.jpg", "obs": "Emprestado pelo Atlético Mineiro"},
+          {"nome": "Tiquinho Soares", "idade": 35, "url_imagem": "https://imguol.com/c/esporte/35/2024/05/06/tiquinho-soares-atacante-do-botafogo-1715018659058_v2_80x80.jpg"},
+          {"nome": "Matheus Martins", "idade": 23, "url_imagem": "https://imguol.com/c/esporte/83/2025/09/08/matheus-martins-atacante-do-botafogo-1757336408534_v2_80x80.png"},
+          {"nome": "Arthur Cabral", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/38/2025/09/08/arthur-cabral-atacante-do-botafogo-1757336133128_v2_80x80.png"},
+          {"nome": "Ziyech", "idade": 33, "url_imagem": "https://imguol.com/c/esporte/18/2023/09/23/hakim-ziyech-atacante-do-galatasaray-1695474644309_v2_80x80.jpg"},
+          {"nome": "Kadir", "idade": 19, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/bf/2026/12/07/kadu-jogador-do-botafogo-1796690841725_v2_80x80.png"},
+          {"nome": "Kauan Toledo", "idade": 20, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/5c/2026/12/07/kauan-toledo-jogador-do-botafogo-1796690841328_v2_80x80.png"},
+          {"nome": "Villalba", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/90/2026/01/05/botafogo-anunciou-acordo-com-o-uruguaio-lucas-villalba-1767656064055_v2_80x80.jpg"},
+          {"nome": "Lucas Emanuel", "idade": 17, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/a7/2026/12/07/lucas-emanuel-jogador-do-botafogo-1796690840566_v2_80x80.png"},
+          {"nome": "Danilo Pereira", "idade": 27, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/40/2026/12/07/danilo-pereira-jogador-do-botafogo-1796690842985_v2_80x80.png", "obs": "Emprestado pelo Rangers"}
         ]
       }
     },
@@ -245,50 +243,47 @@
       "sigla": "CHA",
       "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/chapecoense.png",
       "cores": {"primaria": "#00843d", "secundaria": "#ffffff"},
-      "fonte_elenco": "Wikipedia (en), atualizado em 01/12/2026",
       "elenco": {
         "goleiros": [
-          {"nome": "Gabriel Werner", "idade": 23, "url_imagem": ""},
-          {"nome": "Matheus Aurélio", "idade": 27, "url_imagem": "", "obs": "Emprestado pelo Tombense}}"},
-          {"nome": "Kainã", "idade": null, "url_imagem": ""},
-          {"nome": "Anderson", "idade": 28, "url_imagem": ""}
+          {"nome": "Gabriel Werner", "idade": 23, "url_imagem": "https://imguol.com/c/esporte/7c/2024/06/25/gabriel-werner-goleiro-da-chapecoense-1719315775078_v2_80x80.jpg"},
+          {"nome": "Matheus Aurélio", "idade": 27, "url_imagem": "", "obs": "Emprestado pelo Tombense"},
+          {"nome": "Kainã", "idade": 21, "url_imagem": ""},
+          {"nome": "Anderson", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/45/2024/05/13/anderson-goleiro-do-cruzeiro-1715622795812_v2_80x80.png"}
         ],
         "laterais": [
-          {"nome": "Heitor", "idade": 26, "url_imagem": ""},
-          {"nome": "Mancha", "idade": 25, "url_imagem": ""},
-          {"nome": "Fernando", "idade": 27, "url_imagem": ""},
-          {"nome": "Bruno Tubarão", "idade": 31, "url_imagem": ""},
-          {"nome": "Everton", "idade": 31, "url_imagem": ""},
-          {"nome": "Bruno Pacheco", "idade": 34, "url_imagem": ""}
+          {"nome": "Heitor", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/74/2022/04/16/heitor-lateral-do-internacional-1650147430079_v2_80x80.png"},
+          {"nome": "Mancha", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/d9/2024/06/25/mancha-lateral-da-chapecoense-1719316326807_v2_80x80.jpg"},
+          {"nome": "Fernando", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/26/2025/05/31/fernando-lateral-do-athletico-1748717749762_v2_80x80.jpg"},
+          {"nome": "Bruno Tubarão", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/42/2024/06/11/bruno-tubarao-lateral-do-atletico-go-1718132845168_v2_80x80.jpg"},
+          {"nome": "Everton", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/00/2021/02/25/everton-lateral-do-uberlandia-1614275066578_v2_80x80.jpg"},
+          {"nome": "Bruno Pacheco", "idade": 34, "url_imagem": "https://imguol.com/c/esporte/6f/2025/05/11/bruno-pacheco-lateral-do-fortaleza-1746981389738_v2_80x80.png"}
         ],
         "zagueiros": [
-          {"nome": "Eduardo Doma", "idade": 28, "url_imagem": ""},
-          {"nome": "Rafael Thyere", "idade": 33, "url_imagem": ""},
+          {"nome": "Eduardo Doma", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/d6/2022/04/17/eduardo-doma-zagueiro-do-vila-nova-1650246479502_v2_80x80.jpg"},
           {"nome": "Kauan Faria", "idade": 23, "url_imagem": ""},
-          {"nome": "Victor Caetano", "idade": 29, "url_imagem": ""},
+          {"nome": "Victor Caetano", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/c3/2024/10/15/victor-caetano-jogador-da-chapecoense-1729033298255_v2_80x80.jpg"},
           {"nome": "Vinicius Eduardo", "idade": 21, "url_imagem": ""}
         ],
         "meio-campistas": [
-          {"nome": "Robert Santos", "idade": 23, "url_imagem": "", "obs": "Emprestado pelo Atlético Mineiro}}"},
-          {"nome": "Giovanni Augusto", "idade": 37, "url_imagem": ""},
-          {"nome": "Bruno Matias", "idade": 27, "url_imagem": ""},
-          {"nome": "Vinicius Balieiro", "idade": 27, "url_imagem": ""},
+          {"nome": "Robert Santos", "idade": 23, "url_imagem": "https://imguol.com/c/esporte/19/2024/06/11/robert-meio-campista-do-atletico-mg-1718128422925_v2_80x80.jpg", "obs": "Emprestado pelo Atlético Mineiro"},
+          {"nome": "Giovanni Augusto", "idade": 37, "url_imagem": "https://imguol.com/c/esporte/be/2024/06/25/giovanni-augusto-meia-da-chapecoense-1719317029631_v2_80x80.jpg"},
+          {"nome": "Bruno Matias", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/2d/2024/07/02/bruno-matias-volante-do-vila-nova-1719946177989_v2_80x80.jpg"},
+          {"nome": "Vinicius Balieiro", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/62/2023/04/20/vinicius-balieiro-volante-do-santos-1682017062403_v2_80x80.png"},
           {"nome": "David Antunes", "idade": 21, "url_imagem": ""},
-          {"nome": "Max Alves", "idade": 25, "url_imagem": "", "obs": "Emprestado pelo Cuiabá}}"},
-          {"nome": "Camilo", "idade": 27, "url_imagem": "", "obs": "Emprestado pelo Grêmio}}"},
+          {"nome": "Max Alves", "idade": 25, "url_imagem": "", "obs": "Emprestado pelo Cuiabá"},
+          {"nome": "Camilo", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/eb/2025/05/09/camilo-meio-campista-do-gremio-1746794440487_v2_80x80.jpg", "obs": "Emprestado pelo Grêmio"},
           {"nome": "Rosivan", "idade": 26, "url_imagem": ""},
           {"nome": "Carvalho", "idade": 21, "url_imagem": ""},
-          {"nome": "Yago Felipe", "idade": 31, "url_imagem": ""},
-          {"nome": "Rafael Carvalheira", "idade": 27, "url_imagem": ""}
+          {"nome": "Yago Felipe", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/d9/2024/04/27/yago-felipe-meio-campista-do-bahia-1714219529873_v2_80x80.png"},
+          {"nome": "Rafael Carvalheira", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/3e/2024/06/25/rafael-carvalheira-meia-da-chapecoense-1719316924577_v2_80x80.jpg"}
         ],
         "atacantes": [
-          {"nome": "Marcinho", "idade": 31, "url_imagem": ""},
           {"nome": "Túlio Eduardo", "idade": 22, "url_imagem": ""},
-          {"nome": "Rossi", "idade": 24, "url_imagem": "", "obs": "Emprestado pelo Toluca}}"},
-          {"nome": "Maurício Garcez", "idade": 29, "url_imagem": ""},
+          {"nome": "Rossi", "idade": 24, "url_imagem": "", "obs": "Emprestado pelo Toluca"},
+          {"nome": "Maurício Garcez", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/d3/2025/03/28/mauricio-garcez-atacante-do-juventude-1743207651501_v2_80x80.png"},
           {"nome": "Rubens Ricoldi", "idade": 23, "url_imagem": ""},
-          {"nome": "Borrero", "idade": 24, "url_imagem": ""},
-          {"nome": "Ramírez", "idade": 32, "url_imagem": "", "obs": "Emprestado pelo Atlético Goianiense}}"}
+          {"nome": "Borrero", "idade": 24, "url_imagem": "https://imguol.com/c/esporte/70/2025/05/11/dylan-borrero-atacante-do-fortaleza-1746989835124_v2_80x80.png"},
+          {"nome": "Ramírez", "idade": 32, "url_imagem": "", "obs": "Emprestado pelo Atlético Goianiense"}
         ]
       }
     },
@@ -298,50 +293,52 @@
       "sigla": "COR",
       "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/corinthians.png",
       "cores": {"primaria": "#000000", "secundaria": "#ffffff"},
-      "fonte_elenco": "Wikipedia (en), atualizado em 13/09/2026",
       "elenco": {
         "goleiros": [
-          {"nome": "Hugo Souza", "idade": 27, "url_imagem": ""},
-          {"nome": "Felipe Longo", "idade": 21, "url_imagem": ""},
-          {"nome": "Kauê", "idade": 22, "url_imagem": ""}
+          {"nome": "Hugo Souza", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/e5/2025/05/08/hugo-souza-goleiro-do-corinthians-1746702313763_v2_80x80.png"},
+          {"nome": "Felipe Longo", "idade": 21, "url_imagem": "https://imguol.com/c/esporte/f8/2025/05/08/felipe-longo-goleiro-do-corinthians-1746702365659_v2_80x80.png"},
+          {"nome": "Kauê", "idade": 22, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/f7/2026/12/04/kaue-jogador-do-corinthians-1796427914222_v2_80x80.png"}
         ],
         "laterais": [
           {"nome": "Matheuzinho", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/79/2025/05/08/matheuzinho-lateral-do-corinthians-1746702865393_v2_80x80.png"},
-          {"nome": "Milans", "idade": 24, "url_imagem": ""},
+          {"nome": "Milans", "idade": 24, "url_imagem": "https://imguol.com/c/noticias/b2/2026/01/22/milans-lateral-do-corinthians-1769109487072_v2_80x80.png"},
           {"nome": "Matheus Bidu", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/ed/2025/05/08/matheus-bidu-zagueiro-do-corinthians-1746702803016_v2_80x80.png"},
-          {"nome": "Angileri", "idade": 32, "url_imagem": ""},
-          {"nome": "Hugo Farias", "idade": 29, "url_imagem": ""}
+          {"nome": "Angileri", "idade": 32, "url_imagem": "https://imguol.com/c/esporte/90/2025/05/08/fabrizio-angileri-lateral-do-corinthians-1746703019014_v2_80x80.png"},
+          {"nome": "Hugo Farias", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/4f/2025/05/08/hugo-lateral-do-corinthians-1746702966142_v2_80x80.png"},
+          {"nome": "João Vitor Jacaré", "idade": 19, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/42/2026/12/04/joao-vitor-jacare-jogador-do-corinthians-1796427914755_v2_80x80.png"}
         ],
         "zagueiros": [
-          {"nome": "Gabriel Paulista", "idade": 36, "url_imagem": ""},
-          {"nome": "João Pedro", "idade": 22, "url_imagem": ""},
-          {"nome": "André Ramalho", "idade": 34, "url_imagem": ""},
+          {"nome": "Gabriel Paulista", "idade": 36, "url_imagem": "https://imguol.com/c/noticias/50/2026/01/22/gabriel-paulista-do-corinthians-1769109641629_v2_80x80.png"},
+          {"nome": "João Pedro", "idade": 22, "url_imagem": "https://imguol.com/c/esporte/59/2025/05/08/joao-pedro-zagueiro-do-corinthians-1746702477942_v2_80x80.png"},
+          {"nome": "André Ramalho", "idade": 34, "url_imagem": "https://imguol.com/c/esporte/ae/2025/05/08/andre-ramalho-zagueiro-do-corinthians-1746702674966_v2_80x80.png"},
           {"nome": "Gustavo Henrique", "idade": 33, "url_imagem": "https://imguol.com/c/esporte/88/2025/05/08/gustavo-henrique-zagueiro-do-corinthians-1746702535870_v2_80x80.png"},
-          {"nome": "Iago Machado", "idade": 17, "url_imagem": ""}
+          {"nome": "Iago Machado", "idade": 17, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/54/2026/12/04/iago-machado-jogador-do-corinthians-1796427915361_v2_80x80.png"},
+          {"nome": "Yago Melo", "idade": 19, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/2a/2026/12/04/yago-melo-jogador-do-corinthians-1796427912203_v2_80x80.png"}
         ],
         "meio-campistas": [
           {"nome": "Breno Bidon", "idade": 21, "url_imagem": "https://imguol.com/c/esporte/7f/2025/05/08/breno-bidon-meio-campista-do-corinthians-1746703548618_v2_80x80.png"},
           {"nome": "Garro", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/09/2025/05/08/rodrigo-garro-meio-campista-do-corinthians-1746703160244_v2_80x80.png"},
-          {"nome": "Vitinho", "idade": 33, "url_imagem": ""},
-          {"nome": "Raniele", "idade": 29, "url_imagem": ""},
-          {"nome": "Carrillo", "idade": 35, "url_imagem": ""},
-          {"nome": "Matheus Pereira", "idade": 28, "url_imagem": "", "obs": "Emprestado pelo Fortaleza"},
-          {"nome": "Allan", "idade": 29, "url_imagem": "", "obs": "Emprestado pelo Flamengo"},
-          {"nome": "Charles", "idade": 30, "url_imagem": ""},
-          {"nome": "André", "idade": 20, "url_imagem": ""},
-          {"nome": "Labyad", "idade": 33, "url_imagem": ""},
-          {"nome": "Luiz Gustavo", "idade": 20, "url_imagem": ""},
-          {"nome": "Lingard", "idade": 33, "url_imagem": ""},
-          {"nome": "Alex Santana", "idade": 31, "url_imagem": ""}
+          {"nome": "Vitinho", "idade": 33, "url_imagem": "https://imguol.com/c/esporte/dd/2025/08/15/vitinho-atacante-do-corinthians-1755299225833_v2_80x80.png"},
+          {"nome": "Raniele", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/a3/2025/05/08/raniele-meio-campista-do-corinthians-1746703266878_v2_80x80.png"},
+          {"nome": "Carrillo", "idade": 35, "url_imagem": "https://imguol.com/c/esporte/44/2025/05/08/andre-carrillo-meio-campista-do-corinthians-1746703603706_v2_80x80.png"},
+          {"nome": "Matheus Pereira", "idade": 28, "url_imagem": "https://imguol.com/c/noticias/09/2026/01/22/matheus-pereira-do-corinthians-1769109800389_v2_80x80.png", "obs": "Emprestado pelo Fortaleza"},
+          {"nome": "Allan", "idade": 29, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/bf/2026/12/04/allan-jogador-do-corinthians-1796427916648_v2_80x80.png", "obs": "Emprestado pelo Flamengo"},
+          {"nome": "Charles", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/22/2025/05/08/charles-meio-campista-do-corinthians-1746703491002_v2_80x80.png"},
+          {"nome": "André", "idade": 20, "url_imagem": "https://imguol.com/c/noticias/35/2026/01/22/andre-jogador-do-corinthians-1769110584532_v2_80x80.png"},
+          {"nome": "Labyad", "idade": 33, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/35/2026/12/04/labyad-jogador-do-corinthians-1796427913609_v2_80x80.png"},
+          {"nome": "Luiz Gustavo", "idade": 20, "url_imagem": "https://imguol.com/c/noticias/d1/2026/01/22/luiz-gustavo-jogador-do-corinthians-1769110720482_v2_80x80.png"},
+          {"nome": "Lingard", "idade": 33, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/3d/2026/12/04/lingard-jogador-do-corinthians-1796427912883_v2_80x80.png"},
+          {"nome": "Alex Santana", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/e4/2025/05/08/alex-santana-meio-campista-do-corinthians-1746703653562_v2_80x80.png"},
+          {"nome": "Gui Amorim", "idade": 18, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/0c/2026/12/04/gui-amorim-jogador-do-corinthians-1796427915989_v2_80x80.png"}
         ],
         "atacantes": [
-          {"nome": "Yuri Alberto", "idade": 25, "url_imagem": ""},
-          {"nome": "Memphis", "idade": 32, "url_imagem": ""},
-          {"nome": "Pedro Raul", "idade": 30, "url_imagem": ""},
-          {"nome": "Kayke", "idade": 22, "url_imagem": ""},
-          {"nome": "Kaio César", "idade": 22, "url_imagem": "", "obs": "Emprestado pelo Al-Hilal"},
-          {"nome": "Gui Negão", "idade": 19, "url_imagem": ""},
-          {"nome": "Dieguinho", "idade": 19, "url_imagem": ""}
+          {"nome": "Yuri Alberto", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/76/2025/05/08/yuri-alberto-atacante-do-corinthians-1746703747727_v2_80x80.png"},
+          {"nome": "Memphis", "idade": 32, "url_imagem": "https://imguol.com/c/esporte/e3/2025/05/08/memphis-atacante-do-corinthians-1746703904892_v2_80x80.png"},
+          {"nome": "Pedro Raul", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/ce/2024/05/10/pedro-raul-atacante-do-corinthians-1715374993284_v2_80x80.png"},
+          {"nome": "Kayke", "idade": 22, "url_imagem": "https://imguol.com/c/esporte/0f/2025/05/08/kayke-atacante-do-corinthians-1746703957445_v2_80x80.png"},
+          {"nome": "Kaio César", "idade": 22, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/68/2026/11/30/kaio-cesar-jogador-do-corinthians-1796075275773_v2_80x80.png", "obs": "Emprestado pelo Al-Hilal"},
+          {"nome": "Gui Negão", "idade": 19, "url_imagem": "https://imguol.com/c/esporte/e5/2024/12/31/gui-negao-atacante-do-corinthians-1735676744756_v2_80x80.png"},
+          {"nome": "Dieguinho", "idade": 19, "url_imagem": "https://imguol.com/c/esporte/1d/2024/12/31/dieguinho-meia-do-corinthians-1735670171388_v2_80x80.png"}
         ]
       }
     },
@@ -351,50 +348,50 @@
       "sigla": "CFC",
       "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/coritiba.png",
       "cores": {"primaria": "#00693e", "secundaria": "#ffffff"},
-      "fonte_elenco": "Wikipedia (en), atualizado em 27/09/2026",
       "elenco": {
         "goleiros": [
-          {"nome": "Pedro Morisco", "idade": 22, "url_imagem": ""},
-          {"nome": "Keiller", "idade": 30, "url_imagem": "", "obs": "Emprestado pelo Internacional}}"},
-          {"nome": "Pedro Rangel", "idade": 26, "url_imagem": ""},
-          {"nome": "Benassi", "idade": null, "url_imagem": ""}
+          {"nome": "Pedro Morisco", "idade": 22, "url_imagem": "https://imguol.com/c/esporte/a0/2024/07/03/pedro-morisco-goleiro-do-coritiba-1720033482055_v2_80x80.png"},
+          {"nome": "Keiller", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/95/2025/05/12/keiller-goleiro-do-ceara-1747053007287_v2_80x80.jpg", "obs": "Emprestado pelo Internacional"},
+          {"nome": "Pedro Rangel", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/94/2023/05/23/pedro-rangel-goleiro-do-fluminense-1684863784915_v2_80x80.png"},
+          {"nome": "Benassi", "idade": 22, "url_imagem": "https://imguol.com/c/esporte/bd/2024/07/03/benassi-goleiro-do-coritiba-1720033545230_v2_80x80.png"}
         ],
         "laterais": [
-          {"nome": "Tinga", "idade": 33, "url_imagem": ""},
-          {"nome": "Felipe Jonatan", "idade": 28, "url_imagem": ""},
-          {"nome": "Bustos", "idade": 30, "url_imagem": ""},
-          {"nome": "Bruno Melo", "idade": 34, "url_imagem": ""},
-          {"nome": "Rodrigo Gelado", "idade": 23, "url_imagem": ""},
-          {"nome": "Lucas Taverna", "idade": 19, "url_imagem": ""}
+          {"nome": "Tinga", "idade": 33, "url_imagem": "https://imguol.com/c/esporte/b9/2025/05/11/tinga-lateral-do-fortaleza-1746981485718_v2_80x80.png"},
+          {"nome": "Felipe Jonatan", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/fd/2025/05/11/felipe-jonatan-defensor-do-fortaleza-1746981276852_v2_80x80.png"},
+          {"nome": "Bustos", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/d9/2024/04/17/fabricio-bustos-lateral-do-internacional-1713353352900_v2_80x80.png"},
+          {"nome": "Bruno Melo", "idade": 34, "url_imagem": "https://imguol.com/c/esporte/82/2024/07/03/bruno-melo-zagueiro-do-coritiba-1720034340130_v2_80x80.png"},
+          {"nome": "Rodrigo Gelado", "idade": 23, "url_imagem": "https://imguol.com/c/esporte/b9/2025/03/15/rodrigo-gelado-lateral-do-coritiba-1742081342956_v2_80x80.png"},
+          {"nome": "Lucas Taverna", "idade": 19, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/17/2026/12/07/lucas-taverna-jogador-do-coritiba-1796697212022_v2_80x80.png"}
         ],
         "zagueiros": [
-          {"nome": "Maicon", "idade": 38, "url_imagem": ""},
-          {"nome": "Rodrigo Moledo", "idade": 39, "url_imagem": ""},
-          {"nome": "Thiago Santos", "idade": 37, "url_imagem": ""},
-          {"nome": "Tiago Cóser", "idade": 22, "url_imagem": ""},
-          {"nome": "Jacy Maranhão", "idade": 29, "url_imagem": ""}
+          {"nome": "Maicon", "idade": 38, "url_imagem": "https://imguol.com/c/esporte/52/2024/08/03/maicon-zagueiro-do-vasco-1722685691140_v2_80x80.png"},
+          {"nome": "Rodrigo Moledo", "idade": 39, "url_imagem": "https://imguol.com/c/esporte/46/2024/10/15/rodrigo-moledo-zagueiro-da-chapecoense-1729032652417_v2_80x80.jpg"},
+          {"nome": "Thiago Santos", "idade": 37, "url_imagem": "https://imguol.com/c/esporte/0f/2021/05/03/thiago-santos-meio-campista-do-gremio-1620053016121_v2_80x80.jpg"},
+          {"nome": "Tiago Cóser", "idade": 22, "url_imagem": "https://imguol.com/c/esporte/03/2025/03/15/tiago-coser-zagueiro-do-coritiba-1742081508743_v2_80x80.png"},
+          {"nome": "Jacy Maranhão", "idade": 29, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/36/2026/11/30/jacy-zagueiro-do-coritiba-1796073684402_v2_80x80.png"}
         ],
         "meio-campistas": [
-          {"nome": "Fonseca", "idade": 28, "url_imagem": "", "obs": "Emprestado pelo León}}"},
+          {"nome": "Fonseca", "idade": 28, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/25/2026/12/07/fonseca-jogador-do-coritiba-1796697211538_v2_80x80.png", "obs": "Emprestado pelo León"},
           {"nome": "Josué", "idade": 36, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/1b/2026/11/16/josue-jogador-do-coritiba-1794866047962_v2_80x80.png"},
-          {"nome": "Ararat", "idade": null, "url_imagem": "", "obs": "Emprestado pelo Independiente Yumbo}}"},
-          {"nome": "Sebastián Gómez", "idade": 30, "url_imagem": ""},
-          {"nome": "Richard", "idade": 32, "url_imagem": ""},
-          {"nome": "Vini Paulista", "idade": 25, "url_imagem": ""},
-          {"nome": "Gustavo Silva", "idade": 24, "url_imagem": ""},
-          {"nome": "Vitor Tissi", "idade": 19, "url_imagem": ""}
+          {"nome": "Ararat", "idade": 19, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/62/2026/12/07/ararat-jogador-do-coritiba-1796697213930_v2_80x80.png", "obs": "Emprestado pelo Independiente Yumbo"},
+          {"nome": "Sebastián Gómez", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/83/2024/07/03/sebastian-gomez-meia-do-coritiba-1720036481666_v2_80x80.png"},
+          {"nome": "Richard", "idade": 32, "url_imagem": "https://imguol.com/c/esporte/10/2025/08/17/richard-meio-campista-do-internacional-1755467121920_v2_80x80.png"},
+          {"nome": "Vini Paulista", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/dc/2025/03/15/vini-paulista-meio-campista-do-coritiba-1742081796888_v2_80x80.png"},
+          {"nome": "Gustavo Silva", "idade": 24, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/5c/2026/12/07/gustavo-silva-jogador-do-coritiba-1796697212664_v2_80x80.png"},
+          {"nome": "Vitor Tissi", "idade": 19, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/01/2026/12/07/vitor-tissi-jogador-do-coritiba-1796697204876_v2_80x80.png"}
         ],
         "atacantes": [
-          {"nome": "Lavega", "idade": 21, "url_imagem": "", "obs": "Emprestado pelo Fluminense}}"},
-          {"nome": "Lucas Ronier", "idade": 22, "url_imagem": ""},
-          {"nome": "Ocampo", "idade": 27, "url_imagem": ""},
-          {"nome": "Paulo Roberto", "idade": 21, "url_imagem": ""},
-          {"nome": "Keno", "idade": 37, "url_imagem": "", "obs": "Emprestado pelo Fluminense}}"},
-          {"nome": "Fabinho", "idade": 27, "url_imagem": ""},
-          {"nome": "Pedro Rocha", "idade": 32, "url_imagem": ""},
-          {"nome": "Breno Lopes", "idade": 30, "url_imagem": ""},
-          {"nome": "Renato Marques", "idade": 22, "url_imagem": "", "obs": "Emprestado pelo Mirassol}}"},
-          {"nome": "Rodrigo Rodrigues", "idade": 30, "url_imagem": ""}
+          {"nome": "Lavega", "idade": 21, "url_imagem": "https://imguol.com/c/esporte/e1/2025/03/28/lavega-jogador-do-fluminense-1743166340714_v2_80x80.png", "obs": "Emprestado pelo Fluminense"},
+          {"nome": "Lucas Ronier", "idade": 22, "url_imagem": "https://imguol.com/c/esporte/86/2025/03/15/lucas-ronier-atacante-do-coritiba-1742082224004_v2_80x80.png"},
+          {"nome": "Brian", "idade": 27, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/93/2026/12/07/brian-jogador-do-coritiba-1796697213557_v2_80x80.png"},
+          {"nome": "Paulo Roberto", "idade": 21, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/52/2026/12/07/paulo-roberto-jogador-do-coritiba-1796697211054_v2_80x80.png"},
+          {"nome": "Keno", "idade": 37, "url_imagem": "https://imguol.com/c/esporte/ca/2025/03/28/keno-jogador-do-fluminense-1743166386165_v2_80x80.png", "obs": "Emprestado pelo Fluminense"},
+          {"nome": "Fabinho", "idade": 27, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/ad/2026/12/07/fabinho-jogador-do-coritiba-1796697213088_v2_80x80.png"},
+          {"nome": "Pedro Rocha", "idade": 32, "url_imagem": "https://imguol.com/c/esporte/2b/2024/04/11/pedro-rocha-atacante-do-fortaleza-1712839406641_v2_80x80.png"},
+          {"nome": "Breno Lopes", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/b8/2025/05/11/breno-lopes-atacante-do-fortaleza-1746989681205_v2_80x80.png"},
+          {"nome": "Renato Marques", "idade": 22, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/5b/2026/12/07/renato-marques-jogador-do-coritiba-1796697205448_v2_80x80.png", "obs": "Emprestado pelo Mirassol"},
+          {"nome": "Rodrigo Rodrigues", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/7c/2025/06/15/rodrigo-rodrigues-jogador-do-esperance-1749991280793_v2_80x80.png"},
+          {"nome": "David", "idade": 18, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/e9/2026/12/08/david-jogador-do-coritiba-1796702868927_v2_80x80.png"}
         ]
       }
     },
@@ -404,51 +401,50 @@
       "sigla": "CRU",
       "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/cruzeiro.png",
       "cores": {"primaria": "#003da5", "secundaria": "#ffffff"},
-      "fonte_elenco": "Wikipedia (en), atualizado em 12/09/2026",
       "elenco": {
         "goleiros": [
-          {"nome": "Cássio", "idade": 39, "url_imagem": ""},
-          {"nome": "Marcelo Eráclito", "idade": null, "url_imagem": ""},
-          {"nome": "Léo Aragão", "idade": 24, "url_imagem": ""},
-          {"nome": "Vitor Lamounier", "idade": null, "url_imagem": ""},
-          {"nome": "Otávio", "idade": 20, "url_imagem": ""}
+          {"nome": "Cássio", "idade": 39, "url_imagem": "https://imguol.com/c/esporte/56/2025/05/08/cassio-goleiro-do-cruzeiro-1746717246230_v2_80x80.png"},
+          {"nome": "Léo Aragão", "idade": 24, "url_imagem": "https://imguol.com/c/esporte/e4/2025/05/08/leo-aragao-goleiro-do-cruzeiro-1746717180365_v2_80x80.png"},
+          {"nome": "Vitor Lamounier", "idade": 18, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/02/2026/12/07/vitor-lamounier-jogador-do-cruzeiro-1796687917308_v2_80x80.png"},
+          {"nome": "Otávio", "idade": 20, "url_imagem": "https://imguol.com/c/esporte/08/2025/03/27/otavio-goleiro-do-cruzeiro-1743114226342_v2_80x80.png"}
         ],
         "laterais": [
-          {"nome": "Kauã Moraes", "idade": 20, "url_imagem": ""},
-          {"nome": "Viña", "idade": 29, "url_imagem": "", "obs": "Emprestado pelo Flamengo"},
-          {"nome": "William", "idade": 31, "url_imagem": ""},
-          {"nome": "Fagner", "idade": 37, "url_imagem": ""},
-          {"nome": "Rojas", "idade": 29, "url_imagem": ""}
+          {"nome": "Kauã Moraes", "idade": 20, "url_imagem": "https://imguol.com/c/esporte/b4/2025/09/05/kaua-moraes-jogador-do-cruzeiro-1757085511177_v2_80x80.png"},
+          {"nome": "Viña", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/e1/2025/09/08/matias-vina-lateral-do-flamengo-1757338572839_v2_80x80.jpg", "obs": "Emprestado pelo Flamengo"},
+          {"nome": "William", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/17/2025/05/11/william-lateral-do-cruzeiro-1746995727726_v2_80x80.png"},
+          {"nome": "Fagner", "idade": 37, "url_imagem": "https://imguol.com/c/esporte/25/2025/05/08/fagner-jogador-do-cruzeiro-1746717707898_v2_80x80.png"},
+          {"nome": "Rojas", "idade": 29, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/1f/2026/12/07/rojas-jogador-do-cruzeiro-1796687918259_v2_80x80.png"}
         ],
         "zagueiros": [
-          {"nome": "Fabrício Bruno", "idade": 30, "url_imagem": ""},
-          {"nome": "Villalba", "idade": 32, "url_imagem": ""},
-          {"nome": "Jonathan Jesus", "idade": 22, "url_imagem": ""},
-          {"nome": "João Marcelo", "idade": 26, "url_imagem": ""}
+          {"nome": "Fabrício Bruno", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/9c/2025/05/08/fabricio-bruno-jogador-do-cruzeiro-1746717506671_v2_80x80.png"},
+          {"nome": "Villalba", "idade": 32, "url_imagem": "https://imguol.com/c/esporte/81/2025/05/08/lucas-villalba-jogador-do-cruzeiro-1746717411303_v2_80x80.png"},
+          {"nome": "Jonathan Jesus", "idade": 22, "url_imagem": "https://imguol.com/c/esporte/10/2025/05/08/jonathan-jesus-jogador-do-cruzeiro-1746717457581_v2_80x80.png"},
+          {"nome": "João Marcelo", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/e4/2025/05/08/joao-marcelo-jogador-do-cruzeiro-1746717553638_v2_80x80.png"}
         ],
         "meio-campistas": [
-          {"nome": "Zé Lucas", "idade": 18, "url_imagem": ""},
-          {"nome": "Matheus Henrique", "idade": 28, "url_imagem": ""},
+          {"nome": "Zé Lucas", "idade": 18, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/da/2026/12/07/ze-lucas-jogador-do-cruzeiro-1796687930191_v2_80x80.png"},
+          {"nome": "Matheus Henrique", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/68/2025/05/08/matheus-henrique-jogador-do-cruzeiro-1746717879599_v2_80x80.png"},
           {"nome": "Gerson", "idade": 29, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/77/2026/03/24/gerson-jogador-do-cruzeiro-1774385637192_v2_80x80.png"},
           {"nome": "Matheus Pereira", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/ca/2025/05/08/matheus-pereira-jogador-do-cruzeiro-1746718123800_v2_80x80.png"},
-          {"nome": "Lucas Silva", "idade": 33, "url_imagem": ""},
-          {"nome": "Romero", "idade": 32, "url_imagem": ""},
-          {"nome": "Rhuan Gabriel", "idade": 20, "url_imagem": ""}
+          {"nome": "Lucas Silva", "idade": 33, "url_imagem": "https://imguol.com/c/esporte/ff/2025/05/08/lucas-silva-jogador-do-cruzeiro-1746717965389_v2_80x80.png"},
+          {"nome": "Romero", "idade": 32, "url_imagem": "https://imguol.com/c/esporte/58/2025/05/08/lucas-romero-jogador-do-cruzeiro-1746717620321_v2_80x80.png"},
+          {"nome": "Rhuan Gabriel", "idade": 20, "url_imagem": "https://imguol.com/c/esporte/b5/2025/09/22/rhuan-gabriel-meia-do-cruzeiro-1758556153547_v2_80x80.jpg"},
+          {"nome": "Felipe Morais", "idade": 18, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/76/2026/12/07/felipe-morais-jogador-do-cruzeiro-1796687921349_v2_80x80.png"}
         ],
         "atacantes": [
-          {"nome": "Bruno Rodrigues", "idade": 29, "url_imagem": "", "obs": "Emprestado pelo Palmeiras"},
-          {"nome": "Marquinhos", "idade": 23, "url_imagem": ""},
-          {"nome": "Sinisterra", "idade": 27, "url_imagem": ""},
+          {"nome": "Bruno Rodrigues", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/5f/2023/03/10/bruno-rodrigues-atacante-do-cruzeiro-1678483300156_v2_80x80.png", "obs": "Emprestado pelo Palmeiras"},
+          {"nome": "Marquinhos", "idade": 23, "url_imagem": "https://imguol.com/c/esporte/27/2025/05/08/marquinhos-jogador-do-cruzeiro-1746721028848_v2_80x80.png"},
+          {"nome": "Sinisterra", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/3a/2025/08/22/luis-sinisterra-atacante-do-cruzeiro-1755903535983_v2_80x80.png"},
           {"nome": "Kaio Jorge", "idade": 24, "url_imagem": "https://imguol.com/c/esporte/44/2025/05/08/kaio-jorge-jogador-do-cruzeiro-1746721078620_v2_80x80.png"},
-          {"nome": "Wesley", "idade": 21, "url_imagem": "", "obs": "Emprestado pelo Al Nassr"},
-          {"nome": "Villarreal", "idade": 21, "url_imagem": ""},
-          {"nome": "Rayan Lelis", "idade": 19, "url_imagem": ""},
-          {"nome": "Costa", "idade": 21, "url_imagem": "", "obs": "Emprestado pelo Al-Ettifaq"},
-          {"nome": "Kaique Kenji", "idade": 20, "url_imagem": ""},
-          {"nome": "Gabriel Pec", "idade": 25, "url_imagem": ""},
-          {"nome": "Wanderson", "idade": 32, "url_imagem": ""},
-          {"nome": "Luciano Rodríguez", "idade": 23, "url_imagem": "", "obs": "Emprestado pelo Neom"},
-          {"nome": "Arroyo", "idade": 20, "url_imagem": ""}
+          {"nome": "Wesley", "idade": 21, "url_imagem": "https://imguol.com/c/esporte/ae/2024/05/10/wesley-atacante-do-corinthians-1715374765735_v2_80x80.png", "obs": "Emprestado pelo Al Nassr"},
+          {"nome": "Neiser Villarreal", "idade": 21, "url_imagem": "https://imguol.com/c/esporte/b4/2025/12/01/neiser-villarreal-novo-reforco-do-cruzeiro-1764638725005_v2_80x80.jpg"},
+          {"nome": "Rayan Lelis", "idade": 19, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/44/2026/12/07/rayan-lelis-jogador-do-cruzeiro-1796687918880_v2_80x80.png"},
+          {"nome": "João Costa", "idade": 21, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/a6/2026/12/07/joao-costa-jogador-do-cruzeiro-1796687919482_v2_80x80.png", "obs": "Emprestado pelo Al-Ettifaq"},
+          {"nome": "Kaique Kenji", "idade": 20, "url_imagem": "https://imguol.com/c/esporte/34/2024/09/18/kaique-kenji-jogador-do-cruzeiro-1726697233217_v2_80x80.png"},
+          {"nome": "Gabriel Pec", "idade": 25, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/eb/2026/12/07/gabriel-pec-jogador-do-cruzeiro-1796687920182_v2_80x80.png"},
+          {"nome": "Wanderson", "idade": 32, "url_imagem": "https://imguol.com/c/esporte/d9/2025/05/08/wanderson-jogador-do-cruzeiro-1746720851486_v2_80x80.png"},
+          {"nome": "Luciano Rodríguez", "idade": 23, "url_imagem": "https://imguol.com/c/esporte/d9/2025/02/17/luciano-rodriguez-atacante-do-bahia-1739843109133_v2_80x80.jpg", "obs": "Emprestado pelo Neom"},
+          {"nome": "Arroyo", "idade": 20, "url_imagem": "https://imguol.com/c/esporte/84/2025/09/05/keny-arroyo-jogador-do-cruzeiro-1757085742822_v2_80x80.png"}
         ]
       }
     },
@@ -458,44 +454,43 @@
       "sigla": "FLA",
       "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/flamengo.png",
       "cores": {"primaria": "#c4161c", "secundaria": "#000000"},
-      "fonte_elenco": "Wikipedia (en), atualizado em 19/09/2026",
       "elenco": {
         "goleiros": [
-          {"nome": "Rossi", "idade": 31, "url_imagem": ""},
-          {"nome": "Andrew", "idade": 25, "url_imagem": ""},
-          {"nome": "Dyogo Alves", "idade": 22, "url_imagem": ""}
+          {"nome": "Rossi", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/7c/2025/09/08/agustin-rossi-goleiro-do-flamengo-1757338172253_v2_80x80.jpg"},
+          {"nome": "Andrew", "idade": 25, "url_imagem": "https://imguol.com/c/noticias/27/2026/01/22/andrew-goleiro-do-flamengo-1769108849485_v2_80x80.jpg"},
+          {"nome": "Dyogo Alves", "idade": 22, "url_imagem": "https://imguol.com/c/esporte/d7/2025/09/08/dyogo-alves-goleiro-do-flamengo-1757338089897_v2_80x80.jpg"}
         ],
         "laterais": [
           {"nome": "Varela", "idade": 33, "url_imagem": "https://imguol.com/c/esporte/90/2025/09/08/varela-lateral-do-flamengo-1757338511107_v2_80x80.jpg"},
-          {"nome": "Ayrton Lucas", "idade": 29, "url_imagem": ""},
-          {"nome": "Emerson Royal", "idade": 27, "url_imagem": ""},
-          {"nome": "Alex Sandro", "idade": 35, "url_imagem": ""}
+          {"nome": "Ayrton Lucas", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/4d/2025/09/08/ayrton-lucas-lateral-do-flamengo-1757338604638_v2_80x80.jpg"},
+          {"nome": "Emerson Royal", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/f4/2025/09/08/emerson-royal-lateral-do-flamengo-1757338537886_v2_80x80.jpg"},
+          {"nome": "Alex Sandro", "idade": 35, "url_imagem": "https://imguol.com/c/esporte/5f/2025/09/08/alex-sandro-lateral-do-flamengo-1757338637377_v2_80x80.jpg"}
         ],
         "zagueiros": [
           {"nome": "Léo Ortiz", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/a3/2025/09/08/leo-ortiz-zagueiro-do-flamengo-1757338325160_v2_80x80.jpg"},
           {"nome": "Léo Pereira", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/dc/2025/09/08/leo-pereira-zagueiro-do-flamengo-1757338267320_v2_80x80.jpg"},
-          {"nome": "Danilo", "idade": 35, "url_imagem": ""},
-          {"nome": "Vitão", "idade": 26, "url_imagem": ""},
-          {"nome": "João Victor", "idade": 19, "url_imagem": ""}
+          {"nome": "Danilo", "idade": 35, "url_imagem": "https://imguol.com/c/esporte/f7/2025/09/08/danilo-zagueiro-do-flamengo-1757338356934_v2_80x80.jpg"},
+          {"nome": "Vitão", "idade": 26, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/de/2026/12/04/vitao-jogador-do-flamengo-1796425466579_v2_80x80.png"},
+          {"nome": "João Victor", "idade": 19, "url_imagem": "https://imguol.com/c/esporte/98/2025/09/08/joao-victor-zagueiro-do-flamengo-1757338387503_v2_80x80.jpg"}
         ],
         "meio-campistas": [
-          {"nome": "Pulgar", "idade": 32, "url_imagem": ""},
-          {"nome": "Saúl", "idade": 32, "url_imagem": ""},
-          {"nome": "Arrascaeta", "idade": 32, "url_imagem": ""},
+          {"nome": "Pulgar", "idade": 32, "url_imagem": "https://imguol.com/c/esporte/27/2025/03/27/erick-pulgar-volante-do-flamengo-1743121692690_v2_80x80.jpg"},
+          {"nome": "Saúl", "idade": 32, "url_imagem": "https://imguol.com/c/esporte/46/2025/09/08/saul-niguez-meia-do-flamengo-1757338941570_v2_80x80.jpg"},
+          {"nome": "Arrascaeta", "idade": 32, "url_imagem": "https://imguol.com/c/esporte/c3/2025/09/08/arrascaeta-meia-do-flamengo-1757338878860_v2_80x80.jpg"},
           {"nome": "Paquetá", "idade": 29, "url_imagem": "https://imguol.com/c/entretenimento/flash/12/2026/03/04/lucas-paqueta-do-flamengo-1772669746475_v2_80x80.png"},
-          {"nome": "Carrascal", "idade": 28, "url_imagem": ""},
-          {"nome": "De la Cruz", "idade": 29, "url_imagem": ""},
+          {"nome": "Carrascal", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/13/2025/09/08/jorge-carrascal-meia-do-flamengo-1757338973011_v2_80x80.jpg"},
+          {"nome": "De la Cruz", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/07/2025/09/08/nicolas-de-la-cruz-meia-do-flamengo-1757338910901_v2_80x80.jpg"},
           {"nome": "Jorginho", "idade": 34, "url_imagem": "https://imguol.com/c/esporte/91/2025/09/08/jorginho-volante-do-flamengo-1757338796304_v2_80x80.jpg"},
-          {"nome": "Evertton Araújo", "idade": 23, "url_imagem": ""}
+          {"nome": "Evertton Araújo", "idade": 23, "url_imagem": "https://imguol.com/c/esporte/23/2025/03/27/evertton-araujo-volante-do-flamengo-1743121657242_v2_80x80.jpg"}
         ],
         "atacantes": [
-          {"nome": "Luiz Araújo", "idade": 30, "url_imagem": ""},
+          {"nome": "Luiz Araújo", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/39/2025/09/08/luiz-araujo-atacante-do-flamengo-1757339294507_v2_80x80.jpg"},
           {"nome": "Pedro", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/91/2025/09/08/pedro-atacante-do-flamengo-1757339225295_v2_80x80.jpg"},
-          {"nome": "Valencia", "idade": 23, "url_imagem": ""},
+          {"nome": "Valencia", "idade": 23, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/ec/2026/12/04/valencia-jogador-do-flamengo-1796425467216_v2_80x80.png"},
           {"nome": "Samuel Lino", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/53/2025/09/08/samuel-lino-atacante-do-flamengo-1757339387938_v2_80x80.jpg"},
-          {"nome": "Plata", "idade": 26, "url_imagem": ""},
-          {"nome": "Bruno Henrique", "idade": 35, "url_imagem": ""},
-          {"nome": "Freitas", "idade": 20, "url_imagem": ""}
+          {"nome": "Plata", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/a0/2025/09/08/gonzalo-plata-atacante-do-flamengo-1757339325768_v2_80x80.jpg"},
+          {"nome": "Bruno Henrique", "idade": 35, "url_imagem": "https://imguol.com/c/esporte/a4/2025/09/08/bruno-henrique-atacante-do-flamengo-1757339138321_v2_80x80.jpg"},
+          {"nome": "Freitas", "idade": 20, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/d4/2026/12/04/joaquin-freitas-jogador-do-flamengo-1796425467802_v2_80x80.png"}
         ]
       }
     },
@@ -505,47 +500,46 @@
       "sigla": "FLU",
       "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/fluminense.png",
       "cores": {"primaria": "#7a1437", "secundaria": "#00613c"},
-      "fonte_elenco": "Wikipedia (en), atualizado em 22/09/2026",
       "elenco": {
         "goleiros": [
           {"nome": "Fábio", "idade": 46, "url_imagem": "https://imguol.com/c/esporte/8a/2025/03/28/fabio-goleiro-do-fluminense-1743164819347_v2_80x80.png"},
-          {"nome": "Marcelo Pitaluga", "idade": 23, "url_imagem": ""},
-          {"nome": "Vitor Eudes", "idade": 28, "url_imagem": ""}
+          {"nome": "Marcelo Pitaluga", "idade": 23, "url_imagem": "https://imguol.com/c/esporte/af/2025/03/28/marcelo-pitaluga-goleiro-do-fluminense-1743164719478_v2_80x80.png"},
+          {"nome": "Vitor Eudes", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/ca/2025/03/28/vitor-eudes-goleiro-do-fluminense-1743164772051_v2_80x80.png"}
         ],
         "laterais": [
-          {"nome": "Samuel Xavier", "idade": 36, "url_imagem": ""},
-          {"nome": "Renê", "idade": 34, "url_imagem": ""},
-          {"nome": "Guilherme Arana", "idade": 29, "url_imagem": ""},
-          {"nome": "Guga", "idade": 28, "url_imagem": ""},
-          {"nome": "Júlio Fidelis", "idade": 20, "url_imagem": ""}
+          {"nome": "Samuel Xavier", "idade": 36, "url_imagem": "https://imguol.com/c/esporte/3a/2025/03/28/samuel-xavier-jogador-do-fluminense-1743164960439_v2_80x80.png"},
+          {"nome": "Renê", "idade": 34, "url_imagem": "https://imguol.com/c/esporte/85/2025/03/28/rene-jogador-do-fluminense-1743165610058_v2_80x80.png"},
+          {"nome": "Guilherme Arana", "idade": 29, "url_imagem": "https://imguol.com/c/entretenimento/flash/13/2026/03/04/guilherme-arana-do-fluminense-1772669748833_v2_80x80.png"},
+          {"nome": "Guga", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/e1/2025/03/28/guga-jogador-do-fluminense-1743164912057_v2_80x80.png"},
+          {"nome": "Júlio Fidelis", "idade": 20, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/35/2026/12/04/julio-fidelis-jogador-do-fluminense-1796426272730_v2_80x80.png"}
         ],
         "zagueiros": [
-          {"nome": "Thiago Silva", "idade": 42, "url_imagem": ""},
+          {"nome": "Thiago Silva", "idade": 42, "url_imagem": "https://imguol.com/c/esporte/b6/2025/03/28/thiago-silva-jogador-do-fluminense-1743165221031_v2_80x80.png"},
           {"nome": "Ignácio", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/2e/2025/03/28/ignacio-jogador-do-fluminense-1743165125504_v2_80x80.png"},
-          {"nome": "Igor Rabello", "idade": 31, "url_imagem": ""},
-          {"nome": "Freytes", "idade": 26, "url_imagem": ""},
-          {"nome": "Millán", "idade": 28, "url_imagem": ""},
-          {"nome": "Jemmes", "idade": 26, "url_imagem": ""}
+          {"nome": "Igor Rabello", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/8e/2025/09/05/igor-rabello-zagueiro-do-fluminense-1757086115176_v2_80x80.png"},
+          {"nome": "Freytes", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/e4/2025/03/28/freytes-jogador-do-fluminense-1743165008473_v2_80x80.png"},
+          {"nome": "Millán", "idade": 28, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/21/2026/12/04/millan-jogador-do-fluminense-1796426271922_v2_80x80.png"},
+          {"nome": "Jemmes", "idade": 26, "url_imagem": "https://imguol.com/c/entretenimento/flash/57/2026/03/04/jemmes-do-fluminense-1772669748040_v2_80x80.png"}
         ],
         "meio-campistas": [
           {"nome": "Martinelli", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/63/2025/03/28/martinelli-jogador-do-fluminense-1743165565398_v2_80x80.png"},
-          {"nome": "Ganso", "idade": 37, "url_imagem": ""},
-          {"nome": "Savarino", "idade": 30, "url_imagem": ""},
-          {"nome": "Nonato", "idade": 28, "url_imagem": ""},
-          {"nome": "Alisson", "idade": 33, "url_imagem": "", "obs": "Emprestado pelo São Paulo</small>"},
-          {"nome": "Lucho Acosta", "idade": 32, "url_imagem": ""},
-          {"nome": "Hércules", "idade": 26, "url_imagem": ""},
-          {"nome": "Otávio", "idade": 32, "url_imagem": ""}
+          {"nome": "Ganso", "idade": 37, "url_imagem": "https://imguol.com/c/esporte/56/2025/03/28/paulo-henrique-ganso-jogador-do-fluminense-1743165958672_v2_80x80.png"},
+          {"nome": "Savarino", "idade": 30, "url_imagem": "https://imguol.com/c/entretenimento/flash/53/2026/03/04/savarino-do-fluminense-1772669745470_v2_80x80.png"},
+          {"nome": "Nonato", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/67/2025/03/28/nonato-jogador-do-fluminense-1743165421580_v2_80x80.png"},
+          {"nome": "Alisson", "idade": 33, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/fd/2026/12/04/alisson-jogador-do-fluminense-1796426273952_v2_80x80.png", "obs": "Emprestado pelo São Paulo"},
+          {"nome": "Lucho Acosta", "idade": 32, "url_imagem": "https://imguol.com/c/esporte/0d/2025/08/15/lucho-acosta-meia-do-fluminense-1755302696836_v2_80x80.png"},
+          {"nome": "Hércules", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/09/2025/03/28/hercules-jogador-do-fluminense-1743165452561_v2_80x80.png"},
+          {"nome": "Otávio", "idade": 32, "url_imagem": "https://imguol.com/c/esporte/db/2025/03/28/otavio-jogador-do-fluminense-1743166115961_v2_80x80.png"}
         ],
         "atacantes": [
-          {"nome": "Hulk", "idade": 40, "url_imagem": ""},
-          {"nome": "John Kennedy", "idade": 24, "url_imagem": ""},
-          {"nome": "Germán Cano", "idade": 38, "url_imagem": ""},
-          {"nome": "Canobbio", "idade": 28, "url_imagem": ""},
-          {"nome": "Castillo", "idade": 27, "url_imagem": ""},
-          {"nome": "Riquelme", "idade": 19, "url_imagem": ""},
-          {"nome": "Soteldo", "idade": 29, "url_imagem": ""},
-          {"nome": "Serna", "idade": 28, "url_imagem": ""}
+          {"nome": "Hulk", "idade": 40, "url_imagem": "https://imguol.com/c/esporte/f1/2026/08/22/hulk-do-fluminense-comemora-gol-contra-o-remo-pelo-brasileirao-1787431441103_v2_80x80.jpg"},
+          {"nome": "John Kennedy", "idade": 24, "url_imagem": "https://imguol.com/c/esporte/35/2024/04/16/john-kennedy-atacante-do-fluminense-1713269269654_v2_80x80.png"},
+          {"nome": "Germán Cano", "idade": 38, "url_imagem": "https://imguol.com/c/esporte/bb/2025/03/28/german-cano-jogador-do-fluminense-1743166438527_v2_80x80.png"},
+          {"nome": "Canobbio", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/ca/2025/03/28/canobbio-jogador-do-fluminense-1743166550639_v2_80x80.png"},
+          {"nome": "Castillo", "idade": 27, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/12/2026/12/04/castillo-jogador-do-fluminense-1796426273349_v2_80x80.png"},
+          {"nome": "Riquelme", "idade": 19, "url_imagem": "https://imguol.com/c/esporte/b6/2025/03/28/riquelme-jogador-do-fluminense-1743165759901_v2_80x80.png"},
+          {"nome": "Soteldo", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/fb/2025/07/16/soteldo-atacante-do-fluminense-1752705425851_v2_80x80.png"},
+          {"nome": "Serna", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/76/2025/03/28/kevin-serna-jogador-do-fluminense-1743166505548_v2_80x80.png"}
         ]
       }
     },
@@ -555,51 +549,50 @@
       "sigla": "GRE",
       "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/gremio.png",
       "cores": {"primaria": "#0d80bf", "secundaria": "#000000"},
-      "fonte_elenco": "Wikipedia (en), atualizado em 14/09/2026",
       "elenco": {
         "goleiros": [
           {"nome": "Weverton", "idade": 38, "url_imagem": "https://imguol.com/c/esporte/a5/2025/03/29/weverton-goleiro-do-palmeiras-1743259602214_v2_80x80.png"},
-          {"nome": "Gabriel Grando", "idade": 26, "url_imagem": ""},
-          {"nome": "Thiago Beltrame", "idade": 23, "url_imagem": ""},
-          {"nome": "Gabriel Menegon", "idade": 18, "url_imagem": ""}
+          {"nome": "Gabriel Grando", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/e8/2025/05/09/gabriel-grando-goleiro-do-gremio-1746787885347_v2_80x80.jpg"},
+          {"nome": "Thiago Beltrame", "idade": 23, "url_imagem": "https://imguol.com/c/esporte/7a/2025/05/09/thiago-beltrame-goleiro-do-gremio-1746787791525_v2_80x80.jpg"},
+          {"nome": "Gabriel Menegon", "idade": 18, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/d5/2026/12/07/gabriel-menegon-jogador-do-gremio-1796693495315_v2_80x80.png"}
         ],
         "laterais": [
-          {"nome": "Marcos Rocha", "idade": 37, "url_imagem": ""},
-          {"nome": "João Pedro", "idade": 30, "url_imagem": ""},
-          {"nome": "Marlon", "idade": 29, "url_imagem": ""},
-          {"nome": "Diego Caito", "idade": 22, "url_imagem": "", "obs": "Emprestado pelo Goiás"},
-          {"nome": "Caio Paulista", "idade": 28, "url_imagem": "", "obs": "Emprestado pelo Palmeiras"},
-          {"nome": "Pedro Gabriel", "idade": 19, "url_imagem": ""}
+          {"nome": "Marcos Rocha", "idade": 37, "url_imagem": "https://imguol.com/c/esporte/83/2025/08/22/marcos-rocha-lateral-do-gremio-1755902867832_v2_80x80.png"},
+          {"nome": "João Pedro", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/2b/2025/05/09/joao-pedro-lateral-do-gremio-1746792769669_v2_80x80.jpg"},
+          {"nome": "Marlon", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/95/2025/05/09/marlon-lateral-do-gremio-1746793082649_v2_80x80.jpg"},
+          {"nome": "Diego Caito", "idade": 22, "url_imagem": "https://imguol.com/c/esporte/67/2024/06/18/diego-caito-lateral-do-goias-1718713070406_v2_80x80.jpg", "obs": "Emprestado pelo Goiás"},
+          {"nome": "Caio Paulista", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/87/2025/05/14/caio-paulista-jogador-do-atletico-mg-1747245069160_v2_80x80.jpg", "obs": "Emprestado pelo Palmeiras"},
+          {"nome": "Pedro Gabriel", "idade": 19, "url_imagem": "https://imguol.com/c/esporte/94/2024/12/26/pedro-gabriel-lateral-do-gremio-1735216721944_v2_80x80.jpg"}
         ],
         "zagueiros": [
-          {"nome": "Balbuena", "idade": 35, "url_imagem": ""},
-          {"nome": "Wagner Leonardo", "idade": 27, "url_imagem": ""},
-          {"nome": "Kannemann", "idade": 35, "url_imagem": ""},
-          {"nome": "Gustavo Martins", "idade": 24, "url_imagem": ""},
-          {"nome": "Athos", "idade": null, "url_imagem": ""},
-          {"nome": "Luis Eduardo", "idade": 18, "url_imagem": ""},
-          {"nome": "Wallace", "idade": 21, "url_imagem": ""}
+          {"nome": "Balbuena", "idade": 35, "url_imagem": "https://imguol.com/c/esporte/04/2025/07/28/fabian-balbuena-zagueiro-do-gremio-1753729281716_v2_80x80.png"},
+          {"nome": "Wagner Leonardo", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/88/2025/05/09/wagner-leonardo-zagueiro-do-gremio-1746793363771_v2_80x80.jpg"},
+          {"nome": "Kannemann", "idade": 35, "url_imagem": "https://imguol.com/c/esporte/59/2025/05/09/kannemann-zagueiro-do-gremio-1746793467762_v2_80x80.jpg"},
+          {"nome": "Gustavo Martins", "idade": 24, "url_imagem": "https://imguol.com/c/esporte/a3/2025/05/09/gustavo-martins-zagueiro-do-gremio-1746793603347_v2_80x80.jpg"},
+          {"nome": "Athos", "idade": 21, "url_imagem": "https://imguol.com/c/esporte/0f/2023/12/27/athos-zagueiro-do-gremio-1703678040978_v2_80x80.jpg"},
+          {"nome": "Luis Eduardo", "idade": 18, "url_imagem": "https://imguol.com/c/esporte/89/2024/12/26/luis-eduardo-zagueiro-do-gremio-1735216029101_v2_80x80.jpg"},
+          {"nome": "Wallace", "idade": 21, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/6d/2026/12/07/wallace-jogador-do-gremio-1796693491170_v2_80x80.png"}
         ],
         "meio-campistas": [
-          {"nome": "Nardoni", "idade": 24, "url_imagem": ""},
-          {"nome": "Noriega", "idade": 25, "url_imagem": ""},
-          {"nome": "Krovinović", "idade": 31, "url_imagem": ""},
-          {"nome": "Danilo Barbosa", "idade": 30, "url_imagem": ""},
-          {"nome": "Dodi", "idade": 30, "url_imagem": ""},
-          {"nome": "Villasanti", "idade": 29, "url_imagem": ""},
-          {"nome": "Tiago", "idade": 18, "url_imagem": ""},
-          {"nome": "Roger", "idade": 18, "url_imagem": ""},
-          {"nome": "Riquelme", "idade": 20, "url_imagem": ""}
+          {"nome": "Nardoni", "idade": 24, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/45/2026/12/07/nardoni-jogador-do-gremio-1796693493361_v2_80x80.png"},
+          {"nome": "Noriega", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/7a/2025/08/22/erick-noriega-meio-campista-do-gremio-1755902935384_v2_80x80.png"},
+          {"nome": "Krovinović", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/9a/2020/12/13/filip-krovinovic-meio-campista-do-west-brom-1607881633272_v2_80x80.png"},
+          {"nome": "Danilo Barbosa", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/07/2025/03/23/danilo-barbosa-meio-campista-do-botafogo-1742751180609_v2_80x80.png"},
+          {"nome": "Dodi", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/66/2025/05/09/dodi-meio-campista-do-gremio-1746794334697_v2_80x80.jpg"},
+          {"nome": "Villasanti", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/f6/2025/05/09/villasanti-meio-campista-do-gremio-1746793922450_v2_80x80.jpg"},
+          {"nome": "Tiago", "idade": 18, "url_imagem": "https://imguol.com/c/esporte/38/2024/12/26/tiago-meio-campista-do-gremio-1735217363100_v2_80x80.jpg"},
+          {"nome": "Roger", "idade": 18, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/02/2026/12/07/roger-jogador-do-gremio-1796693492836_v2_80x80.png"},
+          {"nome": "Riquelme", "idade": 20, "url_imagem": "https://imguol.com/c/esporte/58/2024/12/26/riquelme-meio-campista-do-gremio-1735217088617_v2_80x80.jpg"}
         ],
         "atacantes": [
-          {"nome": "Pavón", "idade": 30, "url_imagem": ""},
-          {"nome": "Amuzu", "idade": 27, "url_imagem": ""},
-          {"nome": "Tetê", "idade": 26, "url_imagem": ""},
-          {"nome": "Braithwaite", "idade": 35, "url_imagem": ""},
-          {"nome": "Matheus Nascimento", "idade": 22, "url_imagem": ""},
-          {"nome": "Jovane Cabral", "idade": 28, "url_imagem": ""},
+          {"nome": "Pavón", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/c3/2025/05/09/pavon-atacante-do-gremio-1746794566048_v2_80x80.jpg"},
+          {"nome": "Amuzu", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/cb/2025/05/09/amuzu-atacante-do-gremio-1746794897884_v2_80x80.jpg"},
+          {"nome": "Tetê", "idade": 26, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/22/2026/12/07/tete-jogador-do-gremio-1796693491921_v2_80x80.png"},
+          {"nome": "Braithwaite", "idade": 35, "url_imagem": "https://imguol.com/c/esporte/6c/2025/05/09/braithwaite-atacante-do-gremio-1746794676004_v2_80x80.jpg"},
+          {"nome": "Matheus Nascimento", "idade": 22, "url_imagem": "https://imguol.com/c/esporte/2e/2024/05/06/matheus-nascimento-atacante-do-botafogo-1715018742346_v2_80x80.jpg"},
+          {"nome": "Jovane Cabral", "idade": 28, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/7f/2026/12/07/jovane-cabral-jogador-do-gremio-1796693494517_v2_80x80.png"},
           {"nome": "Carlos Vinícius", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/b0/2025/07/28/carlos-vinicius-atacante-do-gremio-1753729355630_v2_80x80.png"},
-          {"nome": "Enamorado", "idade": 27, "url_imagem": ""}
+          {"nome": "Enamorado", "idade": 27, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/2d/2026/12/07/enamorado-jogador-do-gremio-1796693496301_v2_80x80.png"}
         ]
       }
     },
@@ -609,44 +602,43 @@
       "sigla": "INT",
       "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/internacional.png",
       "cores": {"primaria": "#e5050f", "secundaria": "#ffffff"},
-      "fonte_elenco": "Wikipedia (en), atualizado em 01/11/2026",
       "elenco": {
         "goleiros": [
-          {"nome": "Rochet", "idade": 33, "url_imagem": ""},
-          {"nome": "Anthoni", "idade": 24, "url_imagem": ""},
-          {"nome": "Kauan Jesus", "idade": 23, "url_imagem": ""},
-          {"nome": "Matheus Cunha", "idade": 25, "url_imagem": "", "obs": "Emprestado pelo Cruzeiro"},
-          {"nome": "Diego Esser", "idade": null, "url_imagem": ""}
+          {"nome": "Rochet", "idade": 33, "url_imagem": "https://imguol.com/c/esporte/10/2025/03/28/sergio-rochet-goleiro-do-internacional-1743187461319_v2_80x80.jpg"},
+          {"nome": "Anthoni", "idade": 24, "url_imagem": "https://imguol.com/c/esporte/ce/2025/03/28/anthoni-goleiro-do-internacional-1743187298179_v2_80x80.jpg"},
+          {"nome": "Kauan Jesus", "idade": 23, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/cd/2026/12/07/kauan-jesus-jogador-do-internacional-1796682474342_v2_80x80.png"},
+          {"nome": "Matheus Cunha", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/1a/2025/09/08/matheus-cunha-goleiro-do-flamengo-1757338135014_v2_80x80.jpg", "obs": "Emprestado pelo Cruzeiro"},
+          {"nome": "Diego Esser", "idade": 21, "url_imagem": "https://imguol.com/c/esporte/27/2025/05/11/diego-esser-goleiro-do-internacional-1746970851168_v2_80x80.jpg"}
         ],
         "laterais": [
-          {"nome": "Matheus Bahia", "idade": 27, "url_imagem": ""},
-          {"nome": "Bernabei", "idade": 26, "url_imagem": ""},
-          {"nome": "Braian Aguirre", "idade": 26, "url_imagem": ""}
+          {"nome": "Matheus Bahia", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/ff/2026/09/01/matheus-bahia-em-acao-durante-jogo-entre-bahia-e-internacional-pelo-brasileirao-1788269907027_v2_80x80.jpg"},
+          {"nome": "Bernabei", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/c5/2025/03/28/bernabei-lateral-do-internacional-1743188109944_v2_80x80.jpg"},
+          {"nome": "Braian Aguirre", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/a4/2025/03/28/braian-aguirre-lateral-do-internacional-1743188210650_v2_80x80.jpg"}
         ],
         "zagueiros": [
-          {"nome": "Maripán", "idade": 32, "url_imagem": ""},
-          {"nome": "Félix Torres", "idade": 29, "url_imagem": "", "obs": "Emprestado pelo Corinthians"},
-          {"nome": "Bruno Gomes", "idade": 25, "url_imagem": ""},
-          {"nome": "Juninho", "idade": 31, "url_imagem": ""},
-          {"nome": "Mercado", "idade": 39, "url_imagem": ""},
-          {"nome": "Victor Gabriel", "idade": 22, "url_imagem": ""}
+          {"nome": "Maripán", "idade": 32, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/0e/2026/12/07/maripan-jogador-do-internacional-1796682473904_v2_80x80.png"},
+          {"nome": "Félix Torres", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/1e/2025/05/08/felix-torres-zagueiro-do-corinthians-1746702580981_v2_80x80.png", "obs": "Emprestado pelo Corinthians"},
+          {"nome": "Bruno Gomes", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/1e/2024/04/21/bruno-gomes-meio-campista-do-internacional-1713724832132_v2_80x80.png"},
+          {"nome": "Juninho", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/d0/2025/03/28/juninho-zagueiro-do-internacional-1743187786030_v2_80x80.jpg"},
+          {"nome": "Mercado", "idade": 39, "url_imagem": "https://imguol.com/c/esporte/b0/2025/03/28/gabriel-mercado-zagueiro-do-internacional-1743187734768_v2_80x80.jpg"},
+          {"nome": "Victor Gabriel", "idade": 22, "url_imagem": "https://imguol.com/c/esporte/52/2025/03/28/victor-gabriel-zagueiro-do-internacional-1743187934158_v2_80x80.jpg"}
         ],
         "meio-campistas": [
-          {"nome": "Villagra", "idade": 25, "url_imagem": ""},
-          {"nome": "Bruno Henrique", "idade": 37, "url_imagem": ""},
-          {"nome": "Alan Patrick", "idade": 35, "url_imagem": ""},
-          {"nome": "Ronaldo", "idade": 30, "url_imagem": ""},
-          {"nome": "Paulinho", "idade": 29, "url_imagem": ""},
-          {"nome": "Thiago Maia", "idade": 29, "url_imagem": ""},
-          {"nome": "Calebe", "idade": 26, "url_imagem": "", "obs": "Emprestado pelo Fortaleza"}
+          {"nome": "Villagra", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/fa/2024/09/29/rodrigo-villagra-meio-campista-do-river-plate-1727651723442_v2_80x80.png"},
+          {"nome": "Bruno Henrique", "idade": 37, "url_imagem": "https://imguol.com/c/esporte/72/2025/03/28/bruno-henrique-meio-campista-do-internacional-1743188734929_v2_80x80.jpg"},
+          {"nome": "Alan Patrick", "idade": 35, "url_imagem": "https://imguol.com/c/esporte/a1/2025/03/28/alan-patrick-meio-campista-do-internacional-1743188621999_v2_80x80.jpg"},
+          {"nome": "Ronaldo", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/b4/2025/03/28/ronaldo-meio-campista-do-internacional-1743190371032_v2_80x80.jpg"},
+          {"nome": "Paulinho", "idade": 29, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/f1/2026/12/07/paulinho-jogador-do-internacional-1796682473389_v2_80x80.png"},
+          {"nome": "Thiago Maia", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/63/2025/03/28/thiago-maia-meio-campista-do-internacional-1743189499518_v2_80x80.jpg"},
+          {"nome": "Calebe", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/f7/2025/05/11/calebe-meio-campista-do-fortaleza-1746986138655_v2_80x80.png", "obs": "Emprestado pelo Fortaleza"}
         ],
         "atacantes": [
-          {"nome": "Carbonero", "idade": 27, "url_imagem": ""},
-          {"nome": "Alerrandro", "idade": 26, "url_imagem": "", "obs": "Emprestado pelo CSKA Moscow"},
-          {"nome": "Kayky", "idade": 23, "url_imagem": "", "obs": "Emprestado pelo Bahia"},
-          {"nome": "Eliasson", "idade": 30, "url_imagem": "", "obs": "Emprestado pelo AEK Athens"},
-          {"nome": "Sanabria", "idade": 30, "url_imagem": ""},
-          {"nome": "Vitinho", "idade": 27, "url_imagem": ""}
+          {"nome": "Carbonero", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/e4/2025/03/28/johan-carbonero-atacante-do-internacional-1743189719227_v2_80x80.jpg"},
+          {"nome": "Alerrandro", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/ec/2024/07/02/alerrandro-atacante-do-vitoria-1719958264037_v2_80x80.png", "obs": "Emprestado pelo CSKA Moscow"},
+          {"nome": "Kayky", "idade": 23, "url_imagem": "https://imguol.com/c/esporte/90/2025/05/14/kayky-atacante-do-bahia-1747225821322_v2_80x80.png", "obs": "Emprestado pelo Bahia"},
+          {"nome": "Eliasson", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/f3/2021/02/02/niclas-eliasson-meio-campista-do-nimes-1612311534805_v2_80x80.jpg", "obs": "Emprestado pelo AEK Athens"},
+          {"nome": "Sanabria", "idade": 30, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/60/2026/12/07/sanabria-jogador-do-internacional-1796682472936_v2_80x80.png"},
+          {"nome": "Vitinho", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/b2/2025/03/28/vitinho-atacante-do-internacional-1743189959590_v2_80x80.jpg"}
         ]
       }
     },
@@ -656,49 +648,48 @@
       "sigla": "MIR",
       "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/mirassol.png",
       "cores": {"primaria": "#f5d10a", "secundaria": "#00824a"},
-      "fonte_elenco": "Wikipedia (en), atualizado em 22/09/2026",
       "elenco": {
         "goleiros": [
-          {"nome": "Georgemy", "idade": 31, "url_imagem": ""},
-          {"nome": "Walter", "idade": 39, "url_imagem": ""},
-          {"nome": "Alex Muralha", "idade": 37, "url_imagem": ""},
-          {"nome": "Thomazella", "idade": 36, "url_imagem": ""}
+          {"nome": "Georgemy", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/a9/2025/04/24/georgemy-goleiro-do-csa-1745517530123_v2_80x80.png"},
+          {"nome": "Walter", "idade": 39, "url_imagem": "https://imguol.com/c/esporte/1b/2025/03/27/walter-goleiro-do-mirassol-1743117217351_v2_80x80.jpg"},
+          {"nome": "Alex Muralha", "idade": 37, "url_imagem": "https://imguol.com/c/esporte/78/2025/03/27/alex-muralha-goleiro-do-mirassol-1743117328430_v2_80x80.png"},
+          {"nome": "Thomazella", "idade": 36, "url_imagem": "https://imguol.com/c/esporte/a9/2025/03/27/thomazella-goleiro-do-mirassol-1743117294649_v2_80x80.png"}
         ],
         "laterais": [
-          {"nome": "Reinaldo", "idade": 37, "url_imagem": ""},
-          {"nome": "Victor Luis", "idade": 33, "url_imagem": ""},
-          {"nome": "Elias", "idade": 27, "url_imagem": "", "obs": "Emprestado pelo Vila Nova"},
-          {"nome": "Daniel Borges", "idade": 33, "url_imagem": ""},
+          {"nome": "Reinaldo", "idade": 37, "url_imagem": "https://imguol.com/c/esporte/69/2025/03/27/reinaldo-lateral-do-mirassol-1743117721530_v2_80x80.png"},
+          {"nome": "Victor Luis", "idade": 33, "url_imagem": "https://imguol.com/c/esporte/51/2025/08/18/victor-luis-lateral-do-vasco-1755559846582_v2_80x80.png"},
+          {"nome": "Elias", "idade": 27, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/18/2026/12/08/elias-jogador-do-mirassol-1796698972867_v2_80x80.png", "obs": "Emprestado pelo Vila Nova"},
+          {"nome": "Daniel Borges", "idade": 33, "url_imagem": "https://imguol.com/c/esporte/25/2025/03/27/daniel-borges-lateral-do-mirassol-1743117827431_v2_80x80.png"},
           {"nome": "Igor Formiga", "idade": 27, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/58/2026/11/16/igor-formiga-lateral-do-mirassol-1794865560902_v2_80x80.png"}
         ],
         "zagueiros": [
-          {"nome": "Lucas Oliveira", "idade": 30, "url_imagem": ""},
-          {"nome": "Willian Machado", "idade": 30, "url_imagem": ""},
-          {"nome": "João Victor", "idade": 29, "url_imagem": ""},
-          {"nome": "Gabriel Knesowitsch", "idade": 23, "url_imagem": "", "obs": "Emprestado pelo Cuiabá"},
-          {"nome": "Marcelinho", "idade": null, "url_imagem": ""}
+          {"nome": "Lucas Oliveira", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/9e/2025/08/18/lucas-oliveira-zagueiro-do-vasco-1755559740365_v2_80x80.png"},
+          {"nome": "Willian Machado", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/1f/2025/05/12/willian-machado-zagueiro-do-ceara-1747091936940_v2_80x80.jpg"},
+          {"nome": "João Victor", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/e3/2025/03/27/joao-victor-zagueiro-do-mirassol-1743117555960_v2_80x80.png"},
+          {"nome": "Gabriel Knesowitsch", "idade": 23, "url_imagem": "https://imguol.com/c/esporte/b5/2025/04/12/gabriel-knesowitsch-defensor-do-mirassol-1744494176199_v2_80x80.jpg", "obs": "Emprestado pelo Cuiabá"},
+          {"nome": "Marcelinho", "idade": 17, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/10/2026/12/08/marcelinho-jogador-do-mirassol-1796698971696_v2_80x80.png"}
         ],
         "meio-campistas": [
-          {"nome": "Japa", "idade": 22, "url_imagem": "", "obs": "Emprestado pelo Cruzeiro"},
-          {"nome": "Shaylon", "idade": 29, "url_imagem": ""},
-          {"nome": "Denilson", "idade": 25, "url_imagem": ""},
-          {"nome": "Chico Kim", "idade": 33, "url_imagem": ""},
-          {"nome": "José Aldo", "idade": 28, "url_imagem": ""},
-          {"nome": "Neto Moura", "idade": 30, "url_imagem": ""},
-          {"nome": "Eduardo", "idade": 37, "url_imagem": ""},
-          {"nome": "Gustavo Cazonatti", "idade": 30, "url_imagem": ""},
-          {"nome": "Wallisson", "idade": 29, "url_imagem": ""}
+          {"nome": "Japa", "idade": 22, "url_imagem": "https://imguol.com/c/esporte/6e/2025/05/08/japa-jogador-do-cruzeiro-1746717832398_v2_80x80.png", "obs": "Emprestado pelo Cruzeiro"},
+          {"nome": "Shaylon", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/2d/2025/08/30/shaylon-meia-do-mirassol-1756591460460_v2_80x80.jpg"},
+          {"nome": "Denilson", "idade": 25, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/45/2026/12/08/denilson-jogador-do-mirassol-1796698973296_v2_80x80.png"},
+          {"nome": "Chico Kim", "idade": 33, "url_imagem": "https://imguol.com/c/esporte/1d/2025/03/27/chico-kim-atacante-do-mirassol-1743118291388_v2_80x80.png"},
+          {"nome": "José Aldo", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/3a/2025/03/27/jose-aldo-meia-do-mirassol-1743117997409_v2_80x80.png"},
+          {"nome": "Neto Moura", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/5a/2025/03/27/neto-moura-volante-do-mirassol-1743117948611_v2_80x80.png"},
+          {"nome": "Eduardo", "idade": 37, "url_imagem": "https://imguol.com/c/esporte/7a/2025/05/08/eduardo-jogador-do-cruzeiro-1746718077498_v2_80x80.png"},
+          {"nome": "Gustavo Cazonatti", "idade": 30, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/a0/2026/12/08/gustavo-cazonatti-jogador-do-mirassol-1796698972147_v2_80x80.png"},
+          {"nome": "Wallisson", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/76/2024/05/22/wallisson-meia-do-america-mg-1716408421301_v2_80x80.jpg"}
         ],
         "atacantes": [
-          {"nome": "Zé Roberto", "idade": 33, "url_imagem": ""},
-          {"nome": "Negueba", "idade": 27, "url_imagem": ""},
-          {"nome": "Gustavo Silva", "idade": 29, "url_imagem": ""},
-          {"nome": "Fernandinho", "idade": 29, "url_imagem": ""},
-          {"nome": "Bruno Santos", "idade": 30, "url_imagem": ""},
-          {"nome": "Alesson", "idade": 27, "url_imagem": ""},
-          {"nome": "Edson Carioca", "idade": 29, "url_imagem": ""},
-          {"nome": "Carlos Eduardo", "idade": 30, "url_imagem": ""},
-          {"nome": "André Luis", "idade": 32, "url_imagem": ""}
+          {"nome": "Zé Roberto", "idade": 33, "url_imagem": "https://imguol.com/c/esporte/ac/2023/01/30/ze-roberto-atacante-do-mirassol-1675111312505_v2_80x80.jpg"},
+          {"nome": "Negueba", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/84/2025/03/27/negueba-atacante-do-mirassol-1743118118414_v2_80x80.png"},
+          {"nome": "Gustavo Silva", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/6c/2024/05/10/gustavo-mosquito-atacante-do-corinthians-1715375113555_v2_80x80.png"},
+          {"nome": "Fernandinho", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/48/2024/01/22/fernandinho-atacante-do-mirassol-1705923389476_v2_80x80.jpg"},
+          {"nome": "Bruno Santos", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/a1/2025/01/14/bruno-santos-atacante-do-volta-redonda-1736897900827_v2_80x80.jpg"},
+          {"nome": "Alesson", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/fa/2025/07/15/alesson-atacante-do-mirassol-1752611846407_v2_80x80.jpg"},
+          {"nome": "Edson Carioca", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/d4/2025/03/28/edson-carioca-atacante-do-mirassol-1743196206963_v2_80x80.jpg"},
+          {"nome": "Carlos Eduardo", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/27/2025/07/15/carlos-eduardo-atacante-do-mirassol-1752611765735_v2_80x80.jpg"},
+          {"nome": "André Luis", "idade": 32, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/4f/2026/12/08/andre-luis-jogador-do-mirassol-1796698973730_v2_80x80.png"}
         ]
       }
     },
@@ -708,42 +699,44 @@
       "sigla": "PAL",
       "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/palmeiras.png",
       "cores": {"primaria": "#006437", "secundaria": "#ffffff"},
-      "fonte_elenco": "Wikipedia (en), atualizado em 01/09/2026",
       "elenco": {
         "goleiros": [
           {"nome": "Carlos Miguel", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/b9/2025/08/24/carlos-miguel-goleiro-do-palmeiras-1756077737391_v2_80x80.png"},
-          {"nome": "Marcelo Lomba", "idade": 39, "url_imagem": ""},
-          {"nome": "Bruno Bertinato", "idade": 28, "url_imagem": ""}
+          {"nome": "Marcelo Lomba", "idade": 39, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/38/2026/12/04/marcelo-lomba-jogador-do-palmeiras-1796434457093_v2_80x80.png"},
+          {"nome": "Bruno Bertinato", "idade": 28, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/ff/2026/12/04/bruno-bertinato-jogador-do-palmeiras-1796434468770_v2_80x80.png"}
         ],
         "laterais": [
           {"nome": "Giay", "idade": 22, "url_imagem": "https://imguol.com/c/esporte/2b/2025/03/29/agustin-giay-lateral-do-palmeiras-1743263468925_v2_80x80.png"},
-          {"nome": "Jefté", "idade": 22, "url_imagem": ""},
-          {"nome": "Khellven", "idade": 25, "url_imagem": ""},
+          {"nome": "Jefté", "idade": 22, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/ed/2026/12/04/jefte-jogador-do-palmeiras-1796434461679_v2_80x80.png"},
+          {"nome": "Khellven", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/a2/2025/08/09/khellven-lateral-do-palmeiras-1754779160553_v2_80x80.png"},
           {"nome": "Piquerez", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/ad/2025/03/29/piquerez-lateral-do-palmeiras-1743263286635_v2_80x80.png"},
-          {"nome": "Arthur Gabriel", "idade": 21, "url_imagem": ""}
+          {"nome": "Arthur Gabriel", "idade": 21, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/57/2026/12/04/arthur-gabriel-jogador-do-palmeiras-1796433474314_v2_80x80.png"}
         ],
         "zagueiros": [
-          {"nome": "Barboza", "idade": 31, "url_imagem": ""},
-          {"nome": "Bruno Fuchs", "idade": 27, "url_imagem": ""},
+          {"nome": "Barboza", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/3f/2026/05/22/palmeiras-anuncia-contratacao-do-zagueiro-alexander-barboza-1779463227467_v2_80x80.jpg"},
+          {"nome": "Bruno Fuchs", "idade": 27, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/2f/2026/12/04/bruno-fuchs-jogador-do-palmeiras-1796434467604_v2_80x80.png"},
           {"nome": "Gustavo Gómez", "idade": 33, "url_imagem": "https://imguol.com/c/esporte/93/2025/03/29/gustavo-gomez-zagueiro-do-palmeiras-1743260000903_v2_80x80.png"},
-          {"nome": "Murilo", "idade": 29, "url_imagem": ""},
-          {"nome": "Luiz Benedetti", "idade": 20, "url_imagem": ""}
+          {"nome": "Murilo", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/87/2025/03/29/murilo-zagueiro-do-palmeiras-1743259847816_v2_80x80.png"},
+          {"nome": "Luiz Benedetti", "idade": 20, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/8a/2026/12/04/benedetti-1796433473759_v2_80x80.png"}
         ],
         "meio-campistas": [
-          {"nome": "Felipe Anderson", "idade": 33, "url_imagem": ""},
+          {"nome": "Felipe Anderson", "idade": 33, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/f9/2026/12/04/felipe-anderson-jogador-do-palmeiras-1796434463808_v2_80x80.png"},
           {"nome": "Andreas Pereira", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/cd/2025/09/05/andreas-pereira-meio-campista-do-palmeiras-1757081416418_v2_80x80.png"},
-          {"nome": "Marlon Freitas", "idade": 31, "url_imagem": ""},
+          {"nome": "Marlon Freitas", "idade": 31, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/41/2026/11/30/marlon-freitas-jogador-do-palmeiras-1796074055977_v2_80x80.png"},
           {"nome": "Maurício", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/91/2025/03/29/mauricio-meio-campista-do-palmeiras-1743263675718_v2_80x80.png"},
-          {"nome": "Lucas Evangelista", "idade": 31, "url_imagem": ""},
-          {"nome": "Emiliano Martínez", "idade": 27, "url_imagem": ""},
-          {"nome": "Larson", "idade": 21, "url_imagem": ""}
+          {"nome": "Lucas Evangelista", "idade": 31, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/be/2026/12/04/lucas-evangelista-jogador-do-palmeiras-1796434459860_v2_80x80.png"},
+          {"nome": "Emiliano Martínez", "idade": 27, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/e4/2026/12/04/emiliano-martinez-jogador-do-palmeiras-1796434465695_v2_80x80.png"},
+          {"nome": "Larson", "idade": 21, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/78/2026/12/04/larson-jogador-do-palmeiras-1796434460947_v2_80x80.png"},
+          {"nome": "Luis Pacheco", "idade": 18, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/68/2026/12/04/luis-pacheco-jogador-do-palmeiras-1796434458374_v2_80x80.png"}
         ],
         "atacantes": [
-          {"nome": "Vitor Roque", "idade": 21, "url_imagem": ""},
-          {"nome": "Paulinho", "idade": 26, "url_imagem": ""},
+          {"nome": "Vitor Roque", "idade": 21, "url_imagem": "https://imguol.com/c/esporte/88/2025/03/29/vitor-roque-atacante-do-palmeiras-1743264134958_v2_80x80.png"},
+          {"nome": "Paulinho", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/c5/2025/03/29/paulinho-atacante-do-palmeiras-1743264251525_v2_80x80.png"},
           {"nome": "Arias", "idade": 29, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/04/2026/11/16/arias-atacante-do-palmeiras-1794866395158_v2_80x80.png"},
-          {"nome": "Ramón Sosa", "idade": 27, "url_imagem": ""},
-          {"nome": "Flaco López", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/0d/2025/03/29/flaco-lopez-atacante-do-palmeiras-1743264367966_v2_80x80.png"}
+          {"nome": "Ramón Sosa", "idade": 27, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/ca/2026/12/04/sosa-jogador-do-palmeiras-1796434455805_v2_80x80.png"},
+          {"nome": "Flaco López", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/0d/2025/03/29/flaco-lopez-atacante-do-palmeiras-1743264367966_v2_80x80.png"},
+          {"nome": "Erick Belé", "idade": 19, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/99/2026/12/04/erick-bele-jogador-do-palmeiras-1796434465113_v2_80x80.png"},
+          {"nome": "Heittor", "idade": 19, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/90/2026/12/04/heittor-jogador-do-palmeiras-1796434462622_v2_80x80.png"}
         ]
       }
     },
@@ -753,48 +746,48 @@
       "sigla": "RBB",
       "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/red-bull-bragantino.png",
       "cores": {"primaria": "#d6001c", "secundaria": "#ffffff"},
-      "fonte_elenco": "Wikipedia (en), atualizado em 04/12/2026",
       "elenco": {
         "goleiros": [
-          {"nome": "Cleiton", "idade": 29, "url_imagem": ""},
+          {"nome": "Cleiton", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/60/2025/03/30/cleiton-goleiro-do-red-bull-bragantino-1743374811935_v2_80x80.png"},
           {"nome": "Tiago Volpi", "idade": 35, "url_imagem": "https://imguol.com/c/esporte/ae/2025/05/09/tiago-volpi-goleiro-do-gremio-1746787746730_v2_80x80.jpg"},
-          {"nome": "Fabrício", "idade": 26, "url_imagem": ""},
-          {"nome": "Gustavo Reis", "idade": null, "url_imagem": ""}
+          {"nome": "Fabrício", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/3c/2024/06/25/fabricio-goleiro-do-red-bull-bragantino-1719345958474_v2_80x80.png"},
+          {"nome": "Gustavo Reis", "idade": 21, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/b7/2026/12/07/gustavo-reis-jogador-do-red-bull-bragantino-1796695131165_v2_80x80.png"}
         ],
         "laterais": [
-          {"nome": "Vanderlan", "idade": 24, "url_imagem": ""},
-          {"nome": "Sant'Anna", "idade": 29, "url_imagem": ""},
+          {"nome": "Vanderlan", "idade": 24, "url_imagem": "https://imguol.com/c/esporte/3a/2025/09/05/vanderlan-lateral-do-red-bull-bragantino-1757081972519_v2_80x80.png"},
+          {"nome": "Sant'Anna", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/52/2025/03/30/agustin-santanna-lateral-do-red-bull-bragantino-1743375587771_v2_80x80.png"},
           {"nome": "Juninho Capixaba", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/c8/2023/08/03/juninho-capixaba-lateral-do-red-bull-bragantino-1691089025033_v2_80x80.png"},
-          {"nome": "Hurtado", "idade": 24, "url_imagem": ""},
-          {"nome": "Cauê Nascimento", "idade": 19, "url_imagem": ""}
+          {"nome": "Hurtado", "idade": 24, "url_imagem": "https://imguol.com/c/esporte/d5/2025/03/30/andres-hurtado-lateral-do-red-bull-bragantino-1743376010964_v2_80x80.png"},
+          {"nome": "Cauê Nascimento", "idade": 19, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/5c/2026/12/07/caue-nascimento-jogador-do-red-bull-bragantino-1796695132148_v2_80x80.png"}
         ],
         "zagueiros": [
-          {"nome": "Guzmán Rodríguez", "idade": 26, "url_imagem": ""},
-          {"nome": "Eduardo Santos", "idade": 29, "url_imagem": ""},
-          {"nome": "Alix Vinicius", "idade": 27, "url_imagem": ""},
-          {"nome": "Gustavo Marques", "idade": 25, "url_imagem": ""}
+          {"nome": "Guzmán Rodríguez", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/c3/2025/03/30/guzman-rodriguez-zagueiro-do-red-bull-bragantino-1743374755265_v2_80x80.png"},
+          {"nome": "Eduardo Santos", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/26/2025/03/30/eduardo-santos-zagueiro-do-red-bull-bragantino-1743374699819_v2_80x80.png"},
+          {"nome": "Alix Vinicius", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/f1/2025/09/05/alix-vinicius-zagueiro-do-red-bull-bragantino-1757081899008_v2_80x80.png"},
+          {"nome": "Gustavo Marques", "idade": 25, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/7d/2026/11/30/gustavo-marques-jogador-do-red-bull-bragantino-1796071874254_v2_80x80.png"}
         ],
         "meio-campistas": [
-          {"nome": "Fabinho", "idade": 24, "url_imagem": ""},
-          {"nome": "Eric Ramires", "idade": 26, "url_imagem": ""},
-          {"nome": "Nacho Sosa", "idade": 23, "url_imagem": ""},
-          {"nome": "Rodriguinho", "idade": 22, "url_imagem": ""},
-          {"nome": "Gustavo Neves", "idade": 22, "url_imagem": ""},
-          {"nome": "Patrick", "idade": 22, "url_imagem": "", "obs": "Emprestado pelo Atlético Mineiro"},
-          {"nome": "Matheus Fernandes", "idade": 28, "url_imagem": ""}
+          {"nome": "Fabinho", "idade": 24, "url_imagem": "https://imguol.com/c/esporte/fd/2025/03/30/fabinho-meio-campista-do-red-bull-bragantino-1743374631350_v2_80x80.png"},
+          {"nome": "Eric Ramires", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/bf/2020/12/01/eric-ramires-volante-do-red-bull-bragantino-1606843323684_v2_80x80.png"},
+          {"nome": "Nacho Sosa", "idade": 23, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/d4/2026/12/07/nacho-sosa-jogador-do-red-bull-bragantino-1796695130321_v2_80x80.png"},
+          {"nome": "Rodriguinho", "idade": 22, "url_imagem": "https://imguol.com/c/esporte/9d/2025/06/24/rodriguinho-meio-campista-do-sao-paulo-1750767610923_v2_80x80.png"},
+          {"nome": "Gustavo Neves", "idade": 22, "url_imagem": "https://imguol.com/c/esporte/1d/2025/03/30/gustavo-neves-meio-campista-do-red-bull-bragantino-1743375333037_v2_80x80.png"},
+          {"nome": "Patrick", "idade": 22, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/2d/2026/12/07/patrick-jogador-do-red-bull-bragantino-1796695129856_v2_80x80.png", "obs": "Emprestado pelo Atlético Mineiro"},
+          {"nome": "Matheus Fernandes", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/ec/2025/03/30/matheus-fernandes-meio-campista-do-red-bull-bragantino-1743375951945_v2_80x80.png"},
+          {"nome": "Gabriel Girotto", "idade": 34, "url_imagem": "https://imguol.com/c/esporte/e6/2025/03/30/gabriel-meio-campista-do-red-bull-bragantino-1743375046313_v2_80x80.png"}
         ],
         "atacantes": [
-          {"nome": "Eduardo Sasha", "idade": 34, "url_imagem": ""},
-          {"nome": "Pitta", "idade": 27, "url_imagem": ""},
-          {"nome": "Fernando", "idade": 27, "url_imagem": ""},
-          {"nome": "Vinicinho", "idade": 22, "url_imagem": ""},
-          {"nome": "Bruno Gonçalves", "idade": 23, "url_imagem": ""},
-          {"nome": "Lucas Barbosa", "idade": 25, "url_imagem": ""},
-          {"nome": "Davi Gomes", "idade": 21, "url_imagem": ""},
-          {"nome": "Mosquera", "idade": 25, "url_imagem": ""},
-          {"nome": "Herrera", "idade": 23, "url_imagem": ""},
-          {"nome": "Wallace Yan", "idade": 21, "url_imagem": ""},
-          {"nome": "Marcelinho Braz", "idade": 22, "url_imagem": ""}
+          {"nome": "Eduardo Sasha", "idade": 34, "url_imagem": "https://imguol.com/c/esporte/dd/2025/03/30/eduardo-sasha-atacante-do-red-bull-bragantino-1743375427780_v2_80x80.png"},
+          {"nome": "Pitta", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/d1/2025/03/30/isidro-pitta-atacante-do-red-bull-bragantino-1743374958604_v2_80x80.png"},
+          {"nome": "Fernando", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/19/2025/03/30/fernando-atacante-do-red-bull-bragantino-1743375225172_v2_80x80.png"},
+          {"nome": "Vinicinho", "idade": 22, "url_imagem": "https://imguol.com/c/esporte/ad/2025/03/30/vinicinho-atacante-do-red-bull-bragantino-1743375136323_v2_80x80.png"},
+          {"nome": "Bruninho", "idade": 23, "url_imagem": "https://imguol.com/c/esporte/90/2023/08/03/bruninho-atacante-do-red-bull-bragantino-1691088040476_v2_80x80.png"},
+          {"nome": "Lucas Barbosa", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/45/2025/03/30/lucas-barbosa-atacante-do-red-bull-bragantino-1743375384023_v2_80x80.png"},
+          {"nome": "Davi Gomes", "idade": 21, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/24/2026/12/07/davi-gomes-jogador-do-red-bull-bragantino-1796695131585_v2_80x80.png"},
+          {"nome": "Mosquera", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/95/2025/03/30/mosquera-atacante-do-red-bull-bragantino-1743375715261_v2_80x80.png"},
+          {"nome": "Herrera", "idade": 23, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/e8/2026/12/07/herrera-jogador-do-red-bull-bragantino-1796695130742_v2_80x80.png"},
+          {"nome": "Wallace Yan", "idade": 21, "url_imagem": "https://imguol.com/c/esporte/8f/2025/09/08/wallace-yan-atacante-do-flamengo-1757339356911_v2_80x80.jpg"},
+          {"nome": "Marcelinho Braz", "idade": 22, "url_imagem": "https://imguol.com/c/esporte/11/2025/07/12/marcelinho-braz-atacante-do-red-bull-bragantino-1752357126056_v2_80x80.png"}
         ]
       }
     },
@@ -804,45 +797,44 @@
       "sigla": "REM",
       "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/remo.png",
       "cores": {"primaria": "#0b1f4b", "secundaria": "#ffffff"},
-      "fonte_elenco": "Wikipedia (en), atualizado em 01/12/2026",
       "elenco": {
         "goleiros": [
-          {"nome": "Alexandre", "idade": null, "url_imagem": ""},
-          {"nome": "João Victor", "idade": null, "url_imagem": ""},
-          {"nome": "Marcelo Rangel", "idade": 38, "url_imagem": ""},
-          {"nome": "Ygor Vinhas", "idade": 32, "url_imagem": ""},
-          {"nome": "Ivan", "idade": 29, "url_imagem": ""}
+          {"nome": "Alexandre", "idade": 19, "url_imagem": "https://imguol.com/c/esporte/2f/2023/04/25/alexandre-goleiro-do-remo-1682459406565_v2_80x80.jpg"},
+          {"nome": "João Victor", "idade": 21, "url_imagem": ""},
+          {"nome": "Marcelo Rangel", "idade": 38, "url_imagem": "https://imguol.com/c/esporte/09/2023/04/20/marcelo-rangel-goleiro-do-goias-1682028033512_v2_80x80.jpg"},
+          {"nome": "Ygor Vinhas", "idade": 32, "url_imagem": "https://imguol.com/c/esporte/cd/2023/02/11/ygor-vinhas-goleiro-do-agua-santa-1676123221313_v2_80x80.jpg"},
+          {"nome": "Ivan", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/44/2022/05/13/ivan-goleiro-do-corinthians-1652465027599_v2_80x80.png"}
         ],
         "laterais": [
-          {"nome": "Matheus Alexandre", "idade": 27, "url_imagem": "", "obs": "Emprestado pelo Sport"},
-          {"nome": "Marlon", "idade": 32, "url_imagem": ""},
-          {"nome": "Mayk", "idade": 27, "url_imagem": ""},
-          {"nome": "Marcelinho", "idade": 28, "url_imagem": ""},
-          {"nome": "João Lucas", "idade": 28, "url_imagem": "", "obs": "Emprestado pelo Grêmio"}
+          {"nome": "Matheus Alexandre", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/29/2025/03/26/matheus-alexandre-lateral-do-sport-1743011668738_v2_80x80.jpg", "obs": "Emprestado pelo Sport"},
+          {"nome": "Marlon", "idade": 32, "url_imagem": "https://imguol.com/c/esporte/f2/2025/01/28/marlon-lateral-do-america-mg-1738096651953_v2_80x80.jpg"},
+          {"nome": "Mayk", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/64/2025/05/09/mayk-lateral-do-gremio-1746793024359_v2_80x80.jpg"},
+          {"nome": "Marcelinho", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/52/2024/06/25/marcelinho-lateral-da-chapecoense-1719316274869_v2_80x80.jpg"},
+          {"nome": "João Lucas", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/56/2025/05/09/joao-lucas-lateral-do-gremio-1746792834477_v2_80x80.jpg", "obs": "Emprestado pelo Grêmio"}
         ],
         "zagueiros": [
-          {"nome": "Matheus Felipe", "idade": 28, "url_imagem": ""},
+          {"nome": "Matheus Felipe", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/f0/2024/07/01/matheus-felipe-zagueiro-do-ceara-1719864146837_v2_80x80.png"},
           {"nome": "Léo Andrade", "idade": 28, "url_imagem": ""},
-          {"nome": "Marllon", "idade": 34, "url_imagem": ""},
+          {"nome": "Marllon", "idade": 34, "url_imagem": "https://imguol.com/c/esporte/29/2025/05/12/marllon-zagueiro-do-ceara-1747053399326_v2_80x80.jpg"},
           {"nome": "Tchamba", "idade": 28, "url_imagem": ""},
-          {"nome": "Zé Ivaldo", "idade": 29, "url_imagem": "", "obs": "Emprestado pelo Santos"}
+          {"nome": "Zé Ivaldo", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/cf/2025/05/10/ze-ivaldo-zagueiro-do-santos-1746899617891_v2_80x80.png", "obs": "Emprestado pelo Santos"}
         ],
         "meio-campistas": [
-          {"nome": "Patrick", "idade": 34, "url_imagem": "", "obs": "Emprestado pelo Santos"},
+          {"nome": "Patrick", "idade": 34, "url_imagem": "https://imguol.com/c/esporte/17/2024/04/19/patrick-meio-campista-do-santos-1713553793024_v2_80x80.jpg", "obs": "Emprestado pelo Santos"},
           {"nome": "Picco", "idade": 28, "url_imagem": ""},
-          {"nome": "Vitor Bueno", "idade": 32, "url_imagem": ""},
-          {"nome": "David Braga", "idade": 24, "url_imagem": ""},
-          {"nome": "Zé Welison", "idade": 31, "url_imagem": ""},
-          {"nome": "Edson Fernando", "idade": 28, "url_imagem": "", "obs": "Emprestado pelo Karpaty Lviv"},
-          {"nome": "Zé Ricardo", "idade": 27, "url_imagem": ""}
+          {"nome": "Vitor Bueno", "idade": 32, "url_imagem": "https://imguol.com/c/esporte/55/2023/04/17/vitor-bueno-meio-campista-do-athletico-1681766521722_v2_80x80.jpg"},
+          {"nome": "David Braga", "idade": 24, "url_imagem": "https://imguol.com/c/esporte/5f/2025/01/21/david-braga-meia-do-athletic-1737497363674_v2_80x80.jpg"},
+          {"nome": "Zé Welison", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/c9/2025/05/11/ze-welison-meio-campista-do-fortaleza-1746986447669_v2_80x80.png"},
+          {"nome": "Edson Fernando", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/8f/2022/04/24/edson-fernando-meio-campista-do-atletico-go-1650802963277_v2_80x80.jpg", "obs": "Emprestado pelo Karpaty Lviv"},
+          {"nome": "Zé Ricardo", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/dd/2023/04/20/ze-ricardo-volante-do-goias-1682028972190_v2_80x80.jpg"}
         ],
         "atacantes": [
-          {"nome": "Jajá", "idade": 28, "url_imagem": ""},
-          {"nome": "Gabriel Poveda", "idade": 28, "url_imagem": "", "obs": "Emprestado pelo Primavera"},
-          {"nome": "Gabriel Taliari", "idade": 29, "url_imagem": ""},
-          {"nome": "Galeano", "idade": 26, "url_imagem": ""},
-          {"nome": "Yago Pikachu", "idade": 34, "url_imagem": ""},
-          {"nome": "Eduardo Melo", "idade": 25, "url_imagem": ""},
+          {"nome": "Jajá", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/1d/2025/01/22/jaja-atacante-da-portuguesa-1737546903489_v2_80x80.jpg"},
+          {"nome": "Gabriel Poveda", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/70/2025/04/25/gabriel-poveda-atacante-do-vila-nova-1745604491961_v2_80x80.jpg", "obs": "Emprestado pelo Primavera"},
+          {"nome": "Gabriel Taliari", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/f4/2025/01/24/gabriel-taliari-atacante-do-juventude-1737759935036_v2_80x80.png"},
+          {"nome": "Galeano", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/8c/2025/05/12/galeano-atacante-d-ceara-1747055343435_v2_80x80.jpg"},
+          {"nome": "Yago Pikachu", "idade": 34, "url_imagem": "https://imguol.com/c/esporte/9f/2025/05/11/yago-pikachu-atacante-do-fortaleza-1746989925694_v2_80x80.png"},
+          {"nome": "Eduardo Melo", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/e5/2024/04/10/eduardo-melo-atacante-do-criciuma-1712773226087_v2_80x80.jpg"},
           {"nome": "Tico", "idade": 20, "url_imagem": ""}
         ]
       }
@@ -853,54 +845,53 @@
       "sigla": "SAN",
       "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/santos.png",
       "cores": {"primaria": "#000000", "secundaria": "#ffffff"},
-      "fonte_elenco": "Wikipedia (en), atualizado em 22/09/2026",
       "elenco": {
         "goleiros": [
-          {"nome": "Diógenes", "idade": 25, "url_imagem": ""},
-          {"nome": "João Paulo", "idade": 31, "url_imagem": ""},
-          {"nome": "Rodrigo Falcão", "idade": 21, "url_imagem": ""},
-          {"nome": "Gabriel Brazão", "idade": 26, "url_imagem": ""},
-          {"nome": "João Pedro", "idade": 18, "url_imagem": ""}
+          {"nome": "Diógenes", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/69/2025/05/10/diogenes-goleiro-do-santos-1746899525542_v2_80x80.png"},
+          {"nome": "João Paulo", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/94/2025/05/10/joao-paulo-goleiro-do-santos-1746899355650_v2_80x80.png"},
+          {"nome": "Rodrigo Falcão", "idade": 21, "url_imagem": "https://imguol.com/c/esporte/1d/2023/12/19/rodrigo-falcao-goleiro-do-santos-1703010169616_v2_80x80.jpg"},
+          {"nome": "Gabriel Brazão", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/18/2025/05/10/gabriel-brazao-goleiro-do-santos-1746899466885_v2_80x80.png"},
+          {"nome": "João Pedro", "idade": 18, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/32/2026/12/07/joao-pedro-jogador-do-santos-1796684074847_v2_80x80.png"}
         ],
         "laterais": [
-          {"nome": "Vinicius Lira", "idade": 19, "url_imagem": ""},
-          {"nome": "Igor Vinícius", "idade": 29, "url_imagem": ""},
-          {"nome": "Rodinei", "idade": 34, "url_imagem": ""},
-          {"nome": "Gabriel Menino", "idade": 26, "url_imagem": "", "obs": "Emprestado pelo Atlético Mineiro"},
-          {"nome": "Davizinho", "idade": 18, "url_imagem": ""},
-          {"nome": "Escobar", "idade": 29, "url_imagem": ""},
-          {"nome": "Rafael Gonzaga", "idade": 18, "url_imagem": ""}
+          {"nome": "Vinicius Lira", "idade": 19, "url_imagem": "https://imguol.com/c/esporte/30/2025/04/04/vinicius-lira-lateral-do-santos-1743785274671_v2_80x80.png"},
+          {"nome": "Igor Vinícius", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/30/2025/08/17/igor-vinicius-lateral-do-santos-1755467443584_v2_80x80.png"},
+          {"nome": "Rodinei", "idade": 34, "url_imagem": "https://imguol.com/c/esporte/49/2025/09/19/rodinei-defensor-do-olympiacos-1758287453818_v2_80x80.png"},
+          {"nome": "Gabriel Menino", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/c7/2026/01/14/gabriel-menino-posa-com-a-camisa-do-santos-1768415118970_v2_80x80.jpg", "obs": "Emprestado pelo Atlético Mineiro"},
+          {"nome": "Davizinho", "idade": 18, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/51/2026/12/07/davizinho-jogador-do-santos-1796684075194_v2_80x80.png"},
+          {"nome": "Escobar", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/46/2025/05/10/gonzalo-escobar-lateral-do-santos-1746905998365_v2_80x80.png"},
+          {"nome": "Rafael Gonzaga", "idade": 18, "url_imagem": "https://imguol.com/c/esporte/dc/2025/01/19/rafael-gonzaga-jogador-do-santos-1737289843642_v2_80x80.png"}
         ],
         "zagueiros": [
-          {"nome": "Lucas Veríssimo", "idade": 31, "url_imagem": ""},
-          {"nome": "Luan Peres", "idade": 32, "url_imagem": ""},
-          {"nome": "João Ananias", "idade": 19, "url_imagem": ""},
-          {"nome": "João Alencar", "idade": 19, "url_imagem": ""}
+          {"nome": "Lucas Veríssimo", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/0a/2023/07/28/lucas-verissimo-zagueiro-do-corinthians-1690573340597_v2_80x80.png"},
+          {"nome": "Luan Peres", "idade": 32, "url_imagem": "https://imguol.com/c/esporte/ad/2025/05/10/luan-peres-zagueiro-do-santos-1746899785053_v2_80x80.png"},
+          {"nome": "João Ananias", "idade": 19, "url_imagem": "https://imguol.com/c/esporte/ec/2025/01/19/joao-ananias-jogador-do-santos-1737290259366_v2_80x80.png"},
+          {"nome": "João Alencar", "idade": 19, "url_imagem": "https://imguol.com/c/esporte/1c/2025/01/19/joao-alencar-jogador-do-santos-1737290213847_v2_80x80.png"}
         ],
         "meio-campistas": [
-          {"nome": "João Schmidt", "idade": 33, "url_imagem": ""},
-          {"nome": "Arthur", "idade": 30, "url_imagem": ""},
-          {"nome": "Gabriel Bontempo", "idade": 21, "url_imagem": ""},
-          {"nome": "Neymar", "idade": 34, "url_imagem": ""},
-          {"nome": "Philippe Coutinho", "idade": 34, "url_imagem": ""},
-          {"nome": "Willian Arão", "idade": 34, "url_imagem": ""},
-          {"nome": "Pepê Fermino", "idade": 19, "url_imagem": ""},
-          {"nome": "Oliva", "idade": 30, "url_imagem": ""},
-          {"nome": "Terceros", "idade": 22, "url_imagem": ""},
-          {"nome": "Rollheiser", "idade": 26, "url_imagem": ""},
-          {"nome": "Lima", "idade": 30, "url_imagem": "", "obs": "Emprestado pelo Fluminense"},
-          {"nome": "Gustavo Henrique", "idade": 21, "url_imagem": ""},
-          {"nome": "Samuel Pierri", "idade": 18, "url_imagem": ""}
+          {"nome": "João Schmidt", "idade": 33, "url_imagem": "https://imguol.com/c/esporte/c6/2025/05/10/joao-schmidt-volante-do-santos-1746904158302_v2_80x80.png"},
+          {"nome": "Arthur", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/47/2024/11/30/arthur-melo-meio-campista-da-juventus-1732991582460_v2_80x80.png"},
+          {"nome": "Gabriel Bontempo", "idade": 21, "url_imagem": "https://imguol.com/c/esporte/3b/2025/05/10/gabriel-bontempo-meia-do-santos-1746903997980_v2_80x80.png"},
+          {"nome": "Neymar", "idade": 34, "url_imagem": "https://imguol.com/c/esporte/04/2025/02/03/neymar-atacante-do-santos-1738617585108_v2_80x80.jpg"},
+          {"nome": "Philippe Coutinho", "idade": 34, "url_imagem": "https://imguol.com/c/esporte/21/2024/08/03/philippe-coutinho-meia-do-vasco-1722686299063_v2_80x80.png"},
+          {"nome": "Willian Arão", "idade": 34, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/7d/2026/11/30/willian-arao-jogador-do-santos-1796072638843_v2_80x80.png"},
+          {"nome": "Pepê Fermino", "idade": 19, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/57/2026/12/07/pepe-fermino-jogador-do-santos-1796684074048_v2_80x80.png"},
+          {"nome": "Oliva", "idade": 30, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/46/2026/12/07/oliva-jogador-do-santos-1796684074439_v2_80x80.png"},
+          {"nome": "Miguelito", "idade": 22, "url_imagem": "https://imguol.com/c/esporte/55/2023/04/20/miguelito-meia-do-santos-1682018054653_v2_80x80.png"},
+          {"nome": "Rollheiser", "idade": 26, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/c2/2026/12/07/rollheiser-jogador-do-santos-1796684073732_v2_80x80.png"},
+          {"nome": "Lima", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/cb/2024/04/16/lima-meio-campista-do-fluminense-1713268374124_v2_80x80.png", "obs": "Emprestado pelo Fluminense"},
+          {"nome": "Gustavo Henrique", "idade": 21, "url_imagem": "https://imguol.com/c/esporte/34/2025/04/04/gustavo-henrique-meio-campista-do-santos-1743787837942_v2_80x80.png"},
+          {"nome": "Samuel Pierri", "idade": 18, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/57/2026/12/07/samuel-pierri-jogador-do-santos-1796684082875_v2_80x80.png"}
         ],
         "atacantes": [
-          {"nome": "Everton Cebolinha", "idade": 30, "url_imagem": ""},
+          {"nome": "Everton Cebolinha", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/73/2026/02/11/everton-cebolinha-em-acao-durante-jogo-entre-vitoria-e-flamengo-pelo-brasileirao-1770814238701_v2_80x80.jpg"},
           {"nome": "Gabigol", "idade": 30, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/7d/2026/11/16/gabigol-atacante-do-santos-1794866655345_v2_80x80.png", "obs": "Emprestado pelo Cruzeiro"},
-          {"nome": "Thaciano", "idade": 31, "url_imagem": ""},
-          {"nome": "Caballero", "idade": 25, "url_imagem": ""},
-          {"nome": "Moisés", "idade": 30, "url_imagem": ""},
-          {"nome": "Barreal", "idade": 26, "url_imagem": ""},
-          {"nome": "Rony", "idade": 31, "url_imagem": ""},
-          {"nome": "Nadson", "idade": 17, "url_imagem": ""}
+          {"nome": "Thaciano", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/70/2025/05/10/thaciano-meia-do-santos-1746903748914_v2_80x80.png"},
+          {"nome": "Caballero", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/5b/2025/08/17/gustavo-caballero-atacante-do-santos-1755467291223_v2_80x80.png"},
+          {"nome": "Moisés", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/19/2026/02/11/moises-atacante-do-santos-1770841720608_v2_80x80.jpg"},
+          {"nome": "Barreal", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/d2/2025/05/10/alvaro-barreal-atacante-do-santos-1746905101519_v2_80x80.png"},
+          {"nome": "Rony", "idade": 31, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/d4/2026/03/24/rony-jogador-do-santos-1774385628439_v2_80x80.png"},
+          {"nome": "Nadson", "idade": 17, "url_imagem": "https://imguol.com/c/esporte/68/2025/01/19/nadson-jogador-do-santos-1737290307740_v2_80x80.png"}
         ]
       }
     },
@@ -910,55 +901,54 @@
       "sigla": "SAO",
       "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/sao-paulo.png",
       "cores": {"primaria": "#d90000", "secundaria": "#000000"},
-      "fonte_elenco": "Wikipedia (en), atualizado em 17/09/2026",
       "elenco": {
         "goleiros": [
-          {"nome": "Rafael", "idade": 37, "url_imagem": ""},
-          {"nome": "Coronel", "idade": 29, "url_imagem": ""},
-          {"nome": "João Pedro", "idade": null, "url_imagem": ""},
-          {"nome": "Young", "idade": 24, "url_imagem": ""},
-          {"nome": "Felipe Preis", "idade": null, "url_imagem": ""}
+          {"nome": "Rafael", "idade": 37, "url_imagem": "https://imguol.com/c/esporte/e4/2025/06/24/rafael-goleiro-do-sao-paulo-1750767891423_v2_80x80.png"},
+          {"nome": "Coronel", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/55/2026/01/03/carlos-coronel-foi-anunciado-como-reforco-do-sao-paulo-1767466065973_v2_80x80.jpg"},
+          {"nome": "João Pedro", "idade": 20, "url_imagem": "https://imguol.com/c/esporte/c5/2024/12/27/joao-pedro-goleiro-do-sao-paulo-1735336858538_v2_80x80.png"},
+          {"nome": "Young", "idade": 24, "url_imagem": "https://imguol.com/c/esporte/28/2025/06/24/young-goleiro-do-sao-paulo-1750768471188_v2_80x80.png"},
+          {"nome": "Felipe Preis", "idade": 21, "url_imagem": "https://imguol.com/c/esporte/12/2023/12/29/felipe-preis-goleiro-do-sao-paulo-1703871211813_v2_80x80.jpg"}
         ],
         "laterais": [
-          {"nome": "Iago Borduchi", "idade": 29, "url_imagem": "", "obs": "Emprestado pelo Bahia"},
-          {"nome": "Enzo Díaz", "idade": 30, "url_imagem": ""},
-          {"nome": "Wendell", "idade": 33, "url_imagem": ""},
-          {"nome": "Lucas Ramon", "idade": 32, "url_imagem": ""},
-          {"nome": "Buta", "idade": 29, "url_imagem": ""},
-          {"nome": "Cédric", "idade": 35, "url_imagem": ""},
-          {"nome": "Pedro Lima", "idade": 20, "url_imagem": "", "obs": "Emprestado pelo Wolverhampton Wanderers"},
-          {"nome": "Nicolas", "idade": 19, "url_imagem": ""}
+          {"nome": "Iago Borduchi", "idade": 29, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/20/2026/12/04/iago-borduchi-jogador-do-sao-paulo-1796436523514_v2_80x80.png", "obs": "Emprestado pelo Bahia"},
+          {"nome": "Enzo Díaz", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/c7/2025/03/23/enzo-diaz-lateral-do-sao-paulo-1742755137063_v2_80x80.png"},
+          {"nome": "Wendell", "idade": 33, "url_imagem": "https://imguol.com/c/esporte/0f/2025/06/24/wendell-lateral-do-sao-paulo-1750767763300_v2_80x80.png"},
+          {"nome": "Lucas Ramon", "idade": 32, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/61/2026/12/04/lucas-ramon-jogador-do-sao-paulo-1796436522317_v2_80x80.png"},
+          {"nome": "Buta", "idade": 29, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/2b/2026/12/04/buta-jogador-do-sao-paulo-1796436527095_v2_80x80.png"},
+          {"nome": "Cédric", "idade": 35, "url_imagem": "https://imguol.com/c/esporte/f9/2025/03/23/cedric-lateral-do-sao-paulo-1742754523250_v2_80x80.png"},
+          {"nome": "Pedro Lima", "idade": 20, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/70/2026/12/04/pedro-lima-jogador-do-sao-paulo-1796436519926_v2_80x80.png", "obs": "Emprestado pelo Wolverhampton Wanderers"},
+          {"nome": "Nicolas", "idade": 19, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/99/2026/12/04/nicolas-jogador-do-sao-paulo-1796436521089_v2_80x80.png"}
         ],
         "zagueiros": [
           {"nome": "Rafael Tolói", "idade": 36, "url_imagem": ""},
-          {"nome": "Arboleda", "idade": 35, "url_imagem": ""},
-          {"nome": "Duarte", "idade": 31, "url_imagem": ""},
-          {"nome": "Sabino", "idade": 30, "url_imagem": ""},
-          {"nome": "Isac", "idade": 20, "url_imagem": ""},
-          {"nome": "Luis Osorio", "idade": 20, "url_imagem": ""}
+          {"nome": "Arboleda", "idade": 35, "url_imagem": "https://imguol.com/c/esporte/a9/2025/06/24/arboleda-zagueiro-do-sao-paulo-1750767335825_v2_80x80.png"},
+          {"nome": "Domingos Duarte", "idade": 31, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/d4/2026/12/04/domingos-duarte-jogador-do-sao-paulo-1796436524660_v2_80x80.png"},
+          {"nome": "Sabino", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/71/2026/02/28/sabino-zagueiro-do-sao-paulo-1772324132706_v2_80x80.jpg"},
+          {"nome": "Isac", "idade": 20, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/cd/2026/12/04/isac-jogador-do-sao-paulo-1796436522959_v2_80x80.png"},
+          {"nome": "Luis Osorio", "idade": 20, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/fd/2026/12/04/osorio-jogador-do-sao-paulo-1796436520537_v2_80x80.png"}
         ],
         "meio-campistas": [
-          {"nome": "Lucas Moura", "idade": 34, "url_imagem": ""},
-          {"nome": "Marcos Antônio", "idade": 26, "url_imagem": ""},
-          {"nome": "Bobadilla", "idade": 25, "url_imagem": ""},
-          {"nome": "Newton", "idade": 26, "url_imagem": ""},
-          {"nome": "Pablo Maia", "idade": 24, "url_imagem": ""},
-          {"nome": "Pedro Ferreira", "idade": 19, "url_imagem": ""},
-          {"nome": "Djhordney", "idade": 19, "url_imagem": ""},
-          {"nome": "Cauly", "idade": 31, "url_imagem": "", "obs": "Emprestado pelo Bahia"},
-          {"nome": "Danielzinho", "idade": 32, "url_imagem": ""}
+          {"nome": "Lucas Moura", "idade": 34, "url_imagem": "https://imguol.com/c/esporte/60/2025/06/24/lucas-moura-atacante-do-sao-paulo-1750767257333_v2_80x80.png"},
+          {"nome": "Marcos Antônio", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/5a/2025/06/24/marcos-antonio-meio-campista-do-sao-paulo-1750767698345_v2_80x80.png"},
+          {"nome": "Bobadilla", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/d0/2025/06/24/bobadilla-meio-campista-do-sao-paulo-1750767956707_v2_80x80.png"},
+          {"nome": "Newton", "idade": 26, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/d8/2026/11/30/newton-jogador-do-sao-paulo-1796071187093_v2_80x80.png"},
+          {"nome": "Pablo Maia", "idade": 24, "url_imagem": "https://imguol.com/c/esporte/43/2025/06/24/pablo-maia-meio-campista-do-sao-paulo-1750768093756_v2_80x80.png"},
+          {"nome": "Pedro Ferreira", "idade": 19, "url_imagem": "https://imguol.com/c/esporte/19/2024/12/31/pedro-ferreira-meia-do-sao-paulo-1735676305810_v2_80x80.png"},
+          {"nome": "Djhordney", "idade": 19, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/50/2026/12/04/djhordney-jogador-do-sao-paulo-1796436525261_v2_80x80.png"},
+          {"nome": "Cauly", "idade": 31, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/62/2026/12/04/cauly-jogador-do-sao-paulo-1796436526435_v2_80x80.png", "obs": "Emprestado pelo Bahia"},
+          {"nome": "Danielzinho", "idade": 32, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/17/2026/12/04/danielzinho-jogador-do-sao-paulo-1796436525858_v2_80x80.png"}
         ],
         "atacantes": [
-          {"nome": "Calleri", "idade": 33, "url_imagem": ""},
+          {"nome": "Calleri", "idade": 33, "url_imagem": "https://imguol.com/c/esporte/06/2025/06/24/calleri-atacante-do-sao-paulo-1750767482504_v2_80x80.png"},
           {"nome": "Luciano", "idade": 33, "url_imagem": "https://imguol.com/c/esporte/8c/2025/06/24/luciano-atacante-do-sao-paulo-1750767446335_v2_80x80.png"},
-          {"nome": "Ferreira", "idade": 28, "url_imagem": ""},
-          {"nome": "André Silva", "idade": 29, "url_imagem": ""},
-          {"nome": "Victor Sá", "idade": 32, "url_imagem": ""},
-          {"nome": "Tetê", "idade": 19, "url_imagem": ""},
-          {"nome": "Artur", "idade": 28, "url_imagem": "", "obs": "Emprestado pelo Botafogo"},
-          {"nome": "Gustavo Santana", "idade": 21, "url_imagem": ""},
-          {"nome": "Lucca Marques", "idade": 19, "url_imagem": ""},
-          {"nome": "Ryan Francisco", "idade": 20, "url_imagem": ""}
+          {"nome": "Ferreira", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/36/2024/02/06/ferreira-atacante-do-sao-paulo-1707221269169_v2_80x80.png"},
+          {"nome": "André Silva", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/25/2025/03/23/andre-silva-atacante-do-sao-paulo-1742754983960_v2_80x80.png"},
+          {"nome": "Victor Sá", "idade": 32, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/91/2026/12/04/victor-sa-jogador-do-sao-paulo-1796436519282_v2_80x80.png"},
+          {"nome": "Tetê", "idade": 19, "url_imagem": "https://imguol.com/c/esporte/ca/2025/01/01/tete-atacante-do-sao-paulo-1735766124007_v2_80x80.png"},
+          {"nome": "Artur", "idade": 28, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/0a/2026/12/04/artur-jogador-do-sao-paulo-1796436527708_v2_80x80.png", "obs": "Emprestado pelo Botafogo"},
+          {"nome": "Gustavo Santana", "idade": 21, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/29/2026/12/04/gustavo-santana-jogador-do-sao-paulo-1796436524061_v2_80x80.png"},
+          {"nome": "Lucca Marques", "idade": 19, "url_imagem": "https://imguol.com/c/esporte/88/2025/01/01/lucca-atacante-do-sao-paulo-1735766096294_v2_80x80.png"},
+          {"nome": "Ryan Francisco", "idade": 20, "url_imagem": "https://imguol.com/c/esporte/93/2025/06/24/ryan-francisco-atacante-do-sao-paulo-1750768508193_v2_80x80.png"}
         ]
       }
     },
@@ -968,50 +958,50 @@
       "sigla": "VAS",
       "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/vasco.png",
       "cores": {"primaria": "#000000", "secundaria": "#ffffff"},
-      "fonte_elenco": "Wikipedia (en), atualizado em 20/11/2026",
       "elenco": {
         "goleiros": [
-          {"nome": "Léo Jardim", "idade": 31, "url_imagem": ""},
-          {"nome": "Daniel Fuzato", "idade": 29, "url_imagem": ""},
-          {"nome": "Pablo", "idade": null, "url_imagem": ""}
+          {"nome": "Léo Jardim", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/ef/2025/08/18/leo-jardim-goleiro-do-vasco-1755559193271_v2_80x80.png"},
+          {"nome": "Daniel Fuzato", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/1c/2025/08/18/daniel-fuzato-goleiro-do-vasco-1755559140945_v2_80x80.png"},
+          {"nome": "Pablo", "idade": 23, "url_imagem": "https://imguol.com/c/esporte/2b/2025/08/18/pablo-goleiro-do-vasco-1755558965794_v2_80x80.png"}
         ],
         "laterais": [
           {"nome": "Puma Rodríguez", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/3b/2025/08/18/pumita-lateral-do-vasco-1755559592778_v2_80x80.png"},
-          {"nome": "Lucas Piton", "idade": 26, "url_imagem": ""},
-          {"nome": "Paulinho", "idade": 22, "url_imagem": ""},
-          {"nome": "João Vitor", "idade": 21, "url_imagem": ""},
-          {"nome": "Cuiabano", "idade": 23, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/7f/2026/11/16/cuiabano-lateral-do-vasco-1794865479041_v2_80x80.png", "obs": "Emprestado pelo Nottingham Forest</small>"},
-          {"nome": "Paulo Henrique", "idade": 30, "url_imagem": ""}
+          {"nome": "Lucas Piton", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/96/2025/08/18/lucas-piton-lateral-do-vasco-1755559877796_v2_80x80.png"},
+          {"nome": "Paulinho", "idade": 22, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/b6/2026/12/04/paulinho-jogador-do-vasco-1796434448793_v2_80x80.png"},
+          {"nome": "João Vitor", "idade": 21, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/36/2026/12/04/joao-vitor-jogador-do-vasco-1796434451201_v2_80x80.png"},
+          {"nome": "Cuiabano", "idade": 23, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/7f/2026/11/16/cuiabano-lateral-do-vasco-1794865479041_v2_80x80.png", "obs": "Emprestado pelo Nottingham Forest"},
+          {"nome": "Paulo Henrique", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/0b/2025/08/18/paulo-henrique-lateral-do-vasco-1755559533728_v2_80x80.png"}
         ],
         "zagueiros": [
-          {"nome": "Saldivia", "idade": 24, "url_imagem": ""},
-          {"nome": "Robert Renan", "idade": 23, "url_imagem": "https://imguol.com/c/esporte/15/2025/09/05/robert-renan-zagueiro-do-vasco-1757091139831_v2_80x80.png", "obs": "Emprestado pelo Zenit</small>"},
-          {"nome": "Lucas Freitas", "idade": 25, "url_imagem": ""},
-          {"nome": "Cuesta", "idade": 27, "url_imagem": "", "obs": "Emprestado pelo Galatasaray</small>"},
-          {"nome": "Gabriel Pereira", "idade": 26, "url_imagem": "", "obs": "Emprestado pelo Copenhagen</small>"}
+          {"nome": "Saldivia", "idade": 24, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/d9/2026/12/04/saldivia-jogador-do-vasco-1796434446596_v2_80x80.png"},
+          {"nome": "Robert Renan", "idade": 23, "url_imagem": "https://imguol.com/c/esporte/15/2025/09/05/robert-renan-zagueiro-do-vasco-1757091139831_v2_80x80.png", "obs": "Emprestado pelo Zenit"},
+          {"nome": "Lucas Freitas", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/b3/2025/03/29/lucas-freitas-zagueiro-do-vasco-1743266617847_v2_80x80.png"},
+          {"nome": "Cuesta", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/0a/2025/09/05/carlos-cuesta-zagueiro-do-vasco-1757091098222_v2_80x80.png", "obs": "Emprestado pelo Galatasaray"},
+          {"nome": "Gabriel Pereira", "idade": 26, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/f9/2026/12/04/gabriel-pereira-jogador-do-vasco-1796434452017_v2_80x80.png", "obs": "Emprestado pelo Copenhagen"},
+          {"nome": "Walace Fernandes", "idade": 21, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/5a/2026/12/08/walace-fernandes-zagueiro-do-vasco-1796699468037_v2_80x80.png"}
         ],
         "meio-campistas": [
-          {"nome": "Tchê Tchê", "idade": 34, "url_imagem": ""},
-          {"nome": "Sosa", "idade": 27, "url_imagem": ""},
-          {"nome": "Jair", "idade": 32, "url_imagem": ""},
-          {"nome": "Rojas", "idade": 24, "url_imagem": "", "obs": "Emprestado pelo Monterrey</small>"},
-          {"nome": "Lescano", "idade": 25, "url_imagem": ""},
+          {"nome": "Tchê Tchê", "idade": 34, "url_imagem": "https://imguol.com/c/esporte/5d/2025/08/18/tche-tche-volante-do-vasco-1755560130829_v2_80x80.png"},
+          {"nome": "Sosa", "idade": 27, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/ca/2026/11/30/sosa-jogador-do-vasco-1796074660008_v2_80x80.png"},
+          {"nome": "Jair", "idade": 32, "url_imagem": "https://imguol.com/c/esporte/24/2025/08/18/jair-volante-do-vasco-1755560161898_v2_80x80.png"},
+          {"nome": "Rojas", "idade": 24, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/81/2026/12/04/rojas-jogador-do-vasco-1796434447179_v2_80x80.png", "obs": "Emprestado pelo Monterrey"},
+          {"nome": "Lescano", "idade": 25, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/e4/2026/11/30/lescano-jogador-do-vasco-1796075058045_v2_80x80.png"},
           {"nome": "Thiago Mendes", "idade": 34, "url_imagem": "https://imguol.com/c/esporte/22/2025/08/18/thiago-mendes-volante-do-vasco-1755560224364_v2_80x80.png"},
-          {"nome": "Ramon Rique", "idade": 19, "url_imagem": ""},
-          {"nome": "Mateus Carvalho", "idade": 24, "url_imagem": ""},
-          {"nome": "Cauan Barros", "idade": 22, "url_imagem": ""}
+          {"nome": "Ramon Rique", "idade": 19, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/bf/2026/12/04/ramon-rique-jogador-do-vasco-1796434447762_v2_80x80.png"},
+          {"nome": "Mateus Carvalho", "idade": 24, "url_imagem": "https://imguol.com/c/esporte/e6/2025/08/18/mateus-carvalho-volante-do-vasco-1755560011934_v2_80x80.png"},
+          {"nome": "Cauan Barros", "idade": 22, "url_imagem": "https://imguol.com/c/esporte/39/2025/08/18/cauan-barros-volante-do-vasco-1755560189678_v2_80x80.png"}
         ],
         "atacantes": [
-          {"nome": "David", "idade": 31, "url_imagem": ""},
-          {"nome": "Colidio", "idade": 26, "url_imagem": ""},
-          {"nome": "Andrés Gómez", "idade": 24, "url_imagem": ""},
-          {"nome": "Nuno Moreira", "idade": 27, "url_imagem": ""},
-          {"nome": "Hinestroza", "idade": 24, "url_imagem": ""},
-          {"nome": "Bruno Duarte", "idade": 30, "url_imagem": ""},
-          {"nome": "Brenner", "idade": 26, "url_imagem": ""},
-          {"nome": "Adson", "idade": 26, "url_imagem": ""},
-          {"nome": "Loide Augusto", "idade": 26, "url_imagem": ""},
-          {"nome": "Spinelli", "idade": 29, "url_imagem": ""}
+          {"nome": "David", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/d7/2025/08/18/david-atacante-do-vasco-1755560505241_v2_80x80.png"},
+          {"nome": "Colidio", "idade": 26, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/32/2026/12/04/colidio-jogador-do-vasco-1796434453132_v2_80x80.png"},
+          {"nome": "Andrés Gómez", "idade": 24, "url_imagem": "https://imguol.com/c/esporte/55/2025/09/05/andres-gomez-atacante-do-vasco-1757091242826_v2_80x80.png"},
+          {"nome": "Nuno Moreira", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/a7/2025/08/18/nuno-moreira-atacante-do-vasco-1755560602443_v2_80x80.png"},
+          {"nome": "Hinestroza", "idade": 24, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/c0/2026/12/04/marino-jogador-do-vasco-1796434450329_v2_80x80.png"},
+          {"nome": "Bruno Duarte", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/77/2026/09/19/bruno-duarte-comemora-gol-marcado-pelo-vasco-contra-o-coritiba-pelo-brasileirao-1789866083313_v2_80x80.jpg"},
+          {"nome": "Brenner", "idade": 26, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/47/2026/12/04/brenner-jogador-do-vasco-1796434455124_v2_80x80.png"},
+          {"nome": "Adson", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/10/2025/08/18/adson-atacante-do-vasco-1755560472851_v2_80x80.png"},
+          {"nome": "Loide Augusto", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/84/2025/08/18/loide-augusto-atacante-do-vasco-1755560537163_v2_80x80.png"},
+          {"nome": "Spinelli", "idade": 29, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/8e/2026/12/04/spinelli-jogador-do-vasco-1796434445973_v2_80x80.png"}
         ]
       }
     },
@@ -1021,54 +1011,54 @@
       "sigla": "VIT",
       "url_escudo": "https://e.imguol.com/futebol/brasoes/100x100/vitoria.png",
       "cores": {"primaria": "#e2001a", "secundaria": "#000000"},
-      "fonte_elenco": "Wikipedia (en), atualizado em 30/11/2026",
       "elenco": {
         "goleiros": [
-          {"nome": "Lucas Arcanjo", "idade": 28, "url_imagem": ""},
-          {"nome": "Fintelman", "idade": null, "url_imagem": ""},
-          {"nome": "Yuri Sena", "idade": 25, "url_imagem": ""}
+          {"nome": "Lucas Arcanjo", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/78/2024/07/02/lucas-arcanjo-goleiro-do-vitoria-1719956045520_v2_80x80.png"},
+          {"nome": "Fintelman", "idade": 25, "url_imagem": ""},
+          {"nome": "Yuri Sena", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/82/2020/12/09/yuri-goleiro-do-vitoria-1607519375759_v2_80x80.jpg"}
         ],
         "laterais": [
-          {"nome": "Brítez", "idade": 34, "url_imagem": ""},
-          {"nome": "Ramon", "idade": 25, "url_imagem": "", "obs": "Emprestado pelo Internacional"},
-          {"nome": "Luan Cândido", "idade": 25, "url_imagem": "", "obs": "Emprestado pelo Red Bull Bragantino"},
-          {"nome": "Nathan Mendes", "idade": 24, "url_imagem": "", "obs": "Emprestado pelo Red Bull Bragantino"},
-          {"nome": "Fabiano", "idade": 26, "url_imagem": "", "obs": "Emprestado pelo Moreirense"},
-          {"nome": "Jamerson", "idade": 28, "url_imagem": "", "obs": "Emprestado pelo Coritiba"},
-          {"nome": "Mateus Silva", "idade": 28, "url_imagem": ""}
+          {"nome": "Brítez", "idade": 34, "url_imagem": "https://imguol.com/c/esporte/ca/2025/03/26/emanuel-britez-defensor-do-fortaleza-1743017267031_v2_80x80.png"},
+          {"nome": "Ramon", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/23/2025/08/08/ramon-lateral-do-vitoria-1754700508708_v2_80x80.jpg", "obs": "Emprestado pelo Internacional"},
+          {"nome": "Luan Cândido", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/c3/2025/09/05/luan-candido-lateral-do-sport-1757090939902_v2_80x80.jpg", "obs": "Emprestado pelo Red Bull Bragantino"},
+          {"nome": "Nathan Mendes", "idade": 24, "url_imagem": "https://imguol.com/c/esporte/06/2025/03/30/nathan-mendes-lateral-do-red-bull-bragantino-1743376226098_v2_80x80.png", "obs": "Emprestado pelo Red Bull Bragantino"},
+          {"nome": "Fabiano", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/8c/2025/05/12/fabiano-souza-lateral-do-ceara-1747053633518_v2_80x80.jpg", "obs": "Emprestado pelo Moreirense"},
+          {"nome": "Jamerson", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/48/2025/03/27/jamerson-lateral-do-vitoria-1743078116321_v2_80x80.jpg", "obs": "Emprestado pelo Coritiba"},
+          {"nome": "Mateus Silva", "idade": 28, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/de/2026/11/30/mateus-silva-jogador-do-vitoria-1796068309214_v2_80x80.png"}
         ],
         "zagueiros": [
-          {"nome": "Darlan", "idade": 23, "url_imagem": "", "obs": "Emprestado pelo Grêmio Anápolis"},
-          {"nome": "Camutanga", "idade": 33, "url_imagem": ""},
-          {"nome": "Kauan Coutinho", "idade": null, "url_imagem": ""},
-          {"nome": "Cacá", "idade": 27, "url_imagem": "", "obs": "Emprestado pelo Corinthians"},
-          {"nome": "Edenilson", "idade": 21, "url_imagem": ""},
-          {"nome": "Edu Ribeiro", "idade": 26, "url_imagem": ""}
+          {"nome": "Darlan", "idade": 23, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/36/2026/12/08/darlan-jogador-do-vitoria-1796702280580_v2_80x80.png", "obs": "Emprestado pelo Grêmio Anápolis"},
+          {"nome": "Camutanga", "idade": 33, "url_imagem": "https://imguol.com/c/esporte/fd/2024/07/02/camutanga-zagueiro-do-vitoria-1719956406355_v2_80x80.png"},
+          {"nome": "Kauan Coutinho", "idade": 19, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/1e/2026/12/08/kauan-coutinho-jogador-do-vitoria-1796702277242_v2_80x80.png"},
+          {"nome": "Cacá", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/01/2025/05/08/caca-zagueiro-do-corinthians-1746702626226_v2_80x80.png", "obs": "Emprestado pelo Corinthians"},
+          {"nome": "Edenilson", "idade": 21, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/ee/2026/12/08/edenilson-jogador-do-vitoria-1796702280012_v2_80x80.png"},
+          {"nome": "Edu Ribeiro", "idade": 26, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/f8/2026/12/08/edu-ribeiro-jogador-do-vitoria-1796702279547_v2_80x80.png"},
+          {"nome": "Riccieli", "idade": 28, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/dd/2026/12/08/riccieli-jogador-do-vitoria-1796702869818_v2_80x80.png"}
         ],
         "meio-campistas": [
-          {"nome": "Martínez", "idade": 32, "url_imagem": ""},
-          {"nome": "Pochettino", "idade": 30, "url_imagem": "", "obs": "Emprestado pelo Fortaleza"},
-          {"nome": "Matheuzinho", "idade": 29, "url_imagem": ""},
-          {"nome": "Walace", "idade": 31, "url_imagem": "", "obs": "Emprestado pelo Cruzeiro"},
-          {"nome": "Ismael", "idade": 27, "url_imagem": ""},
-          {"nome": "Dudu", "idade": 27, "url_imagem": ""},
-          {"nome": "Wendell Santos", "idade": 21, "url_imagem": ""},
-          {"nome": "Gabriel Baralhas", "idade": 28, "url_imagem": ""},
-          {"nome": "Zé Vitor", "idade": 26, "url_imagem": "", "obs": "Emprestado pelo Maringá"},
-          {"nome": "Caíque Gonçalves", "idade": 31, "url_imagem": ""}
+          {"nome": "Martínez", "idade": 32, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/80/2026/12/08/emmanuel-martinez-jogador-do-vitoria-1796702278943_v2_80x80.png"},
+          {"nome": "Pochettino", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/ea/2025/05/11/pochettino-meio-campista-do-fortaleza-1746986726067_v2_80x80.png", "obs": "Emprestado pelo Fortaleza"},
+          {"nome": "Matheuzinho", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/b8/2024/07/02/matheuzinho-meio-campista-do-vitoria-1719956970674_v2_80x80.png"},
+          {"nome": "Walace", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/7e/2025/05/08/walace-jogador-do-cruzeiro-1746717922763_v2_80x80.png", "obs": "Emprestado pelo Cruzeiro"},
+          {"nome": "Ismael", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/f8/2025/07/19/ruben-ismael-meia-do-vitoria-1752974527816_v2_80x80.jpg"},
+          {"nome": "Dudu", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/35/2024/07/02/dudu-meio-campista-do-vitoria-1719957104346_v2_80x80.png"},
+          {"nome": "Wendell Santos", "idade": 21, "url_imagem": "https://imguol.com/c/esporte/53/2025/01/02/wendell-meio-campista-do-palmeiras-1735866636584_v2_80x80.png"},
+          {"nome": "Gabriel Baralhas", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/1a/2023/03/09/gabriel-baralhas-meio-campista-do-internacional-1678390129997_v2_80x80.png"},
+          {"nome": "Zé Vitor", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/a7/2025/03/28/ze-vitor-meia-do-mirassol-1743196338237_v2_80x80.jpg", "obs": "Emprestado pelo Maringá"},
+          {"nome": "Caíque Gonçalves", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/0d/2026/09/08/caique-goncalves-volante-do-vitoria-durante-jogo-pelo-brasileirao-1788867470263_v2_80x80.jpg"}
         ],
         "atacantes": [
-          {"nome": "Marinho", "idade": 36, "url_imagem": ""},
-          {"nome": "Alex Bruno", "idade": 27, "url_imagem": "", "obs": "Emprestado pelo ASA"},
-          {"nome": "Osvaldo", "idade": 39, "url_imagem": ""},
-          {"nome": "Tarzia", "idade": 23, "url_imagem": ""},
-          {"nome": "Lucas Silva", "idade": 27, "url_imagem": "", "obs": "Emprestado pelo Seoul"},
-          {"nome": "Fabrí", "idade": 26, "url_imagem": ""},
-          {"nome": "Anderson Pato", "idade": 24, "url_imagem": ""},
-          {"nome": "Erick", "idade": 28, "url_imagem": ""},
-          {"nome": "Laquintana", "idade": 27, "url_imagem": "", "obs": "Emprestado pelo Red Bull Bragantino"},
-          {"nome": "Renato Kayzer", "idade": 30, "url_imagem": ""},
-          {"nome": "Renê", "idade": 23, "url_imagem": ""}
+          {"nome": "Marinho", "idade": 36, "url_imagem": "https://imguol.com/c/esporte/da/2025/05/11/marinho-atacante-do-fortaleza-1746989887217_v2_80x80.png"},
+          {"nome": "Alex Bruno", "idade": 27, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/4b/2026/12/08/alex-bruno-jogador-do-vitoria-1796702281497_v2_80x80.png", "obs": "Emprestado pelo ASA"},
+          {"nome": "Osvaldo", "idade": 39, "url_imagem": "https://imguol.com/c/esporte/da/2024/07/02/osvaldo-atacante-do-vitoria-1719957971698_v2_80x80.png"},
+          {"nome": "Tarzia", "idade": 23, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/c9/2026/12/08/tarzia-jogador-do-vitoria-1796702275827_v2_80x80.png"},
+          {"nome": "Lucas Silva", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/cc/2025/07/30/lucas-silva-atacante-do-fc-seoul-1753874073823_v2_80x80.png", "obs": "Emprestado pelo Seoul"},
+          {"nome": "Fabrí", "idade": 26, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/67/2026/12/08/fabri-jogador-do-vitoria-1796702278032_v2_80x80.png"},
+          {"nome": "Anderson Pato", "idade": 24, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/09/2026/12/08/anderson-pato-jogador-do-vitoria-1796702280996_v2_80x80.png"},
+          {"nome": "Erick", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/03/2025/12/29/erick-comemora-gol-marcado-pelo-vitoria-durante-jogo-contra-o-palmeiras-pelo-brasileirao-1767035348761_v2_80x80.jpg"},
+          {"nome": "Laquintana", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/20/2025/03/30/nacho-laquintana-atacante-do-red-bull-bragantino-1743375507375_v2_80x80.png", "obs": "Emprestado pelo Red Bull Bragantino"},
+          {"nome": "Renato Kayzer", "idade": 30, "url_imagem": "https://imguol.com/c/esporte/52/2025/04/05/renato-kayzer-atacante-do-vitoria-1743892227713_v2_80x80.jpg"},
+          {"nome": "Renê", "idade": 23, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/7b/2026/12/08/rene-jogador-do-vitoria-1796702276745_v2_80x80.png"}
         ]
       }
     }

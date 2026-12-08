@@ -49,7 +49,7 @@ O build de produção gera `dist/assets/index.js` e `dist/assets/index.css`, com
 
 ## Dados: `src/data/elenco-2027.json`
 
-Elencos levantados na Wikipedia em inglês (as páginas foram atualizadas entre setembro e dezembro de 2026). As idades foram calculadas pela data de nascimento em 04/12/2026. O campo `fonte_elenco` de cada time registra a data da fonte. **Revise os elencos antes de publicar**: pode haver saídas e chegadas recentes.
+Elencos dos 20 clubes do Brasileirão 2026. **Revise os elencos antes de publicar**: pode haver saídas e chegadas recentes.
 
 | Campo | Para que serve |
 |---|---|
@@ -65,7 +65,7 @@ Elencos levantados na Wikipedia em inglês (as páginas foram atualizadas entre 
 | `times[].elenco.<posicao>[]` | Um jogador por linha: `nome`, `idade` (número ou `null`), `url_imagem` e `obs` (opcional, ex.: "Emprestado pelo Palmeiras"). |
 | `obs` "Emprestado pelo …" | Marca quem está emprestado ao time. O time não é dono desses jogadores, então "Empresta" e "Vende" aparecem riscados e só valem "Fica" e "Dispensa" (que devolve o jogador). Também dá para marcar com `"emprestado": true` (ou `false`, para liberar as 4 opções). |
 
-Os 43 jogadores que já tinham foto UOL no JSON da "Seleção do Brasileirão 2026" estão preenchidos. Os outros têm `url_imagem` vazio e aparecem com as iniciais em um círculo nas cores do clube. Ainda faltam 21 idades (`null`), quase todas de goleiros jovens sem página na Wikipedia.
+Jogador sem `url_imagem`, ou com foto que não carrega, aparece com as iniciais em um círculo nas cores do clube. A foto precisa de endereço público em `https://` (endereços internos, como `publicador.intranet`, não abrem para o leitor).
 
 A escolha salva de cada jogador fica ligada ao nome dele. Se você corrigir um nome depois da publicação, só a escolha daquele jogador se perde.
 
