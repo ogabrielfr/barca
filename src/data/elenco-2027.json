@@ -246,8 +246,8 @@
       "elenco": {
         "goleiros": [
           {"nome": "Gabriel Werner", "idade": 23, "url_imagem": "https://imguol.com/c/esporte/7c/2024/06/25/gabriel-werner-goleiro-da-chapecoense-1719315775078_v2_80x80.jpg"},
-          {"nome": "Matheus Aurélio", "idade": 27, "url_imagem": "", "obs": "Emprestado pelo Tombense"},
-          {"nome": "Kainã", "idade": 21, "url_imagem": ""},
+          {"nome": "Matheus Aurélio", "idade": 27, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/e3/2026/12/08/matheus-aurelio-jogador-da-chapecoense-1796754757494_v2_80x80.png", "obs": "Emprestado pelo Tombense"},
+          {"nome": "Kainã", "idade": 21, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/38/2026/12/08/kaina-jogador-da-chapecoense-1796754758196_v2_80x80.png"},
           {"nome": "Anderson", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/45/2024/05/13/anderson-goleiro-do-cruzeiro-1715622795812_v2_80x80.png"}
         ],
         "laterais": [
@@ -260,28 +260,28 @@
         ],
         "zagueiros": [
           {"nome": "Eduardo Doma", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/d6/2022/04/17/eduardo-doma-zagueiro-do-vila-nova-1650246479502_v2_80x80.jpg"},
-          {"nome": "Kauan Faria", "idade": 23, "url_imagem": ""},
+          {"nome": "Kauan Faria", "idade": 23, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/bd/2026/12/08/kauan-faria-jogador-da-chapecoense-1796754757821_v2_80x80.png"},
           {"nome": "Victor Caetano", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/c3/2024/10/15/victor-caetano-jogador-da-chapecoense-1729033298255_v2_80x80.jpg"},
-          {"nome": "Vinicius Eduardo", "idade": 21, "url_imagem": ""}
+          {"nome": "Vinicius Eduardo", "idade": 21, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/ca/2026/12/08/vinicius-eduardo-jogador-da-chapecoense-1796754753616_v2_80x80.png"}
         ],
         "meio-campistas": [
           {"nome": "Robert Santos", "idade": 23, "url_imagem": "https://imguol.com/c/esporte/19/2024/06/11/robert-meio-campista-do-atletico-mg-1718128422925_v2_80x80.jpg", "obs": "Emprestado pelo Atlético Mineiro"},
           {"nome": "Giovanni Augusto", "idade": 37, "url_imagem": "https://imguol.com/c/esporte/be/2024/06/25/giovanni-augusto-meia-da-chapecoense-1719317029631_v2_80x80.jpg"},
           {"nome": "Vinicius Balieiro", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/62/2023/04/20/vinicius-balieiro-volante-do-santos-1682017062403_v2_80x80.png"},
-          {"nome": "David Antunes", "idade": 21, "url_imagem": ""},
-          {"nome": "Max Alves", "idade": 25, "url_imagem": "", "obs": "Emprestado pelo Cuiabá"},
-          {"nome": "Rosivan", "idade": 26, "url_imagem": ""},
-          {"nome": "Carvalho", "idade": 21, "url_imagem": ""},
+          {"nome": "David Antunes", "idade": 21, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/41/2026/12/08/david-antunes-jogador-da-chapecoense-1796754758540_v2_80x80.png"},
+          {"nome": "Max Alves", "idade": 25, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/ac/2026/12/08/max-alves-jogador-da-chapecoense-1796754757194_v2_80x80.png", "obs": "Emprestado pelo Cuiabá"},
+          {"nome": "Rosivan", "idade": 26, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/f3/2026/12/08/rosivan-jogador-da-chapecoense-1796754756504_v2_80x80.png"},
+          {"nome": "Carvalho", "idade": 21, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/b0/2026/12/08/carvalho-jogador-da-chapecoense-1796754758824_v2_80x80.png"},
           {"nome": "Yago Felipe", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/d9/2024/04/27/yago-felipe-meio-campista-do-bahia-1714219529873_v2_80x80.png"},
           {"nome": "Rafael Carvalheira", "idade": 27, "url_imagem": "https://imguol.com/c/esporte/3e/2024/06/25/rafael-carvalheira-meia-da-chapecoense-1719316924577_v2_80x80.jpg"}
         ],
         "atacantes": [
-          {"nome": "Túlio Eduardo", "idade": 22, "url_imagem": ""},
-          {"nome": "Rossi", "idade": 24, "url_imagem": "", "obs": "Emprestado pelo Toluca"},
+          {"nome": "Túlio Eduardo", "idade": 22, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/78/2026/12/08/tulio-eduardo-jogador-da-chapecoense-1796754754301_v2_80x80.png"},
+          {"nome": "Rossi", "idade": 24, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/de/2026/12/08/rossi-jogador-da-chapecoense-1796754755901_v2_80x80.png", "obs": "Emprestado pelo Toluca"},
           {"nome": "Maurício Garcez", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/d3/2025/03/28/mauricio-garcez-atacante-do-juventude-1743207651501_v2_80x80.png"},
-          {"nome": "Rubens Ricoldi", "idade": 23, "url_imagem": ""},
+          {"nome": "Rubens Ricoldi", "idade": 23, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/42/2026/12/08/rubens-ricoldi-jogador-da-chapecoense-1796754755022_v2_80x80.png"},
           {"nome": "Borrero", "idade": 24, "url_imagem": "https://imguol.com/c/esporte/70/2025/05/11/dylan-borrero-atacante-do-fortaleza-1746989835124_v2_80x80.png"},
-          {"nome": "Ramírez", "idade": 32, "url_imagem": "", "obs": "Emprestado pelo Atlético Goianiense"}
+          {"nome": "Ramírez", "idade": 32, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/df/2026/12/08/ramirez-jogador-da-chapecoense-1796754756826_v2_80x80.png", "obs": "Emprestado pelo Atlético Goianiense"}
         ]
       }
     },
@@ -798,7 +798,7 @@
       "elenco": {
         "goleiros": [
           {"nome": "Alexandre", "idade": 19, "url_imagem": "https://imguol.com/c/esporte/2f/2023/04/25/alexandre-goleiro-do-remo-1682459406565_v2_80x80.jpg"},
-          {"nome": "João Victor", "idade": 21, "url_imagem": ""},
+          {"nome": "João Victor", "idade": 21, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/60/2026/12/08/joao-victor-jogador-do-remo-1796754760532_v2_80x80.png"},
           {"nome": "Marcelo Rangel", "idade": 38, "url_imagem": "https://imguol.com/c/esporte/09/2023/04/20/marcelo-rangel-goleiro-do-goias-1682028033512_v2_80x80.jpg"},
           {"nome": "Ygor Vinhas", "idade": 32, "url_imagem": "https://imguol.com/c/esporte/cd/2023/02/11/ygor-vinhas-goleiro-do-agua-santa-1676123221313_v2_80x80.jpg"},
           {"nome": "Ivan", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/44/2022/05/13/ivan-goleiro-do-corinthians-1652465027599_v2_80x80.png"}
@@ -812,14 +812,14 @@
         ],
         "zagueiros": [
           {"nome": "Matheus Felipe", "idade": 28, "url_imagem": "https://imguol.com/c/esporte/f0/2024/07/01/matheus-felipe-zagueiro-do-ceara-1719864146837_v2_80x80.png"},
-          {"nome": "Léo Andrade", "idade": 28, "url_imagem": ""},
+          {"nome": "Léo Andrade", "idade": 28, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/7f/2026/12/08/leo-andrade-jogador-do-remo-1796754760186_v2_80x80.png"},
           {"nome": "Marllon", "idade": 34, "url_imagem": "https://imguol.com/c/esporte/29/2025/05/12/marllon-zagueiro-do-ceara-1747053399326_v2_80x80.jpg"},
-          {"nome": "Tchamba", "idade": 28, "url_imagem": ""},
+          {"nome": "Tchamba", "idade": 28, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/c3/2026/12/08/tchamba-jogador-do-remo-1796754759549_v2_80x80.png"},
           {"nome": "Zé Ivaldo", "idade": 29, "url_imagem": "https://imguol.com/c/esporte/cf/2025/05/10/ze-ivaldo-zagueiro-do-santos-1746899617891_v2_80x80.png", "obs": "Emprestado pelo Santos"}
         ],
         "meio-campistas": [
           {"nome": "Patrick", "idade": 34, "url_imagem": "https://imguol.com/c/esporte/17/2024/04/19/patrick-meio-campista-do-santos-1713553793024_v2_80x80.jpg", "obs": "Emprestado pelo Santos"},
-          {"nome": "Picco", "idade": 28, "url_imagem": ""},
+          {"nome": "Picco", "idade": 28, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/cb/2026/12/08/picco-jogador-do-remo-1796754759882_v2_80x80.png"},
           {"nome": "Vitor Bueno", "idade": 32, "url_imagem": "https://imguol.com/c/esporte/55/2023/04/17/vitor-bueno-meio-campista-do-athletico-1681766521722_v2_80x80.jpg"},
           {"nome": "David Braga", "idade": 24, "url_imagem": "https://imguol.com/c/esporte/5f/2025/01/21/david-braga-meia-do-athletic-1737497363674_v2_80x80.jpg"},
           {"nome": "Zé Welison", "idade": 31, "url_imagem": "https://imguol.com/c/esporte/c9/2025/05/11/ze-welison-meio-campista-do-fortaleza-1746986447669_v2_80x80.png"},
@@ -833,7 +833,7 @@
           {"nome": "Galeano", "idade": 26, "url_imagem": "https://imguol.com/c/esporte/8c/2025/05/12/galeano-atacante-d-ceara-1747055343435_v2_80x80.jpg"},
           {"nome": "Yago Pikachu", "idade": 34, "url_imagem": "https://imguol.com/c/esporte/9f/2025/05/11/yago-pikachu-atacante-do-fortaleza-1746989925694_v2_80x80.png"},
           {"nome": "Eduardo Melo", "idade": 25, "url_imagem": "https://imguol.com/c/esporte/e5/2024/04/10/eduardo-melo-atacante-do-criciuma-1712773226087_v2_80x80.jpg"},
-          {"nome": "Tico", "idade": 20, "url_imagem": ""}
+          {"nome": "Tico", "idade": 20, "url_imagem": "https://conteudo.imguol.com.br/c/entretenimento/flash/40/2026/12/08/tico-jogador-do-remo-1796754759195_v2_80x80.png"}
         ]
       }
     },
