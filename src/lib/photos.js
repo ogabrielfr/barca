@@ -1,12 +1,15 @@
 // Fotos dos jogadores.
-// O servidor de imagens responde "não encontrada" (404) a parte dos pedidos quando recebe
-// muitos de uma vez, mesmo para fotos que existem. Por isso as fotos entram numa fila com
-// poucos pedidos ao mesmo tempo, e a que falha é pedida de novo, com intervalo crescente,
-// antes de o cartão mostrar as iniciais.
+// O servidor de imagens responde "não encontrada" (404) a parte dos pedidos da miniatura
+// (_v2_80x80), mesmo para fotos que existem, e piora quando recebe muitos de uma vez. Por
+// isso as fotos entram numa fila com poucos pedidos ao mesmo tempo, e a que falha é pedida
+// de novo antes de o cartão mostrar as iniciais. Na terceira tentativa vale a versão
+// _v2_1x1 da mesma foto, que o servidor entrega de forma estável, mas é o arquivo original
+// (de 4 KB a 600 KB), por isso só entra quando a miniatura falhou duas vezes.
 
 const MAX_PARALLEL = 4;
-const RETRY_DELAYS = [800, 2000, 4500]; // espera antes de cada nova tentativa (ms)
+const RETRY_DELAYS = [800, 1500, 4000]; // espera antes de cada nova tentativa (ms)
 const TIMEOUT = 12000;
+const THUMB = /_v2_\d+x\d+(\.[a-z]+)$/i;
 
 const results = new Map(); // url -> Promise<string | null>
 const queue = [];
@@ -28,9 +31,13 @@ function tryLoad(src) {
   });
 }
 
-// Uma nova tentativa leva "?r=N" para não reaproveitar a resposta de erro guardada em cache.
+// Tentativas: miniatura, miniatura de novo, versão _v2_1x1 (se houver) e miniatura outra vez.
+// A repetição leva "?r=N" para não reaproveitar a resposta de erro guardada em cache.
 function attemptUrl(url, n) {
-  return n ? `${url}${url.includes("?") ? "&" : "?"}r=${n}` : url;
+  const again = (u, k) => `${u}${u.includes("?") ? "&" : "?"}r=${k}`;
+  if (n === 0) return url;
+  if (n === 2 && THUMB.test(url)) return url.replace(THUMB, "_v2_1x1$1");
+  return again(url, n);
 }
 
 function run(job) {
