@@ -1,6 +1,7 @@
 <script setup>
-import { computed, ref, watch } from "vue";
+import { computed, onBeforeUnmount, onMounted, ref, watch } from "vue";
 import { canDecide, hexToRgba, initials, textOn } from "../lib/data.js";
+import { loadPhoto } from "../lib/photos.js";
 
 const props = defineProps({
   player: { type: Object, required: true },
@@ -10,11 +11,54 @@ const props = defineProps({
 });
 const emit = defineEmits(["decide"]);
 
-const photoFailed = ref(false);
-watch(
-  () => props.player.foto,
-  () => (photoFailed.value = false)
-);
+// Foto: carregada pela fila de lib/photos.js quando o cartão chega perto da tela.
+// Enquanto carrega, fica o círculo cinza; se não abrir, entram as iniciais.
+const root = ref(null);
+const photoSrc = ref("");
+const photoState = ref("loading"); // loading | ready | failed
+let observer = null;
+let token = 0;
+
+function requestPhoto() {
+  const mine = ++token;
+  photoSrc.value = "";
+  if (!props.player.foto) {
+    photoState.value = "failed";
+    return;
+  }
+  photoState.value = "loading";
+  loadPhoto(props.player.foto).then((src) => {
+    if (mine !== token) return;
+    photoSrc.value = src || "";
+    photoState.value = src ? "ready" : "failed";
+  });
+}
+
+function watchVisibility() {
+  observer?.disconnect();
+  if (!props.player.foto || typeof IntersectionObserver !== "function" || !root.value) {
+    requestPhoto();
+    return;
+  }
+  photoState.value = "loading";
+  observer = new IntersectionObserver(
+    (entries) => {
+      if (!entries.some((e) => e.isIntersecting)) return;
+      observer.disconnect();
+      observer = null;
+      requestPhoto();
+    },
+    { rootMargin: "600px 0px" }
+  );
+  observer.observe(root.value);
+}
+
+onMounted(watchVisibility);
+watch(() => props.player.foto, watchVisibility);
+onBeforeUnmount(() => {
+  token++;
+  observer?.disconnect();
+});
 
 const chosen = computed(() => props.decisions.find((d) => d.id === props.value));
 const accent = computed(() =>
@@ -23,18 +67,24 @@ const accent = computed(() =>
 </script>
 
 <template>
-  <li class="player" :class="{ 'is-decided': chosen, 'player--stacked': player.emprestadoA || player.posicaoLabel }" :style="accent" :id="`player-${team.id}-${player.id}`">
+  <li
+    ref="root"
+    class="player"
+    :class="{ 'is-decided': chosen, 'player--stacked': player.emprestadoA || player.posicaoLabel }"
+    :style="accent"
+    :id="`player-${team.id}-${player.id}`"
+  >
     <div class="player__info">
       <img
-        v-if="player.foto && !photoFailed"
+        v-if="photoState === 'ready'"
         class="player__photo"
-        :src="player.foto"
+        :src="photoSrc"
         alt=""
         width="56"
         height="56"
-        loading="lazy"
-        @error="photoFailed = true"
+        @error="photoState = 'failed'"
       />
+      <span v-else-if="photoState === 'loading'" class="player__photo" aria-hidden="true"></span>
       <span
         v-else
         class="player__photo player__initials"
